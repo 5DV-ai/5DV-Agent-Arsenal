@@ -1,9 +1,15 @@
-# _INTAKE-PUBLIC — sort queue (staging for the public catalog)
+# _INTAKE-PUBLIC — sort queue (the public drop box)
 
 Raw material that is **cleared to be public** but **not yet sorted** into the taxonomy. This is the
 holding pen a shopping agent should ignore — nothing here is catalogued until it's sorted out of here.
 
 This folder **is** tracked in git (it's public-safe by definition), but treat everything in it as WIP.
+
+**This is the ONLY folder outside contributors can write to** — the repo runs like an old-fashioned FTP
+drop box. The `intake-guard` GitHub Action auto-rejects any pull request that touches anything outside
+this folder, deletes files, or overwrites existing ones. See [`../CONTRIBUTING.md`](../CONTRIBUTING.md).
+Pair it with branch protection on `main` (require PR + require the `intake-guard` check to pass) so the
+rest of the Arsenal is genuinely read-only to everyone but the maintainer.
 
 ## Workflow (for the next AI or human) — the standard intake pass
 1. **Land** the collection/component here (already vetted as public-safe; if unsure, it belongs in

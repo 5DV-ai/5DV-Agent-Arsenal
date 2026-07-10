@@ -1,0 +1,71 @@
+name: intake-guard
+
+# "Old-fashioned FTP drop box" for contributions.
+# Outside contributors may ONLY *add* files under _INTAKE-PUBLIC/. Any change that touches
+# the rest of the tree — or deletes/overwrites existing files — fails this check, so the PR
+# cannot be merged. The maintainer's sort tooling later moves accepted drops into the catalog.
+
+on:
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Enforce intake-only drop box
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "$BASE" 2>/dev/null || true
+
+          echo "Comparing $BASE..$HEAD"
+          CHANGES="$(git diff --name-status "$BASE" "$HEAD")"
+          echo "----- changed files -----"
+          echo "$CHANGES"
+          echo "-------------------------"
+
+          ALLOW_PREFIX='_INTAKE-PUBLIC/'
+          violations=''
+
+          # name-status lines: "A\tpath", "M\tpath", "D\tpath", "R100\told\tnew", "C100\told\tnew"
+          while IFS=$'\t' read -r status p1 p2; do
+            [ -z "${status:-}" ] && continue
+
+            # Rule 1: no deletions anywhere (FTP drop box — you cannot remove others' uploads)
+            case "$status" in
+              D*) violations="${violations}\n  [delete not allowed] ${p1}"; continue ;;
+            esac
+
+            # Rule 2: every path involved must live inside the drop box
+            paths="$p1"
+            case "$status" in R*|C*) paths="$p1 $p2" ;; esac
+            for p in $paths; do
+              case "$p" in
+                "${ALLOW_PREFIX}"*) : ;;                        # inside the drop box — allowed
+                *) violations="${violations}\n  [outside drop box] ${p}" ;;
+              esac
+            done
+          done <<EOF
+          $CHANGES
+          EOF
+
+          if [ -n "$violations" ]; then
+            echo "::error title=Intake guard::This PR changes protected files."
+            printf 'REJECTED changes:%b\n\n' "$violations"
+            echo "Contributions may ONLY add files under ${ALLOW_PREFIX}"
+            echo "The rest of the Arsenal is read-only. See CONTRIBUTING.md."
+            exit 1
+          fi
+
+          echo "OK — all changes are additions inside ${ALLOW_PREFIX}. Drop accepted for review."
