@@ -1,0 +1,130 @@
+[
+ {
+  "from": "personas/code-reviewer.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/code-reviewer.md"
+ },
+ {
+  "from": "personas/content-writer.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/content-writer.md"
+ },
+ {
+  "from": "personas/inbox-manager.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/inbox-manager.md"
+ },
+ {
+  "from": "personas/meeting-prep.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/meeting-prep.md"
+ },
+ {
+  "from": "personas/personal-assistant.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/personal-assistant.md"
+ },
+ {
+  "from": "personas/research-analyst.md",
+  "to": "5DV-Agentz/productivity-knowledge/knowledge-research/research-analyst--personas.md"
+ },
+ {
+  "from": "personas/weekly-reviewer.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/weekly-reviewer.md"
+ },
+ {
+  "from": "agents/hive-builder.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/hive-builder.md"
+ },
+ {
+  "from": "agents/hive-reviewer.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/hive-reviewer.md"
+ },
+ {
+  "from": "agents/hive-scout.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/hive-scout.md"
+ },
+ {
+  "from": "hermes001/01-quickstart.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/01-quickstart.md"
+ },
+ {
+  "from": "hermes001/02-configuration-and-providers.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/02-configuration-and-providers.md"
+ },
+ {
+  "from": "hermes001/03-memory-skills-automation.md",
+  "to": "5DV-Agentz/business-operations/workflow-automation/03-memory-skills-automation.md"
+ },
+ {
+  "from": "hermes001/04-dev-and-contrib.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/04-dev-and-contrib.md"
+ },
+ {
+  "from": "hermes001/05-production-profiles.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/05-production-profiles.md"
+ },
+ {
+  "from": "hermes001/06-runtime-comparison-matrix.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/06-runtime-comparison-matrix.md"
+ },
+ {
+  "from": "hermes001/07-operator-checklists.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/07-operator-checklists.md"
+ },
+ {
+  "from": "hermes001/08-troubleshooting-decision-tree.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/08-troubleshooting-decision-tree.md"
+ },
+ {
+  "from": "hermes001/09-hardening-and-security-baseline.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/09-hardening-and-security-baseline.md"
+ },
+ {
+  "from": "hermes001/10-gateway-platform-runbooks.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/10-gateway-platform-runbooks.md"
+ },
+ {
+  "from": "hermes001/11-contribution-roadmap.md",
+  "to": "5DV-Agentz/productivity-knowledge/project-management/11-contribution-roadmap.md"
+ },
+ {
+  "from": "hermes001/12-systemd-and-docker-compose-appendix.md",
+  "to": "5DV-Agentz/cloud-infrastructure/platform-engineering/12-systemd-and-docker-compose-appendix.md"
+ },
+ {
+  "from": "hermes001/13-known-good-config-cookbook.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/13-known-good-config-cookbook.md"
+ },
+ {
+  "from": "hermes001/14-maintainer-triage-templates.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/14-maintainer-triage-templates.md"
+ },
+ {
+  "from": "hermes001/15-operator-launch-checklist-one-page.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/15-operator-launch-checklist-one-page.md"
+ },
+ {
+  "from": "hermes001/16-incident-postmortem-template-and-example.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/16-incident-postmortem-template-and-example.md"
+ },
+ {
+  "from": "hermes001/17-new-maintainer-first-14-days-plan.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/17-new-maintainer-first-14-days-plan.md"
+ },
+ {
+  "from": "hermes001/references.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/references.md"
+ },
+ {
+  "from": "codex-001/AGENTS.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/AGENTS.md"
+ },
+ {
+  "from": "codex-001/global-instructions.md",
+  "to": "5DV-Agentz/ai-engineering/agent-development/global-instructions.md"
+ },
+ {
+  "from": "5DV-Agentz/12-factor-agents",
+  "to": "5DV-Rulez/ai-engineering/agent-development/12-factor-agents"
+ },
+ {
+  "from": "5DV-Agentz/cursorrules001",
+  "to": "5DV-Rulez/software-engineering/dev-workflow/cursorrules001"
+ }
+]

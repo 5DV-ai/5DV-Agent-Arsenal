@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Rulez",
- "total": 487,
+ "total": 489,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -5197,6 +5197,17 @@
   },
   {
    "type": "rule-collection",
+   "name": "12-factor-agents",
+   "id": "rule:ai-engineering/agent-development/12-factor-agents",
+   "bucket": "5DV-Rulez",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "12-Factor Agents - Principles for building reliable LLM applications",
+   "path": "5DV-Rulez/ai-engineering/agent-development/12-factor-agents",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/ai-engineering/agent-development/12-factor-agents"
+  },
+  {
+   "type": "rule-collection",
    "name": "release-it",
    "id": "rule:cloud-infrastructure/observability-sre/release-it",
    "bucket": "5DV-Rulez",
@@ -5359,6 +5370,17 @@
    "description": "working-effectively-with-legacy-code rule collection",
    "path": "5DV-Rulez/software-engineering/code-quality/working-effectively-with-legacy-code",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/software-engineering/code-quality/working-effectively-with-legacy-code"
+  },
+  {
+   "type": "rule-collection",
+   "name": "cursorrules001",
+   "id": "rule:software-engineering/dev-workflow/cursorrules001",
+   "bucket": "5DV-Rulez",
+   "vocation": "software-engineering",
+   "occupation": "dev-workflow",
+   "description": "Cursor IDE Starter Configs",
+   "path": "5DV-Rulez/software-engineering/dev-workflow/cursorrules001",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/software-engineering/dev-workflow/cursorrules001"
   }
  ]
 }

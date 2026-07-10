@@ -1,8 +1,162 @@
 {
  "bucket": "5DV-Agentz",
- "total": 673,
+ "total": 703,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
+  {
+   "type": "agent",
+   "name": "01-quickstart",
+   "id": "agent:ai-engineering/agent-development/01-quickstart",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/01-quickstart.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/01-quickstart.md"
+  },
+  {
+   "type": "agent",
+   "name": "02-configuration-and-providers",
+   "id": "agent:ai-engineering/agent-development/02-configuration-and-providers",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/02-configuration-and-providers.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/02-configuration-and-providers.md"
+  },
+  {
+   "type": "agent",
+   "name": "04-dev-and-contrib",
+   "id": "agent:ai-engineering/agent-development/04-dev-and-contrib",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/04-dev-and-contrib.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/04-dev-and-contrib.md"
+  },
+  {
+   "type": "agent",
+   "name": "05-production-profiles",
+   "id": "agent:ai-engineering/agent-development/05-production-profiles",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/05-production-profiles.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/05-production-profiles.md"
+  },
+  {
+   "type": "agent",
+   "name": "06-runtime-comparison-matrix",
+   "id": "agent:ai-engineering/agent-development/06-runtime-comparison-matrix",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/06-runtime-comparison-matrix.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/06-runtime-comparison-matrix.md"
+  },
+  {
+   "type": "agent",
+   "name": "07-operator-checklists",
+   "id": "agent:ai-engineering/agent-development/07-operator-checklists",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/07-operator-checklists.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/07-operator-checklists.md"
+  },
+  {
+   "type": "agent",
+   "name": "08-troubleshooting-decision-tree",
+   "id": "agent:ai-engineering/agent-development/08-troubleshooting-decision-tree",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/08-troubleshooting-decision-tree.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/08-troubleshooting-decision-tree.md"
+  },
+  {
+   "type": "agent",
+   "name": "09-hardening-and-security-baseline",
+   "id": "agent:ai-engineering/agent-development/09-hardening-and-security-baseline",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/09-hardening-and-security-baseline.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/09-hardening-and-security-baseline.md"
+  },
+  {
+   "type": "agent",
+   "name": "10-gateway-platform-runbooks",
+   "id": "agent:ai-engineering/agent-development/10-gateway-platform-runbooks",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/10-gateway-platform-runbooks.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/10-gateway-platform-runbooks.md"
+  },
+  {
+   "type": "agent",
+   "name": "13-known-good-config-cookbook",
+   "id": "agent:ai-engineering/agent-development/13-known-good-config-cookbook",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/13-known-good-config-cookbook.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/13-known-good-config-cookbook.md"
+  },
+  {
+   "type": "agent",
+   "name": "14-maintainer-triage-templates",
+   "id": "agent:ai-engineering/agent-development/14-maintainer-triage-templates",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/14-maintainer-triage-templates.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/14-maintainer-triage-templates.md"
+  },
+  {
+   "type": "agent",
+   "name": "15-operator-launch-checklist-one-page",
+   "id": "agent:ai-engineering/agent-development/15-operator-launch-checklist-one-page",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/15-operator-launch-checklist-one-page.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/15-operator-launch-checklist-one-page.md"
+  },
+  {
+   "type": "agent",
+   "name": "16-incident-postmortem-template-and-example",
+   "id": "agent:ai-engineering/agent-development/16-incident-postmortem-template-and-example",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/16-incident-postmortem-template-and-example.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/16-incident-postmortem-template-and-example.md"
+  },
+  {
+   "type": "agent",
+   "name": "17-new-maintainer-first-14-days-plan",
+   "id": "agent:ai-engineering/agent-development/17-new-maintainer-first-14-days-plan",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/17-new-maintainer-first-14-days-plan.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/17-new-maintainer-first-14-days-plan.md"
+  },
   {
    "type": "agent",
    "name": "agent-installer",
@@ -35,6 +189,17 @@
    "description": "Use when assembling and optimizing multi-agent teams to execute complex projects that require careful task decomposition, agent capability matching, and workflow coordination.",
    "path": "5DV-Agentz/ai-engineering/agent-development/agent-organizer.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/agent-organizer.md"
+  },
+  {
+   "type": "agent",
+   "name": "AGENTS",
+   "id": "agent:ai-engineering/agent-development/AGENTS",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/AGENTS.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/AGENTS.md"
   },
   {
    "type": "agent",
@@ -93,6 +258,17 @@
   },
   {
    "type": "agent",
+   "name": "Code Reviewer",
+   "id": "agent:ai-engineering/agent-development/code-reviewer",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/code-reviewer.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/code-reviewer.md"
+  },
+  {
+   "type": "agent",
    "name": "codebase-orchestrator",
    "id": "agent:ai-engineering/agent-development/codebase-orchestrator",
    "bucket": "5DV-Agentz",
@@ -101,6 +277,17 @@
    "description": "Use this agent when you need repository-wide refactor governance with explicit approval loops, weighted risk prioritization, diff previews, and deterministic fallback strategies.",
    "path": "5DV-Agentz/ai-engineering/agent-development/codebase-orchestrator.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/codebase-orchestrator.md"
+  },
+  {
+   "type": "agent",
+   "name": "Content Writer",
+   "id": "agent:ai-engineering/agent-development/content-writer",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/content-writer.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/content-writer.md"
   },
   {
    "type": "agent",
@@ -379,6 +566,17 @@
   },
   {
    "type": "agent",
+   "name": "global-instructions",
+   "id": "agent:ai-engineering/agent-development/global-instructions",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/global-instructions.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/global-instructions.md"
+  },
+  {
+   "type": "agent",
    "name": "harness-optimizer",
    "id": "agent:ai-engineering/agent-development/harness-optimizer",
    "bucket": "5DV-Agentz",
@@ -387,6 +585,50 @@
    "description": "Analyze and improve the local agent harness configuration for reliability, cost, and throughput.",
    "path": "5DV-Agentz/ai-engineering/agent-development/harness-optimizer.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/harness-optimizer.md"
+  },
+  {
+   "type": "agent",
+   "name": "hive-builder",
+   "id": "agent:ai-engineering/agent-development/hive-builder",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": ">-",
+   "path": "5DV-Agentz/ai-engineering/agent-development/hive-builder.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/hive-builder.md"
+  },
+  {
+   "type": "agent",
+   "name": "hive-reviewer",
+   "id": "agent:ai-engineering/agent-development/hive-reviewer",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": ">-",
+   "path": "5DV-Agentz/ai-engineering/agent-development/hive-reviewer.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/hive-reviewer.md"
+  },
+  {
+   "type": "agent",
+   "name": "hive-scout",
+   "id": "agent:ai-engineering/agent-development/hive-scout",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": ">-",
+   "path": "5DV-Agentz/ai-engineering/agent-development/hive-scout.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/hive-scout.md"
+  },
+  {
+   "type": "agent",
+   "name": "Inbox Manager",
+   "id": "agent:ai-engineering/agent-development/inbox-manager",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/inbox-manager.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/inbox-manager.md"
   },
   {
    "type": "agent",
@@ -409,6 +651,17 @@
    "description": "Operate autonomous agent loops, monitor progress, and intervene safely when loops stall.",
    "path": "5DV-Agentz/ai-engineering/agent-development/loop-operator.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/loop-operator.md"
+  },
+  {
+   "type": "agent",
+   "name": "Meeting Prep",
+   "id": "agent:ai-engineering/agent-development/meeting-prep",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/meeting-prep.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/meeting-prep.md"
   },
   {
    "type": "agent",
@@ -442,6 +695,28 @@
    "description": "Coordinate parallel agent execution, manage dependencies, and merge outputs from multiple agents",
    "path": "5DV-Agentz/ai-engineering/agent-development/multi-agent-coordinator.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/multi-agent-coordinator.md"
+  },
+  {
+   "type": "agent",
+   "name": "Personal Assistant",
+   "id": "agent:ai-engineering/agent-development/personal-assistant",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/personal-assistant.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/personal-assistant.md"
+  },
+  {
+   "type": "agent",
+   "name": "references",
+   "id": "agent:ai-engineering/agent-development/references",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/references.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/references.md"
   },
   {
    "type": "agent",
@@ -497,6 +772,17 @@
    "description": "Ultimate Transparent Thinking Beast Mode",
    "path": "5DV-Agentz/ai-engineering/agent-development/ultimate-transparent-thinking-beast-mode.agent.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/ultimate-transparent-thinking-beast-mode.agent.md"
+  },
+  {
+   "type": "agent",
+   "name": "Weekly Reviewer",
+   "id": "agent:ai-engineering/agent-development/weekly-reviewer",
+   "bucket": "5DV-Agentz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "",
+   "path": "5DV-Agentz/ai-engineering/agent-development/weekly-reviewer.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/agent-development/weekly-reviewer.md"
   },
   {
    "type": "agent",
@@ -1501,6 +1787,17 @@
   },
   {
    "type": "agent",
+   "name": "03-memory-skills-automation",
+   "id": "agent:business-operations/workflow-automation/03-memory-skills-automation",
+   "bucket": "5DV-Agentz",
+   "vocation": "business-operations",
+   "occupation": "workflow-automation",
+   "description": "",
+   "path": "5DV-Agentz/business-operations/workflow-automation/03-memory-skills-automation.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/business-operations/workflow-automation/03-memory-skills-automation.md"
+  },
+  {
+   "type": "agent",
    "name": "Power Platform Expert",
    "id": "agent:business-operations/workflow-automation/power-platform-expert.agent",
    "bucket": "5DV-Agentz",
@@ -2081,6 +2378,17 @@
    "description": "SLOs, error budgets, incident response, postmortems, and production reliability",
    "path": "5DV-Agentz/cloud-infrastructure/observability-sre/sre-engineer.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/cloud-infrastructure/observability-sre/sre-engineer.md"
+  },
+  {
+   "type": "agent",
+   "name": "12-systemd-and-docker-compose-appendix",
+   "id": "agent:cloud-infrastructure/platform-engineering/12-systemd-and-docker-compose-appendix",
+   "bucket": "5DV-Agentz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "",
+   "path": "5DV-Agentz/cloud-infrastructure/platform-engineering/12-systemd-and-docker-compose-appendix.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/cloud-infrastructure/platform-engineering/12-systemd-and-docker-compose-appendix.md"
   },
   {
    "type": "agent",
@@ -3063,6 +3371,17 @@
   },
   {
    "type": "agent",
+   "name": "Research Analyst",
+   "id": "agent:productivity-knowledge/knowledge-research/research-analyst--personas",
+   "bucket": "5DV-Agentz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "",
+   "path": "5DV-Agentz/productivity-knowledge/knowledge-research/research-analyst--personas.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/productivity-knowledge/knowledge-research/research-analyst--personas.md"
+  },
+  {
+   "type": "agent",
    "name": "research-analyst",
    "id": "agent:productivity-knowledge/knowledge-research/research-analyst--voltagent",
    "bucket": "5DV-Agentz",
@@ -3214,6 +3533,17 @@
    "description": "Socratic mentor for junior developers. Guides through questions, never gives direct answers. Helps beginners understand code, debug issues, and build autonomy using the PEAR Loop and progressive clue ",
    "path": "5DV-Agentz/productivity-knowledge/personal-productivity/mentoring-juniors.agent.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/productivity-knowledge/personal-productivity/mentoring-juniors.agent.md"
+  },
+  {
+   "type": "agent",
+   "name": "11-contribution-roadmap",
+   "id": "agent:productivity-knowledge/project-management/11-contribution-roadmap",
+   "bucket": "5DV-Agentz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "",
+   "path": "5DV-Agentz/productivity-knowledge/project-management/11-contribution-roadmap.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/productivity-knowledge/project-management/11-contribution-roadmap.md"
   },
   {
    "type": "agent",
