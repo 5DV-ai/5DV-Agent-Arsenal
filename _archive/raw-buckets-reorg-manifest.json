@@ -1,0 +1,1886 @@
+[
+ {
+  "from": "5DV-Commandz/from-01-plugins/discovery-questionnaire/discovery.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/discovery.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/make-scenario-builder/make-builder.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/make-builder.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/n8n-workflow-designer/n8n-builder.md",
+  "to": "5DV-Commandz/business-operations/workflow-automation/n8n-builder.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/roi-calculator/roi.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/roi.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/shipwright/shipwright-build.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/shipwright-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/shipwright/shipwright-enhance.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/shipwright-enhance.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/shipwright/shipwright-projects.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/shipwright-projects.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/shipwright/shipwright-stacks.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/shipwright-stacks.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/sow-generator/sow.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/sow.md"
+ },
+ {
+  "from": "5DV-Commandz/from-01-plugins/zapier-zap-builder/zap.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/zap.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/aside.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/aside.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/auto-update.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/auto-update.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/build-fix.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/build-fix.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/checkpoint.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/checkpoint.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/code-review.md",
+  "to": "5DV-Commandz/software-engineering/code-quality/code-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/cost-report.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/cost-report.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/cpp-build.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/cpp-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/cpp-review.md",
+  "to": "5DV-Commandz/software-engineering/code-quality/cpp-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/cpp-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/cpp-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/ecc-guide.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/ecc-guide.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-claim.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-claim.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-decompose.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-decompose.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-publish.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-publish.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-review.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-sync.md",
+  "to": "5DV-Commandz/software-engineering/api-integration/epic-sync.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-unblock.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-unblock.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/epic-validate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/epic-validate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/evolve.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/evolve.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/fastapi-review.md",
+  "to": "5DV-Commandz/software-engineering/api-development/fastapi-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/feature-dev.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/feature-dev.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/flutter-build.md",
+  "to": "5DV-Commandz/software-engineering/mobile/flutter-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/flutter-review.md",
+  "to": "5DV-Commandz/software-engineering/mobile/flutter-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/flutter-test.md",
+  "to": "5DV-Commandz/software-engineering/mobile/flutter-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/gan-build.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/gan-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/gan-design.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/gan-design.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/go-build.md",
+  "to": "5DV-Commandz/software-engineering/languages/go-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/go-review.md",
+  "to": "5DV-Commandz/software-engineering/languages/go-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/go-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/go-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/gradle-build.md",
+  "to": "5DV-Commandz/software-engineering/mobile/gradle-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/harness-audit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/harness-audit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/hookify-configure.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/hookify-configure.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/hookify-help.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/hookify-help.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/hookify-list.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/hookify-list.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/hookify.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/hookify.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/instinct-export.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/instinct-export.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/instinct-import.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/instinct-import.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/instinct-status.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/instinct-status.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/jira.md",
+  "to": "5DV-Commandz/software-engineering/api-development/jira.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/kotlin-build.md",
+  "to": "5DV-Commandz/software-engineering/mobile/kotlin-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/kotlin-review.md",
+  "to": "5DV-Commandz/software-engineering/mobile/kotlin-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/kotlin-test.md",
+  "to": "5DV-Commandz/software-engineering/mobile/kotlin-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/learn-eval.md",
+  "to": "5DV-Commandz/ai-engineering/evals-observability/learn-eval.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/learn.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/learn.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/loop-start.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/loop-start.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/loop-status.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/loop-status.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/marketing-campaign.md",
+  "to": "5DV-Commandz/business-operations/marketing-content/marketing-campaign.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/model-route.md",
+  "to": "5DV-Commandz/business-operations/finance-trading/model-route.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/multi-backend.md",
+  "to": "5DV-Commandz/software-engineering/backend-api/multi-backend.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/multi-execute.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/multi-execute.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/multi-frontend.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/multi-frontend.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/multi-plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/multi-plan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/multi-workflow.md",
+  "to": "5DV-Commandz/productivity-knowledge/knowledge-research/multi-workflow.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/orch-add-feature.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/orch-add-feature.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/orch-build-mvp.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/orch-build-mvp.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/orch-change-feature.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/orch-change-feature.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/orch-fix-defect.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/orch-fix-defect.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/orch-refine-code.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/orch-refine-code.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/plan-prd.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/plan-prd.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/plan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/pm2.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/pm2.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/pr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/pr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/project-init.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/project-init.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/projects.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/projects.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/promote.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/promote.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prp-commit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prp-commit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prp-implement.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prp-implement.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prp-plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prp-plan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prp-pr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prp-pr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prp-prd.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prp-prd.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/prune.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prune.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/python-review.md",
+  "to": "5DV-Commandz/software-engineering/languages/python-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/quality-gate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/quality-gate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/react-build.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/react-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/react-review.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/react-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/react-test.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/react-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/refactor-clean.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/refactor-clean.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/resume-session.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/resume-session.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/review-pr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/review-pr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/rust-build.md",
+  "to": "5DV-Commandz/software-engineering/languages/rust-build.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/rust-review.md",
+  "to": "5DV-Commandz/software-engineering/languages/rust-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/rust-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/rust-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/santa-loop.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/santa-loop.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/save-session.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/save-session.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/security-scan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/security-scan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/sessions.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/sessions.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/setup-pm.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/setup-pm.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/skill-create.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/skill-create.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/skill-health.md",
+  "to": "5DV-Commandz/business-operations/industry-solutions/skill-health.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/test-coverage.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-coverage.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/update-codemaps.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/update-codemaps.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/update-docs.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/update-docs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-02/vue-review.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/vue-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/adr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/adr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/design-review.md",
+  "to": "5DV-Commandz/creative-media/design-ux/design-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/diagram.md",
+  "to": "5DV-Commandz/productivity-knowledge/diagrams-visuals/diagram.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/migrate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/migrate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/plan--from-CCT-10.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/architecture/refactor.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/refactor.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/devops/ci-pipeline.md",
+  "to": "5DV-Commandz/cloud-infrastructure/devops-cicd/ci-pipeline.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/devops/deploy.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/deploy.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/devops/dockerfile.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/dockerfile.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/devops/k8s-manifest.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/k8s-manifest.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/devops/monitor.md",
+  "to": "5DV-Commandz/cloud-infrastructure/observability-sre/monitor.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/documentation/api-docs.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/api-docs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/documentation/doc-gen.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/doc-gen.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/documentation/memory-bank.md",
+  "to": "5DV-Commandz/ai-engineering/context-memory/memory-bank.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/documentation/onboard.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/onboard.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/documentation/update-codemap.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/update-codemap.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/changelog.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/changelog.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/commit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/commit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/fix-issue.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-issue.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/pr-create.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/pr-create.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/pr-review.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/pr-review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/release.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/release.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/git/worktree.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/worktree.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/refactoring/cleanup.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/cleanup.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/refactoring/dead-code.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/dead-code.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/refactoring/extract.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/extract.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/refactoring/rename.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/rename.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/refactoring/simplify.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/simplify.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/security/audit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/audit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/security/csp.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/csp.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/security/dependency-audit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/dependency-audit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/security/hardening.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/hardening.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/security/secrets-scan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/secrets-scan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/e2e.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/e2e.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/integration-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/integration-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/snapshot-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/snapshot-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/tdd.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/tdd.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/test-coverage.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-coverage--from-CCT-10.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/testing/test-fix.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-fix.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/workflow/checkpoint.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/checkpoint--from-CCT-10.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/workflow/orchestrate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/orchestrate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-10/workflow/wrap-up.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/wrap-up.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/a11y-audit/generate-report.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-report.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/a11y-audit/run-audit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/run-audit.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/accessibility-checker/a11y-scan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/a11y-scan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/accessibility-checker/aria-fix.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/aria-fix.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/adr-writer/list-adrs.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/list-adrs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/adr-writer/write-adr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/write-adr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ai-prompt-lab/improve-prompt.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/improve-prompt.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ai-prompt-lab/test-prompt.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-prompt.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/analytics-reporter/dashboard.md",
+  "to": "5DV-Commandz/data-analytics/analytics-bi/dashboard.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/analytics-reporter/report.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/report.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/android-developer/add-viewmodel.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-viewmodel.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/android-developer/create-activity.md",
+  "to": "5DV-Commandz/software-engineering/mobile/create-activity.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-architect/design-api.md",
+  "to": "5DV-Commandz/software-engineering/architecture-design/design-api.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-architect/generate-openapi.md",
+  "to": "5DV-Commandz/software-engineering/api-development/generate-openapi.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-benchmarker/benchmark.md",
+  "to": "5DV-Commandz/ai-engineering/evals-observability/benchmark.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-benchmarker/report.md",
+  "to": "5DV-Commandz/ai-engineering/evals-observability/report.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-reference/generate-api-ref.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-api-ref.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-tester/load-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/load-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/api-tester/test-endpoint.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-endpoint.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/aws-helper/configure-s3.md",
+  "to": "5DV-Commandz/cloud-infrastructure/aws/configure-s3.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/aws-helper/setup-lambda.md",
+  "to": "5DV-Commandz/cloud-infrastructure/aws/setup-lambda.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/azure-helper/configure-blob.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/configure-blob.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/azure-helper/setup-functions.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/setup-functions.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/backend-architect/add-endpoint.md",
+  "to": "5DV-Commandz/software-engineering/api-development/add-endpoint.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/backend-architect/design-service.md",
+  "to": "5DV-Commandz/software-engineering/backend-api/design-service.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/bug-detective/debug.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/debug.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/bug-detective/trace.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/trace.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/bundle-analyzer/analyze-bundle.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-bundle.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/bundle-analyzer/tree-shake.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/tree-shake.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/changelog-gen/generate-changelog.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-changelog.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/changelog-writer/write-changelog.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/write-changelog.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ci-debugger/analyze-ci-failure.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-ci-failure.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ci-debugger/fix-pipeline.md",
+  "to": "5DV-Commandz/cloud-infrastructure/devops-cicd/fix-pipeline.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-architect/architect.md",
+  "to": "5DV-Commandz/software-engineering/architecture-design/architect.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-architect/diagram.md",
+  "to": "5DV-Commandz/productivity-knowledge/diagrams-visuals/diagram--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-explainer/annotate.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/annotate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-explainer/explain.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/explain.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-guardian/review.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-guardian/security-scan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/security-scan--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/code-review-assistant/review.md",
+  "to": "5DV-Commandz/software-engineering/code-quality/review.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/codebase-documenter/document-all.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/document-all.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/color-contrast/check-contrast.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/check-contrast.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/color-contrast/suggest-colors.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/suggest-colors.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/commit-commands/amend.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/amend.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/commit-commands/commit-push.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/commit-push.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/complexity-reducer/analyze-complexity.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-complexity.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/complexity-reducer/simplify-fn.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/simplify-fn.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/compliance-checker/check-gdpr.md",
+  "to": "5DV-Commandz/security-compliance/compliance-privacy/check-gdpr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/compliance-checker/check-soc2.md",
+  "to": "5DV-Commandz/security-compliance/compliance-privacy/check-soc2.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/content-creator/social-media.md",
+  "to": "5DV-Commandz/business-operations/marketing-content/social-media.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/content-creator/write-post.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/write-post.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/context7-docs/fetch-docs.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fetch-docs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/contract-tester/create-contract.md",
+  "to": "5DV-Commandz/business-operations/industry-solutions/create-contract.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/contract-tester/verify-contract.md",
+  "to": "5DV-Commandz/business-operations/industry-solutions/verify-contract.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/create-worktrees/worktree-clean.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/worktree-clean.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/create-worktrees/worktree-create.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/worktree-create.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/cron-scheduler/create-cron.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-cron.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/cron-scheduler/validate-schedule.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/validate-schedule.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/css-cleaner/consolidate.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/consolidate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/css-cleaner/find-unused-css.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/find-unused-css.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/data-privacy/anonymize.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/anonymize.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/data-privacy/audit-pii.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/audit-pii.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/database-optimizer/add-index.md",
+  "to": "5DV-Commandz/software-engineering/performance/add-index.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/database-optimizer/analyze-query.md",
+  "to": "5DV-Commandz/software-engineering/performance/analyze-query.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/dead-code-finder/find-dead-code.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/find-dead-code.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/dead-code-finder/remove-dead-code.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/remove-dead-code.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/debug-session/bisect.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/bisect.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/debug-session/debug.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/debug.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/dependency-manager/audit-deps.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/audit-deps.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/dependency-manager/update-deps.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/update-deps.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/deploy-pilot/ci-pipeline.md",
+  "to": "5DV-Commandz/cloud-infrastructure/devops-cicd/ci-pipeline--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/deploy-pilot/dockerfile.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/dockerfile--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/deploy-pilot/k8s-manifest.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/k8s-manifest--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/desktop-app/scaffold-desktop.md",
+  "to": "5DV-Commandz/software-engineering/desktop-tooling/scaffold-desktop.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/devops-automator/automate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/automate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/devops-automator/health-check.md",
+  "to": "5DV-Commandz/business-operations/industry-solutions/health-check.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/discuss/discuss.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/discuss.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/doc-forge/api-docs.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/api-docs--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/doc-forge/generate-docs.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-docs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/doc-forge/update-readme.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/update-readme.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/docker-helper/build-image.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/build-image.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/docker-helper/optimize-dockerfile.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/optimize-dockerfile.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/double-check/verify.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/verify.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/e2e-runner/record-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/record-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/e2e-runner/run-e2e.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/run-e2e.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/embedding-manager/generate-embeddings.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-embeddings.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/embedding-manager/search-similar.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/search-similar.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/env-manager/env-setup.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/env-setup.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/env-manager/env-validate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/env-validate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/env-sync/diff-env.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/diff-env.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/env-sync/sync-env.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/sync-env.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/experiment-tracker/compare.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/compare.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/experiment-tracker/track.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/track.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/explore/explore.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/explore.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/explore/map.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/map.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/feature-dev/complete.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/complete.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/feature-dev/implement.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/implement.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/finance-tracker/report-cost.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/report-cost.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/finance-tracker/track-cost.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/track-cost.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/fix-github-issue/fix-issue.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-issue--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/fix-pr/fix-comments.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-comments.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/flutter-mobile/create-widget.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-widget.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/flutter-mobile/platform-channel.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/platform-channel.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/frontend-developer/create-component.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/create-component.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/frontend-developer/style.md",
+  "to": "5DV-Commandz/creative-media/design-ux/style.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/gcp-helper/configure-gcs.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/configure-gcs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/gcp-helper/setup-cloud-run.md",
+  "to": "5DV-Commandz/cloud-infrastructure/gcp/setup-cloud-run.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/git-flow/flow-release.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/flow-release.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/git-flow/flow-start.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/flow-start.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/github-issue-manager/create-issue.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-issue.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/github-issue-manager/triage-issues.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/triage-issues.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/helm-charts/create-chart.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-chart.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/helm-charts/upgrade-chart.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/upgrade-chart.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/import-organizer/organize.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/organize.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/infrastructure-maintainer/audit-infra.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/audit-infra.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/infrastructure-maintainer/update-infra.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/update-infra.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ios-developer/add-model.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-model.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ios-developer/create-view.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-view.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/k8s-helper/debug-pod.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/debug-pod.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/k8s-helper/generate-manifest.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/generate-manifest.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/license-checker/check-licenses.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/check-licenses.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/license-checker/generate-notice.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-notice.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/lighthouse-runner/fix-issues.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-issues.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/lighthouse-runner/run-audit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/run-audit--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/linear-helper/create-ticket.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-ticket.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/linear-helper/update-status.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/update-status.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/load-tester/generate-report.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/generate-report.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/load-tester/run-load-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/run-load-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/memory-profiler/find-leaks.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/find-leaks.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/memory-profiler/profile-memory.md",
+  "to": "5DV-Commandz/ai-engineering/context-memory/profile-memory.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/migrate-tool/code-migrate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/code-migrate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/migrate-tool/db-migrate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/db-migrate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/migration-generator/create-migration.md",
+  "to": "5DV-Commandz/data-analytics/database-migration/create-migration.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/migration-generator/rollback.md",
+  "to": "5DV-Commandz/data-analytics/database-migration/rollback.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/model-context-protocol/add-tool.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-tool.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/model-context-protocol/create-server.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-server.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/model-evaluator/compare-models.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/compare-models.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/model-evaluator/evaluate-model.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/evaluate-model.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/monitoring-setup/create-dashboard.md",
+  "to": "5DV-Commandz/data-analytics/analytics-bi/create-dashboard.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/monitoring-setup/setup-monitoring.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/setup-monitoring.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/monorepo-manager/affected.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/affected.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/monorepo-manager/sync-versions.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/sync-versions.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/mutation-tester/mutate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/mutate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/n8n-workflow/create-workflow.md",
+  "to": "5DV-Commandz/business-operations/workflow-automation/create-workflow.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/onboarding-guide/create-guide.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-guide.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/openapi-expert/generate-spec.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-spec.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/openapi-expert/validate-spec.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/validate-spec.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/optimize/optimize-perf.md",
+  "to": "5DV-Commandz/software-engineering/performance/optimize-perf.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/optimize/optimize-size.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/optimize-size.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/perf-profiler/optimize.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/optimize.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/perf-profiler/profile.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/profile.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/performance-monitor/benchmark.md",
+  "to": "5DV-Commandz/ai-engineering/evals-observability/benchmark--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/performance-monitor/profile-api.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/profile-api.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/plan/estimate.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/estimate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/plan/plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/plan--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/pr-reviewer/approve-pr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/approve-pr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/pr-reviewer/review-pr.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/review-pr--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/product-shipper/launch-checklist.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/launch-checklist.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/product-shipper/ship.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/ship.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/project-scaffold/add-feature.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-feature.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/project-scaffold/scaffold.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/scaffold.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/prompt-optimizer/analyze-prompt.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-prompt.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/prompt-optimizer/optimize-prompt.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/optimize-prompt.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/python-expert/refactor-py.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/refactor-py.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/python-expert/type-hints.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/type-hints.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/query-optimizer/explain-plan.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/explain-plan.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/query-optimizer/optimize-query.md",
+  "to": "5DV-Commandz/data-analytics/databases/optimize-query.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/rag-builder/create-retriever.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-retriever.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/rag-builder/index-docs.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/index-docs.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/rapid-prototyper/mockup.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/mockup.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/rapid-prototyper/prototype.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prototype.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/react-native-dev/create-screen.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-screen.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/react-native-dev/native-module.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/native-module.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/readme-generator/generate-readme.md",
+  "to": "5DV-Commandz/productivity-knowledge/documentation/generate-readme.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/refactor-engine/extract-fn.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/extract-fn.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/refactor-engine/simplify.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/simplify--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/regex-builder/build-regex.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/build-regex.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/regex-builder/test-regex.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-regex.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/release-manager/bump-version.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/bump-version.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/release-manager/release.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/release--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/responsive-designer/add-breakpoints.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-breakpoints.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/responsive-designer/test-responsive.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-responsive.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/schema-designer/design-schema.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/design-schema.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/schema-designer/generate-erd.md",
+  "to": "5DV-Commandz/productivity-knowledge/diagrams-visuals/generate-erd.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/screen-reader-tester/fix-aria.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-aria.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/screen-reader-tester/test-sr.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/test-sr.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/security-guidance/fix-vulnerability.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/fix-vulnerability.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/security-guidance/security-check.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/security-check.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/seed-generator/generate-seeds.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-seeds.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/slack-notifier/create-thread.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-thread.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/slack-notifier/send-update.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/send-update.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/smart-commit/changelog.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/changelog--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/smart-commit/commit.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/commit--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/sprint-prioritizer/plan-sprint.md",
+  "to": "5DV-Commandz/productivity-knowledge/project-management/plan-sprint.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/sprint-prioritizer/prioritize.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/prioritize.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/technical-sales/create-demo.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/create-demo.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/technical-sales/write-proposal.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/write-proposal.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/terraform-helper/create-module.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/create-module.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/terraform-helper/plan-apply.md",
+  "to": "5DV-Commandz/cloud-infrastructure/platform-engineering/plan-apply.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/test-data-generator/generate-data.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/generate-data.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/test-data-generator/seed-db.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/seed-db.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/test-results-analyzer/analyze-failures.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-failures.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/test-writer/integration-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/integration-test--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/test-writer/unit-test.md",
+  "to": "5DV-Commandz/software-engineering/testing-qa/unit-test.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/tool-evaluator/compare-tools.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/compare-tools.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/tool-evaluator/evaluate.md",
+  "to": "5DV-Commandz/productivity-knowledge/personal-productivity/evaluate.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/type-migrator/add-types.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/add-types.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/type-migrator/migrate-file.md",
+  "to": "5DV-Commandz/software-engineering/languages/migrate-file.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ui-designer/implement-design.md",
+  "to": "5DV-Commandz/creative-media/design-ux/implement-design.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/ultrathink/think.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/think.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/unit-test-generator/generate-tests.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/generate-tests.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/update-branch/rebase.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/rebase.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/vision-specialist/analyze-screenshot.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-screenshot.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/vision-specialist/extract-text.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/extract-text.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/visual-regression/capture-baseline.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/capture-baseline.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/visual-regression/compare.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/compare--from-CCT-plugins.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/web-dev/add-page.md",
+  "to": "5DV-Commandz/business-operations/marketing-content/add-page.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/web-dev/scaffold-app.md",
+  "to": "5DV-Commandz/software-engineering/frontend-web/scaffold-app.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/workflow-optimizer/analyze-workflow.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/analyze-workflow.md"
+ },
+ {
+  "from": "5DV-Commandz/from-CCT-plugins/workflow-optimizer/suggest-improvements.md",
+  "to": "5DV-Commandz/software-engineering/dev-workflow/suggest-improvements.md"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/crypto-defi.json",
+  "to": "5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/data-science.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/data-science.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/design.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/design.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/devops.json",
+  "to": "5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/ecommerce.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/ecommerce.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/finance.json",
+  "to": "5DV-MCPz/business-operations/finance-trading/finance.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/frontend.json",
+  "to": "5DV-MCPz/software-engineering/frontend-web/frontend.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/fullstack.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/fullstack.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/kubernetes.json",
+  "to": "5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/llm-cost.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/llm-cost.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/mobile.json",
+  "to": "5DV-MCPz/software-engineering/mobile/mobile.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/observability.json",
+  "to": "5DV-MCPz/cloud-infrastructure/observability-sre/observability.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/recommended.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/recommended.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/research.json",
+  "to": "5DV-MCPz/productivity-knowledge/knowledge-research/research.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/security.json",
+  "to": "5DV-MCPz/ai-engineering/mcp-development/security.json"
+ },
+ {
+  "from": "5DV-MCPz/from-CCT-10/workflow-automation.json",
+  "to": "5DV-MCPz/business-operations/workflow-automation/workflow-automation.json"
+ },
+ {
+  "from": "5DV-Promptz/magicpath-landing-pages-task-prompt.md",
+  "to": "5DV-Promptz/ai-engineering/prompt-engineering/magicpath-landing-pages-task-prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/from-02/build-fix.prompt.md",
+  "to": "5DV-Promptz/ai-engineering/prompt-engineering/build-fix.prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/from-02/plan.prompt.md",
+  "to": "5DV-Promptz/ai-engineering/prompt-engineering/plan.prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/from-02/refactor.prompt.md",
+  "to": "5DV-Promptz/ai-engineering/prompt-engineering/refactor.prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/from-02/security-review.prompt.md",
+  "to": "5DV-Promptz/ai-engineering/prompt-engineering/security-review.prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/from-02/tdd.prompt.md",
+  "to": "5DV-Promptz/software-engineering/testing-qa/tdd.prompt.md"
+ },
+ {
+  "from": "5DV-Promptz/tools/capture-thought.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/capture-thought.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/composio-tool.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/composio-tool.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/delegate-tool.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/delegate-tool.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/guardrail.ts",
+  "to": "5DV-Promptz/security-compliance/ai-agent-security/guardrail.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/honcho-query.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/honcho-query.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/memory-get-mcp.ts",
+  "to": "5DV-Promptz/ai-engineering/mcp-development/memory-get-mcp.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/memory-search-shim.ts",
+  "to": "5DV-Promptz/ai-engineering/context-memory/memory-search-shim.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/morning-set.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/morning-set.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/onboard.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/onboard.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/queue-action.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/queue-action.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/queue-add.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/queue-add.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/queue-check.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/queue-check.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/queue-steer.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/queue-steer.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/self-repair.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/self-repair.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/tasks-tool.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/tasks-tool.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/team-memory.ts",
+  "to": "5DV-Promptz/ai-engineering/context-memory/team-memory.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/team-message.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/team-message.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/trust-rate.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/trust-rate.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/workspace-query.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/workspace-query.ts"
+ },
+ {
+  "from": "5DV-Promptz/tools/x-read.ts",
+  "to": "5DV-Promptz/ai-engineering/agent-development/x-read.ts"
+ },
+ {
+  "from": "5DV-Hookz/from-CCT-10",
+  "to": "5DV-Hookz/ai-engineering/claude-code/from-CCT-10"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/from-CCT-10",
+  "to": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10"
+ },
+ {
+  "from": "5DV-Hookz/from-01-plugins/hyperflow",
+  "to": "5DV-Hookz/ai-engineering/claude-code/from-01-plugins-hyperflow"
+ },
+ {
+  "from": "5DV-Hookz/after-edit-lint.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js"
+ },
+ {
+  "from": "5DV-Hookz/secret-scanner.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/secret-scanner.js"
+ },
+ {
+  "from": "5DV-Hookz/session-start.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/session-start.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks.json"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/auto-test.js",
+  "to": "5DV-Hookz/software-engineering/testing-qa/auto-test.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/block-dev-server.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/block-dev-server.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/block-md-creation.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/block-md-creation.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/bundle-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/bundle-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/commit-guard.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/commit-guard.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/context-loader.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/context-loader.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/learning-log.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/learning-log.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/lint-fix.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/lint-fix.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/notification-log.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/notification-log.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/post-edit-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/post-edit-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/pre-compact.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/pre-compact.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/pre-push-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/pre-push-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/prompt-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/prompt-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/secret-scanner.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/session-end.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/session-end.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/session-start.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/smart-approve.py",
+  "to": "5DV-Hookz/ai-engineering/claude-code/smart-approve.py"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/stop-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/stop-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/suggest-compact.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/suggest-compact.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/ai-engineering-from-CCT-10/scripts/type-check.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/type-check.js"
+ },
+ {
+  "from": "5DV-Hookz/ai-engineering/claude-code/from-01-plugins-hyperflow/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--ai-engineering.json"
+ },
+ {
+  "from": "5DV-Hookz/from-02/adapter.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/adapter.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/after-file-edit.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/after-file-edit.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/after-mcp-execution.js",
+  "to": "5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/after-shell-execution.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/after-tab-file-edit.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-mcp-execution.js",
+  "to": "5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-read-file.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/before-read-file.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-shell-execution-block-no-verify.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-shell-execution.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-submit-prompt.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/before-tab-file-read.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/pre-compact.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/session-end.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/session-start.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/stop.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/stop.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/subagent-start.js",
+  "to": "5DV-Hookz/ai-engineering/agent-development/subagent-start.js"
+ },
+ {
+  "from": "5DV-Hookz/from-02/subagent-stop.js",
+  "to": "5DV-Hookz/ai-engineering/agent-development/subagent-stop.js"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/dependency-license-checker/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/fix-broken-links/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-2.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/governance-audit/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-3.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/secrets-scanner/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-4.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/session-auto-commit/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-5.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/session-logger/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-6.json"
+ },
+ {
+  "from": "5DV-Hookz/from-copilot-12/tool-guardian/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--from-copilot-12-7.json"
+ },
+ {
+  "from": "5DV-Hookz/hooks/eco-config.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/eco-config.json"
+ },
+ {
+  "from": "5DV-Hookz/hooks/eco-models.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/eco-models.json"
+ },
+ {
+  "from": "5DV-Hookz/hooks/eco.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/eco.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/honey-session.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/honey-session.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/honey-state.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/honey-state.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/hooks.json",
+  "to": "5DV-Hookz/ai-engineering/claude-code/hooks--hooks.json"
+ },
+ {
+  "from": "5DV-Hookz/hooks/logcompress-hook.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/logcompress.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/logcompress.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/logcompress.test.js",
+  "to": "5DV-Hookz/software-engineering/testing-qa/logcompress.test.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/precompress-cli.js",
+  "to": "5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/precompress.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/precompress.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/precompress.test.js",
+  "to": "5DV-Hookz/software-engineering/testing-qa/precompress.test.js"
+ },
+ {
+  "from": "5DV-Hookz/hooks/statusline.js",
+  "to": "5DV-Hookz/ai-engineering/claude-code/statusline.js"
+ }
+]

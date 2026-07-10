@@ -6,178 +6,178 @@
   {
    "type": "mcp",
    "name": "crypto-defi",
-   "id": "mcp:5DV-MCPz/from-CCT-10/crypto-defi.json",
+   "id": "mcp:5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/crypto-defi.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/crypto-defi.json"
+   "path": "5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json"
   },
   {
    "type": "mcp",
    "name": "data-science",
-   "id": "mcp:5DV-MCPz/from-CCT-10/data-science.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/data-science.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/data-science.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/data-science.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/data-science.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/data-science.json"
   },
   {
    "type": "mcp",
    "name": "design",
-   "id": "mcp:5DV-MCPz/from-CCT-10/design.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/design.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/design.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/design.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/design.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/design.json"
   },
   {
    "type": "mcp",
    "name": "devops",
-   "id": "mcp:5DV-MCPz/from-CCT-10/devops.json",
+   "id": "mcp:5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/devops.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/devops.json"
+   "path": "5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json"
   },
   {
    "type": "mcp",
    "name": "ecommerce",
-   "id": "mcp:5DV-MCPz/from-CCT-10/ecommerce.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/ecommerce.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/ecommerce.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/ecommerce.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/ecommerce.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/ecommerce.json"
   },
   {
    "type": "mcp",
    "name": "finance",
-   "id": "mcp:5DV-MCPz/from-CCT-10/finance.json",
+   "id": "mcp:5DV-MCPz/business-operations/finance-trading/finance.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/finance.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/finance.json"
+   "path": "5DV-MCPz/business-operations/finance-trading/finance.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/finance-trading/finance.json"
   },
   {
    "type": "mcp",
    "name": "frontend",
-   "id": "mcp:5DV-MCPz/from-CCT-10/frontend.json",
+   "id": "mcp:5DV-MCPz/software-engineering/frontend-web/frontend.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/frontend.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/frontend.json"
+   "path": "5DV-MCPz/software-engineering/frontend-web/frontend.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/frontend-web/frontend.json"
   },
   {
    "type": "mcp",
    "name": "fullstack",
-   "id": "mcp:5DV-MCPz/from-CCT-10/fullstack.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/fullstack.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/fullstack.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/fullstack.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/fullstack.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/fullstack.json"
   },
   {
    "type": "mcp",
    "name": "kubernetes",
-   "id": "mcp:5DV-MCPz/from-CCT-10/kubernetes.json",
+   "id": "mcp:5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/kubernetes.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/kubernetes.json"
+   "path": "5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json"
   },
   {
    "type": "mcp",
    "name": "llm-cost",
-   "id": "mcp:5DV-MCPz/from-CCT-10/llm-cost.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/llm-cost.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/llm-cost.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/llm-cost.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/llm-cost.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/llm-cost.json"
   },
   {
    "type": "mcp",
    "name": "mobile",
-   "id": "mcp:5DV-MCPz/from-CCT-10/mobile.json",
+   "id": "mcp:5DV-MCPz/software-engineering/mobile/mobile.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/mobile.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/mobile.json"
+   "path": "5DV-MCPz/software-engineering/mobile/mobile.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/mobile/mobile.json"
   },
   {
    "type": "mcp",
    "name": "observability",
-   "id": "mcp:5DV-MCPz/from-CCT-10/observability.json",
+   "id": "mcp:5DV-MCPz/cloud-infrastructure/observability-sre/observability.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/observability.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/observability.json"
+   "path": "5DV-MCPz/cloud-infrastructure/observability-sre/observability.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/observability-sre/observability.json"
   },
   {
    "type": "mcp",
    "name": "recommended",
-   "id": "mcp:5DV-MCPz/from-CCT-10/recommended.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/recommended.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/recommended.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/recommended.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/recommended.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/recommended.json"
   },
   {
    "type": "mcp",
    "name": "research",
-   "id": "mcp:5DV-MCPz/from-CCT-10/research.json",
+   "id": "mcp:5DV-MCPz/productivity-knowledge/knowledge-research/research.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/research.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/research.json"
+   "path": "5DV-MCPz/productivity-knowledge/knowledge-research/research.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/productivity-knowledge/knowledge-research/research.json"
   },
   {
    "type": "mcp",
    "name": "security",
-   "id": "mcp:5DV-MCPz/from-CCT-10/security.json",
+   "id": "mcp:5DV-MCPz/ai-engineering/mcp-development/security.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/security.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/security.json"
+   "path": "5DV-MCPz/ai-engineering/mcp-development/security.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/security.json"
   },
   {
    "type": "mcp",
    "name": "workflow-automation",
-   "id": "mcp:5DV-MCPz/from-CCT-10/workflow-automation.json",
+   "id": "mcp:5DV-MCPz/business-operations/workflow-automation/workflow-automation.json",
    "bucket": "5DV-MCPz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-MCPz/from-CCT-10/workflow-automation.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/workflow-automation.json"
+   "path": "5DV-MCPz/business-operations/workflow-automation/workflow-automation.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/workflow-automation/workflow-automation.json"
   }
  ]
 }

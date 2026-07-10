@@ -1,0 +1,470 @@
+[
+ {
+  "from": "a11y-scan.md",
+  "to": "software-engineering/frontend-web/a11y-scan.md"
+ },
+ {
+  "from": "add-breakpoints.md",
+  "to": "software-engineering/frontend-web/add-breakpoints.md"
+ },
+ {
+  "from": "add-model.md",
+  "to": "ai-engineering/agent-development/add-model.md"
+ },
+ {
+  "from": "add-tool.md",
+  "to": "ai-engineering/agent-development/add-tool.md"
+ },
+ {
+  "from": "add-viewmodel.md",
+  "to": "software-engineering/frontend-web/add-viewmodel.md"
+ },
+ {
+  "from": "adr.md",
+  "to": "productivity-knowledge/documentation/adr.md"
+ },
+ {
+  "from": "analyze-bundle.md",
+  "to": "software-engineering/performance/analyze-bundle.md"
+ },
+ {
+  "from": "analyze-ci-failure.md",
+  "to": "software-engineering/testing-qa/analyze-ci-failure.md"
+ },
+ {
+  "from": "analyze-complexity.md",
+  "to": "software-engineering/code-quality/analyze-complexity.md"
+ },
+ {
+  "from": "analyze-failures.md",
+  "to": "software-engineering/testing-qa/analyze-failures.md"
+ },
+ {
+  "from": "analyze-prompt.md",
+  "to": "ai-engineering/prompt-engineering/analyze-prompt.md"
+ },
+ {
+  "from": "anonymize.md",
+  "to": "security-compliance/compliance-privacy/anonymize.md"
+ },
+ {
+  "from": "aria-fix.md",
+  "to": "software-engineering/frontend-web/aria-fix.md"
+ },
+ {
+  "from": "audit-deps.md",
+  "to": "security-compliance/application-security/audit-deps.md"
+ },
+ {
+  "from": "audit-infra.md",
+  "to": "cloud-infrastructure/devops-cicd/audit-infra.md"
+ },
+ {
+  "from": "audit-pii.md",
+  "to": "security-compliance/compliance-privacy/audit-pii.md"
+ },
+ {
+  "from": "build-image.md",
+  "to": "cloud-infrastructure/devops-cicd/build-image.md"
+ },
+ {
+  "from": "build-regex.md",
+  "to": "software-engineering/languages/build-regex.md"
+ },
+ {
+  "from": "capture-baseline.md",
+  "to": "software-engineering/testing-qa/capture-baseline.md"
+ },
+ {
+  "from": "changelog--from-CCT-plugins.md",
+  "to": "productivity-knowledge/documentation/changelog--from-CCT-plugins.md"
+ },
+ {
+  "from": "changelog.md",
+  "to": "productivity-knowledge/documentation/changelog.md"
+ },
+ {
+  "from": "check-contrast.md",
+  "to": "software-engineering/frontend-web/check-contrast.md"
+ },
+ {
+  "from": "check-licenses.md",
+  "to": "security-compliance/application-security/check-licenses.md"
+ },
+ {
+  "from": "code-migrate.md",
+  "to": "data-analytics/databases/code-migrate.md"
+ },
+ {
+  "from": "compare-models.md",
+  "to": "ai-engineering/agent-development/compare-models.md"
+ },
+ {
+  "from": "compare-tools.md",
+  "to": "ai-engineering/agent-development/compare-tools.md"
+ },
+ {
+  "from": "configure-blob.md",
+  "to": "cloud-infrastructure/devops-cicd/configure-blob.md"
+ },
+ {
+  "from": "configure-gcs.md",
+  "to": "cloud-infrastructure/devops-cicd/configure-gcs.md"
+ },
+ {
+  "from": "cost-report.md",
+  "to": "ai-engineering/evals-observability/cost-report.md"
+ },
+ {
+  "from": "cpp-build.md",
+  "to": "software-engineering/languages/cpp-build.md"
+ },
+ {
+  "from": "create-chart.md",
+  "to": "productivity-knowledge/diagrams-visuals/create-chart.md"
+ },
+ {
+  "from": "create-cron.md",
+  "to": "cloud-infrastructure/devops-cicd/create-cron.md"
+ },
+ {
+  "from": "create-guide.md",
+  "to": "productivity-knowledge/documentation/create-guide.md"
+ },
+ {
+  "from": "create-retriever.md",
+  "to": "data-analytics/databases/create-retriever.md"
+ },
+ {
+  "from": "create-screen.md",
+  "to": "software-engineering/frontend-web/create-screen.md"
+ },
+ {
+  "from": "create-server.md",
+  "to": "ai-engineering/agent-development/create-server.md"
+ },
+ {
+  "from": "create-view.md",
+  "to": "software-engineering/frontend-web/create-view.md"
+ },
+ {
+  "from": "create-widget.md",
+  "to": "software-engineering/frontend-web/create-widget.md"
+ },
+ {
+  "from": "csp.md",
+  "to": "security-compliance/application-security/csp.md"
+ },
+ {
+  "from": "db-migrate.md",
+  "to": "data-analytics/databases/db-migrate.md"
+ },
+ {
+  "from": "dead-code.md",
+  "to": "software-engineering/code-quality/dead-code.md"
+ },
+ {
+  "from": "dependency-audit.md",
+  "to": "security-compliance/application-security/dependency-audit.md"
+ },
+ {
+  "from": "deploy.md",
+  "to": "cloud-infrastructure/devops-cicd/deploy.md"
+ },
+ {
+  "from": "design-schema.md",
+  "to": "data-analytics/databases/design-schema.md"
+ },
+ {
+  "from": "diff-env.md",
+  "to": "cloud-infrastructure/devops-cicd/diff-env.md"
+ },
+ {
+  "from": "dockerfile--from-CCT-plugins.md",
+  "to": "cloud-infrastructure/devops-cicd/dockerfile--from-CCT-plugins.md"
+ },
+ {
+  "from": "dockerfile.md",
+  "to": "cloud-infrastructure/devops-cicd/dockerfile.md"
+ },
+ {
+  "from": "document-all.md",
+  "to": "productivity-knowledge/documentation/document-all.md"
+ },
+ {
+  "from": "ecc-guide.md",
+  "to": "productivity-knowledge/documentation/ecc-guide.md"
+ },
+ {
+  "from": "env-setup.md",
+  "to": "cloud-infrastructure/devops-cicd/env-setup.md"
+ },
+ {
+  "from": "env-validate.md",
+  "to": "cloud-infrastructure/devops-cicd/env-validate.md"
+ },
+ {
+  "from": "evaluate-model.md",
+  "to": "ai-engineering/agent-development/evaluate-model.md"
+ },
+ {
+  "from": "extract-fn.md",
+  "to": "software-engineering/code-quality/extract-fn.md"
+ },
+ {
+  "from": "fetch-docs.md",
+  "to": "productivity-knowledge/documentation/fetch-docs.md"
+ },
+ {
+  "from": "find-dead-code.md",
+  "to": "software-engineering/code-quality/find-dead-code.md"
+ },
+ {
+  "from": "find-leaks.md",
+  "to": "security-compliance/application-security/find-leaks.md"
+ },
+ {
+  "from": "fix-aria.md",
+  "to": "software-engineering/frontend-web/fix-aria.md"
+ },
+ {
+  "from": "fix-vulnerability.md",
+  "to": "security-compliance/application-security/fix-vulnerability.md"
+ },
+ {
+  "from": "generate-api-ref.md",
+  "to": "productivity-knowledge/documentation/generate-api-ref.md"
+ },
+ {
+  "from": "generate-changelog.md",
+  "to": "productivity-knowledge/documentation/generate-changelog.md"
+ },
+ {
+  "from": "generate-docs.md",
+  "to": "productivity-knowledge/documentation/generate-docs.md"
+ },
+ {
+  "from": "generate-embeddings.md",
+  "to": "data-analytics/data-engineering/generate-embeddings.md"
+ },
+ {
+  "from": "generate-notice.md",
+  "to": "productivity-knowledge/documentation/generate-notice.md"
+ },
+ {
+  "from": "generate-seeds.md",
+  "to": "data-analytics/databases/generate-seeds.md"
+ },
+ {
+  "from": "generate-spec.md",
+  "to": "productivity-knowledge/documentation/generate-spec.md"
+ },
+ {
+  "from": "generate-tests.md",
+  "to": "software-engineering/testing-qa/generate-tests.md"
+ },
+ {
+  "from": "hardening.md",
+  "to": "security-compliance/application-security/hardening.md"
+ },
+ {
+  "from": "improve-prompt.md",
+  "to": "ai-engineering/prompt-engineering/improve-prompt.md"
+ },
+ {
+  "from": "index-docs.md",
+  "to": "productivity-knowledge/documentation/index-docs.md"
+ },
+ {
+  "from": "list-adrs.md",
+  "to": "productivity-knowledge/documentation/list-adrs.md"
+ },
+ {
+  "from": "make-builder.md",
+  "to": "business-operations/workflow-automation/make-builder.md"
+ },
+ {
+  "from": "migrate.md",
+  "to": "data-analytics/databases/migrate.md"
+ },
+ {
+  "from": "mutate.md",
+  "to": "software-engineering/code-quality/mutate.md"
+ },
+ {
+  "from": "native-module.md",
+  "to": "software-engineering/languages/native-module.md"
+ },
+ {
+  "from": "optimize-dockerfile.md",
+  "to": "cloud-infrastructure/devops-cicd/optimize-dockerfile.md"
+ },
+ {
+  "from": "optimize-prompt.md",
+  "to": "ai-engineering/prompt-engineering/optimize-prompt.md"
+ },
+ {
+  "from": "optimize-size.md",
+  "to": "software-engineering/performance/optimize-size.md"
+ },
+ {
+  "from": "optimize.md",
+  "to": "software-engineering/performance/optimize.md"
+ },
+ {
+  "from": "platform-channel.md",
+  "to": "software-engineering/frontend-web/platform-channel.md"
+ },
+ {
+  "from": "profile-api.md",
+  "to": "software-engineering/performance/profile-api.md"
+ },
+ {
+  "from": "profile.md",
+  "to": "software-engineering/performance/profile.md"
+ },
+ {
+  "from": "refactor-clean.md",
+  "to": "software-engineering/code-quality/refactor-clean.md"
+ },
+ {
+  "from": "refactor-py.md",
+  "to": "software-engineering/languages/refactor-py.md"
+ },
+ {
+  "from": "refactor.md",
+  "to": "software-engineering/code-quality/refactor.md"
+ },
+ {
+  "from": "remove-dead-code.md",
+  "to": "software-engineering/code-quality/remove-dead-code.md"
+ },
+ {
+  "from": "report-cost.md",
+  "to": "ai-engineering/evals-observability/report-cost.md"
+ },
+ {
+  "from": "roi.md",
+  "to": "business-operations/workflow-automation/roi.md"
+ },
+ {
+  "from": "secrets-scan.md",
+  "to": "security-compliance/application-security/secrets-scan.md"
+ },
+ {
+  "from": "security-check.md",
+  "to": "security-compliance/application-security/security-check.md"
+ },
+ {
+  "from": "security-scan--from-CCT-plugins.md",
+  "to": "security-compliance/application-security/security-scan--from-CCT-plugins.md"
+ },
+ {
+  "from": "security-scan.md",
+  "to": "security-compliance/application-security/security-scan.md"
+ },
+ {
+  "from": "seed-db.md",
+  "to": "data-analytics/databases/seed-db.md"
+ },
+ {
+  "from": "setup-functions.md",
+  "to": "cloud-infrastructure/devops-cicd/setup-functions.md"
+ },
+ {
+  "from": "setup-monitoring.md",
+  "to": "cloud-infrastructure/devops-cicd/setup-monitoring.md"
+ },
+ {
+  "from": "setup-pm.md",
+  "to": "cloud-infrastructure/devops-cicd/setup-pm.md"
+ },
+ {
+  "from": "simplify--from-CCT-plugins.md",
+  "to": "software-engineering/code-quality/simplify--from-CCT-plugins.md"
+ },
+ {
+  "from": "simplify-fn.md",
+  "to": "software-engineering/code-quality/simplify-fn.md"
+ },
+ {
+  "from": "simplify.md",
+  "to": "software-engineering/code-quality/simplify.md"
+ },
+ {
+  "from": "skill-create.md",
+  "to": "ai-engineering/skill-authoring/skill-create.md"
+ },
+ {
+  "from": "sow.md",
+  "to": "business-operations/workflow-automation/sow.md"
+ },
+ {
+  "from": "suggest-colors.md",
+  "to": "software-engineering/frontend-web/suggest-colors.md"
+ },
+ {
+  "from": "suggest-improvements.md",
+  "to": "software-engineering/code-quality/suggest-improvements.md"
+ },
+ {
+  "from": "sync-env.md",
+  "to": "cloud-infrastructure/devops-cicd/sync-env.md"
+ },
+ {
+  "from": "track-cost.md",
+  "to": "ai-engineering/evals-observability/track-cost.md"
+ },
+ {
+  "from": "tree-shake.md",
+  "to": "software-engineering/performance/tree-shake.md"
+ },
+ {
+  "from": "type-hints.md",
+  "to": "software-engineering/languages/type-hints.md"
+ },
+ {
+  "from": "update-codemap.md",
+  "to": "productivity-knowledge/documentation/update-codemap.md"
+ },
+ {
+  "from": "update-codemaps.md",
+  "to": "productivity-knowledge/documentation/update-codemaps.md"
+ },
+ {
+  "from": "update-infra.md",
+  "to": "cloud-infrastructure/devops-cicd/update-infra.md"
+ },
+ {
+  "from": "upgrade-chart.md",
+  "to": "productivity-knowledge/diagrams-visuals/upgrade-chart.md"
+ },
+ {
+  "from": "validate-schedule.md",
+  "to": "cloud-infrastructure/devops-cicd/validate-schedule.md"
+ },
+ {
+  "from": "validate-spec.md",
+  "to": "productivity-knowledge/documentation/validate-spec.md"
+ },
+ {
+  "from": "write-adr.md",
+  "to": "productivity-knowledge/documentation/write-adr.md"
+ },
+ {
+  "from": "write-changelog.md",
+  "to": "productivity-knowledge/documentation/write-changelog.md"
+ },
+ {
+  "from": "write-post.md",
+  "to": "productivity-knowledge/documentation/write-post.md"
+ },
+ {
+  "from": "write-proposal.md",
+  "to": "productivity-knowledge/documentation/write-proposal.md"
+ },
+ {
+  "from": "zap.md",
+  "to": "business-operations/workflow-automation/zap.md"
+ }
+]

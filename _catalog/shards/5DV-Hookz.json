@@ -6,673 +6,673 @@
   {
    "type": "hook",
    "name": "adapter",
-   "id": "hook:5DV-Hookz/from-02/adapter.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/adapter.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/adapter.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/adapter.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/adapter.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/adapter.js"
   },
   {
    "type": "hook",
    "name": "after-edit-lint",
-   "id": "hook:5DV-Hookz/after-edit-lint.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/after-edit-lint.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/after-edit-lint.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js"
   },
   {
    "type": "hook",
    "name": "after-file-edit",
-   "id": "hook:5DV-Hookz/from-02/after-file-edit.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/after-file-edit.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/after-file-edit.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/after-file-edit.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/after-file-edit.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-file-edit.js"
   },
   {
    "type": "hook",
    "name": "after-mcp-execution",
-   "id": "hook:5DV-Hookz/from-02/after-mcp-execution.js",
+   "id": "hook:5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/after-mcp-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/after-mcp-execution.js"
+   "path": "5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js"
   },
   {
    "type": "hook",
    "name": "after-shell-execution",
-   "id": "hook:5DV-Hookz/from-02/after-shell-execution.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/after-shell-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/after-shell-execution.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js"
   },
   {
    "type": "hook",
    "name": "after-tab-file-edit",
-   "id": "hook:5DV-Hookz/from-02/after-tab-file-edit.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/after-tab-file-edit.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/after-tab-file-edit.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js"
   },
   {
    "type": "hook",
    "name": "audit-prompt",
-   "id": "hook:5DV-Hookz/from-copilot-12/governance-audit/audit-prompt.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/governance-audit/audit-prompt.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/governance-audit/audit-prompt.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh"
   },
   {
    "type": "hook",
    "name": "audit-session-end",
-   "id": "hook:5DV-Hookz/from-copilot-12/governance-audit/audit-session-end.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/governance-audit/audit-session-end.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/governance-audit/audit-session-end.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh"
   },
   {
    "type": "hook",
    "name": "audit-session-start",
-   "id": "hook:5DV-Hookz/from-copilot-12/governance-audit/audit-session-start.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/governance-audit/audit-session-start.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/governance-audit/audit-session-start.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh"
   },
   {
    "type": "hook",
    "name": "auto-commit",
-   "id": "hook:5DV-Hookz/from-copilot-12/session-auto-commit/auto-commit.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/session-auto-commit/auto-commit.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/session-auto-commit/auto-commit.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh"
   },
   {
    "type": "hook",
    "name": "auto-test",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/auto-test.js",
+   "id": "hook:5DV-Hookz/software-engineering/testing-qa/auto-test.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/auto-test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/auto-test.js"
+   "path": "5DV-Hookz/software-engineering/testing-qa/auto-test.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/auto-test.js"
   },
   {
    "type": "hook",
    "name": "before-mcp-execution",
-   "id": "hook:5DV-Hookz/from-02/before-mcp-execution.js",
+   "id": "hook:5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-mcp-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-mcp-execution.js"
+   "path": "5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js"
   },
   {
    "type": "hook",
    "name": "before-read-file",
-   "id": "hook:5DV-Hookz/from-02/before-read-file.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/before-read-file.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-read-file.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-read-file.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/before-read-file.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-read-file.js"
   },
   {
    "type": "hook",
    "name": "before-shell-execution",
-   "id": "hook:5DV-Hookz/from-02/before-shell-execution.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-shell-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-shell-execution.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js"
   },
   {
    "type": "hook",
    "name": "before-shell-execution-block-no-verify",
-   "id": "hook:5DV-Hookz/from-02/before-shell-execution-block-no-verify.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-shell-execution-block-no-verify.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-shell-execution-block-no-verify.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js"
   },
   {
    "type": "hook",
    "name": "before-submit-prompt",
-   "id": "hook:5DV-Hookz/from-02/before-submit-prompt.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-submit-prompt.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-submit-prompt.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js"
   },
   {
    "type": "hook",
    "name": "before-tab-file-read",
-   "id": "hook:5DV-Hookz/from-02/before-tab-file-read.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/before-tab-file-read.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/before-tab-file-read.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js"
   },
   {
    "type": "hook",
    "name": "block-dev-server",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/block-dev-server.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/block-dev-server.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/block-dev-server.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/block-dev-server.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/block-dev-server.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-dev-server.js"
   },
   {
    "type": "hook",
    "name": "block-md-creation",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/block-md-creation.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/block-md-creation.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/block-md-creation.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/block-md-creation.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/block-md-creation.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-md-creation.js"
   },
   {
    "type": "hook",
    "name": "bundle-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/bundle-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/bundle-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/bundle-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/bundle-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/bundle-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/bundle-check.js"
   },
   {
    "type": "hook",
    "name": "check-licenses",
-   "id": "hook:5DV-Hookz/from-copilot-12/dependency-license-checker/check-licenses.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/dependency-license-checker/check-licenses.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/dependency-license-checker/check-licenses.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh"
   },
   {
    "type": "hook",
    "name": "commit-guard",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/commit-guard.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/commit-guard.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/commit-guard.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/commit-guard.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/commit-guard.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/commit-guard.js"
   },
   {
    "type": "hook",
    "name": "context-loader",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/context-loader.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/context-loader.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/context-loader.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/context-loader.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/context-loader.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/context-loader.js"
   },
   {
    "type": "hook",
    "name": "eco",
-   "id": "hook:5DV-Hookz/hooks/eco.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/eco.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/eco.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/eco.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/eco.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/eco.js"
   },
   {
    "type": "hook",
    "name": "guard-tool",
-   "id": "hook:5DV-Hookz/from-copilot-12/tool-guardian/guard-tool.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/tool-guardian/guard-tool.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/tool-guardian/guard-tool.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh"
   },
   {
    "type": "hook",
    "name": "honey-session",
-   "id": "hook:5DV-Hookz/hooks/honey-session.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/honey-session.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/honey-session.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/honey-session.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/honey-session.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-session.js"
   },
   {
    "type": "hook",
    "name": "honey-state",
-   "id": "hook:5DV-Hookz/hooks/honey-state.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/honey-state.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/honey-state.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/honey-state.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/honey-state.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-state.js"
   },
   {
    "type": "hook",
    "name": "learning-log",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/learning-log.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/learning-log.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/learning-log.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/learning-log.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/learning-log.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/learning-log.js"
   },
   {
    "type": "hook",
    "name": "link-fix",
-   "id": "hook:5DV-Hookz/from-copilot-12/fix-broken-links/link-fix.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/fix-broken-links/link-fix.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/fix-broken-links/link-fix.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh"
   },
   {
    "type": "hook",
    "name": "lint-fix",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/lint-fix.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/lint-fix.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/lint-fix.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/lint-fix.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/lint-fix.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/lint-fix.js"
   },
   {
    "type": "hook",
    "name": "log-prompt",
-   "id": "hook:5DV-Hookz/from-copilot-12/session-logger/log-prompt.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/session-logger/log-prompt.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/session-logger/log-prompt.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh"
   },
   {
    "type": "hook",
    "name": "log-session-end",
-   "id": "hook:5DV-Hookz/from-copilot-12/session-logger/log-session-end.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/session-logger/log-session-end.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/session-logger/log-session-end.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh"
   },
   {
    "type": "hook",
    "name": "log-session-start",
-   "id": "hook:5DV-Hookz/from-copilot-12/session-logger/log-session-start.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/session-logger/log-session-start.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/session-logger/log-session-start.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh"
   },
   {
    "type": "hook",
    "name": "logcompress",
-   "id": "hook:5DV-Hookz/hooks/logcompress.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/logcompress.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/logcompress.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/logcompress.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/logcompress.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress.js"
   },
   {
    "type": "hook",
    "name": "logcompress-hook",
-   "id": "hook:5DV-Hookz/hooks/logcompress-hook.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/logcompress-hook.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/logcompress-hook.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js"
   },
   {
    "type": "hook",
    "name": "logcompress.test",
-   "id": "hook:5DV-Hookz/hooks/logcompress.test.js",
+   "id": "hook:5DV-Hookz/software-engineering/testing-qa/logcompress.test.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/logcompress.test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/logcompress.test.js"
+   "path": "5DV-Hookz/software-engineering/testing-qa/logcompress.test.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/logcompress.test.js"
   },
   {
    "type": "hook",
    "name": "notification-log",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/notification-log.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/notification-log.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/notification-log.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/notification-log.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/notification-log.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/notification-log.js"
   },
   {
    "type": "hook",
    "name": "post-edit-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/post-edit-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/post-edit-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/post-edit-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/post-edit-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/post-edit-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/post-edit-check.js"
   },
   {
    "type": "hook",
    "name": "pre-compact",
-   "id": "hook:5DV-Hookz/from-02/pre-compact.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/pre-compact.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/pre-compact.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/pre-compact.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/pre-compact.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact.js"
   },
   {
    "type": "hook",
-   "name": "pre-compact",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/pre-compact.js",
+   "name": "pre-compact--from-02",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/pre-compact.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/pre-compact.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js"
   },
   {
    "type": "hook",
    "name": "pre-push-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/pre-push-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/pre-push-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/pre-push-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/pre-push-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/pre-push-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-push-check.js"
   },
   {
    "type": "hook",
    "name": "precompress",
-   "id": "hook:5DV-Hookz/hooks/precompress.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/precompress.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/precompress.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/precompress.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/precompress.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/precompress.js"
   },
   {
    "type": "hook",
    "name": "precompress-cli",
-   "id": "hook:5DV-Hookz/hooks/precompress-cli.js",
+   "id": "hook:5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/precompress-cli.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/precompress-cli.js"
+   "path": "5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js"
   },
   {
    "type": "hook",
    "name": "precompress.test",
-   "id": "hook:5DV-Hookz/hooks/precompress.test.js",
+   "id": "hook:5DV-Hookz/software-engineering/testing-qa/precompress.test.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/precompress.test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/precompress.test.js"
+   "path": "5DV-Hookz/software-engineering/testing-qa/precompress.test.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/precompress.test.js"
   },
   {
    "type": "hook",
    "name": "prompt-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/prompt-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/prompt-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/prompt-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/prompt-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/prompt-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/prompt-check.js"
   },
   {
    "type": "hook",
    "name": "scan-secrets",
-   "id": "hook:5DV-Hookz/from-copilot-12/secrets-scanner/scan-secrets.sh",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-copilot-12/secrets-scanner/scan-secrets.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-copilot-12/secrets-scanner/scan-secrets.sh"
+   "path": "5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh"
   },
   {
    "type": "hook",
    "name": "secret-scanner",
-   "id": "hook:5DV-Hookz/secret-scanner.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/secret-scanner.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/secret-scanner.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/secret-scanner.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/secret-scanner.js"
   },
   {
    "type": "hook",
-   "name": "secret-scanner",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/secret-scanner.js",
+   "name": "secret-scanner--ai-engineering",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/secret-scanner.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/secret-scanner.js"
-  },
-  {
-   "type": "hook",
-   "name": "session-end",
-   "id": "hook:5DV-Hookz/from-02/session-end.js",
-   "bucket": "5DV-Hookz",
-   "vocation": null,
-   "occupation": null,
-   "description": "",
-   "path": "5DV-Hookz/from-02/session-end.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/session-end.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js"
   },
   {
    "type": "hook",
    "name": "session-end",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/session-end.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/session-end.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/session-end.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/session-end.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/session-end.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end.js"
+  },
+  {
+   "type": "hook",
+   "name": "session-end--from-02",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js",
+   "bucket": "5DV-Hookz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js"
   },
   {
    "type": "hook",
    "name": "session-start",
-   "id": "hook:5DV-Hookz/session-start.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/session-start.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/session-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/session-start.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/session-start.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start.js"
   },
   {
    "type": "hook",
-   "name": "session-start",
-   "id": "hook:5DV-Hookz/from-02/session-start.js",
+   "name": "session-start--ai-engineering",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/session-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/session-start.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js"
   },
   {
    "type": "hook",
-   "name": "session-start",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/session-start.js",
+   "name": "session-start--from-02",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/session-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/session-start.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js"
   },
   {
    "type": "hook",
    "name": "smart-approve",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/smart-approve.py",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/smart-approve.py",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/smart-approve.py",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/smart-approve.py"
+   "path": "5DV-Hookz/ai-engineering/claude-code/smart-approve.py",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/smart-approve.py"
   },
   {
    "type": "hook",
    "name": "statusline",
-   "id": "hook:5DV-Hookz/hooks/statusline.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/statusline.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/hooks/statusline.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/hooks/statusline.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/statusline.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/statusline.js"
   },
   {
    "type": "hook",
    "name": "stop",
-   "id": "hook:5DV-Hookz/from-02/stop.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/stop.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/stop.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/stop.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/stop.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop.js"
   },
   {
    "type": "hook",
    "name": "stop-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/stop-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/stop-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/stop-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/stop-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/stop-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop-check.js"
   },
   {
    "type": "hook",
    "name": "subagent-start",
-   "id": "hook:5DV-Hookz/from-02/subagent-start.js",
+   "id": "hook:5DV-Hookz/ai-engineering/agent-development/subagent-start.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/subagent-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/subagent-start.js"
+   "path": "5DV-Hookz/ai-engineering/agent-development/subagent-start.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-start.js"
   },
   {
    "type": "hook",
    "name": "subagent-stop",
-   "id": "hook:5DV-Hookz/from-02/subagent-stop.js",
+   "id": "hook:5DV-Hookz/ai-engineering/agent-development/subagent-stop.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-02/subagent-stop.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-02/subagent-stop.js"
+   "path": "5DV-Hookz/ai-engineering/agent-development/subagent-stop.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-stop.js"
   },
   {
    "type": "hook",
    "name": "suggest-compact",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/suggest-compact.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/suggest-compact.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/suggest-compact.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/suggest-compact.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/suggest-compact.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/suggest-compact.js"
   },
   {
    "type": "hook",
    "name": "type-check",
-   "id": "hook:5DV-Hookz/from-CCT-10/scripts/type-check.js",
+   "id": "hook:5DV-Hookz/ai-engineering/claude-code/type-check.js",
    "bucket": "5DV-Hookz",
    "vocation": null,
    "occupation": null,
    "description": "",
-   "path": "5DV-Hookz/from-CCT-10/scripts/type-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/from-CCT-10/scripts/type-check.js"
+   "path": "5DV-Hookz/ai-engineering/claude-code/type-check.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/type-check.js"
   }
  ]
 }
