@@ -1,0 +1,26 @@
+{
+ "name": "5dv-skillz-github-copilot",
+ "version": "1.0.0",
+ "description": "19 github copilot skills (ai engineering)",
+ "skills": [
+  "agentic-workflows",
+  "code-tour",
+  "copilot-cli-quickstart",
+  "copilot-instructions-blueprint-generator",
+  "copilot-money",
+  "copilot-sdk",
+  "copilot-sdk--antigravity-awesome-skills",
+  "copilot-spaces",
+  "copilot-usage-metrics",
+  "create-implementation-plan",
+  "generate-custom-instructions-from-codebase",
+  "github-copilot-starter",
+  "noob-mode",
+  "prompt-optimizer",
+  "setup-my-iq",
+  "suggest-awesome-github-copilot-agents",
+  "suggest-awesome-github-copilot-instructions",
+  "suggest-awesome-github-copilot-skills",
+  "vardoger-analyze"
+ ]
+}

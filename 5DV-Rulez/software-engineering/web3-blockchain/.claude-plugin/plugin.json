@@ -1,0 +1,12 @@
+{
+ "name": "5dv-rulez-web3-blockchain",
+ "version": "1.0.0",
+ "description": "5 web3 blockchain rules (software engineering)",
+ "rules": [
+  "optimize-rell-blockchain-code-prompt-f.mdc",
+  "solana-wallet-aware.mdc",
+  "solidity-foundry.mdc",
+  "solidity-hardhat.mdc",
+  "xian-smart-contracts-cursor-rules-prompt-file.mdc"
+ ]
+}

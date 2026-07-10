@@ -1,0 +1,22 @@
+{
+ "name": "5dv-agentz-analytics-bi",
+ "version": "1.0.0",
+ "description": "15 analytics bi agents (data analytics)",
+ "agents": [
+  "ab-test-analysis.md",
+  "ai-aqi-analysis-agent",
+  "ai-dashboard-canvas-agent",
+  "ai-data-analysis-agent",
+  "ai-data-visualisation-agent",
+  "amplitude-experiment-implementation.agent.md",
+  "cohort-analysis.md",
+  "data-analyst.md",
+  "data-scientist--voltagent.md",
+  "data-scientist.md",
+  "data-visualization.md",
+  "power-bi-data-modeling-expert.agent.md",
+  "power-bi-dax-expert.agent.md",
+  "power-bi-performance-expert.agent.md",
+  "power-bi-visualization-expert.agent.md"
+ ]
+}

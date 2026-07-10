@@ -1,0 +1,73 @@
+{
+ "bucket": "5DV-Promptz",
+ "total": 6,
+ "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
+ "components": [
+  {
+   "type": "prompt",
+   "name": "build-fix.prompt",
+   "id": "prompt:5DV-Promptz/from-02/build-fix.prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "agent: agent",
+   "path": "5DV-Promptz/from-02/build-fix.prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/from-02/build-fix.prompt.md"
+  },
+  {
+   "type": "prompt",
+   "name": "magicpath-landing-pages-task-prompt",
+   "id": "prompt:5DV-Promptz/magicpath-landing-pages-task-prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "MagicPath_skill.md",
+   "path": "5DV-Promptz/magicpath-landing-pages-task-prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/magicpath-landing-pages-task-prompt.md"
+  },
+  {
+   "type": "prompt",
+   "name": "plan.prompt",
+   "id": "prompt:5DV-Promptz/from-02/plan.prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "agent: agent",
+   "path": "5DV-Promptz/from-02/plan.prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/from-02/plan.prompt.md"
+  },
+  {
+   "type": "prompt",
+   "name": "refactor.prompt",
+   "id": "prompt:5DV-Promptz/from-02/refactor.prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "agent: agent",
+   "path": "5DV-Promptz/from-02/refactor.prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/from-02/refactor.prompt.md"
+  },
+  {
+   "type": "prompt",
+   "name": "security-review.prompt",
+   "id": "prompt:5DV-Promptz/from-02/security-review.prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "agent: agent",
+   "path": "5DV-Promptz/from-02/security-review.prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/from-02/security-review.prompt.md"
+  },
+  {
+   "type": "prompt",
+   "name": "tdd.prompt",
+   "id": "prompt:5DV-Promptz/from-02/tdd.prompt.md",
+   "bucket": "5DV-Promptz",
+   "vocation": null,
+   "occupation": null,
+   "description": "agent: agent",
+   "path": "5DV-Promptz/from-02/tdd.prompt.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/from-02/tdd.prompt.md"
+  }
+ ]
+}

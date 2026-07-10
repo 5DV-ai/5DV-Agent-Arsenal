@@ -1,0 +1,23 @@
+{
+ "name": "5dv-rulez-enterprise-workflows",
+ "version": "1.0.0",
+ "description": "16 enterprise workflows rules (business operations)",
+ "rules": [
+  "pcf-alm.instructions.md",
+  "pcf-api-reference.instructions.md",
+  "pcf-best-practices.instructions.md",
+  "pcf-canvas-apps.instructions.md",
+  "pcf-code-components.instructions.md",
+  "pcf-community-resources.instructions.md",
+  "pcf-dependent-libraries.instructions.md",
+  "pcf-events.instructions.md",
+  "pcf-fluent-modern-theming.instructions.md",
+  "pcf-limitations.instructions.md",
+  "pcf-manifest-schema.instructions.md",
+  "pcf-model-driven-apps.instructions.md",
+  "pcf-overview.instructions.md",
+  "pcf-power-pages.instructions.md",
+  "pcf-sample-components.instructions.md",
+  "power-apps-canvas-yaml.instructions.md"
+ ]
+}

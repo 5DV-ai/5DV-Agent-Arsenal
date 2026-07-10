@@ -1,0 +1,24 @@
+{
+ "name": "5dv-agentz-documentation",
+ "version": "1.0.0",
+ "description": "17 documentation agents (productivity knowledge)",
+ "agents": [
+  "api-documenter.md",
+  "code-tour.agent.md",
+  "context7.agent.md",
+  "developer-portal.md",
+  "doc-updater.md",
+  "docs-lookup.md",
+  "documentation-engineer--voltagent.md",
+  "documentation-engineer.md",
+  "markdown-accessibility-assistant.agent.md",
+  "microsoft-learn-contributor.agent.md",
+  "project-documenter.agent.md",
+  "readme-generator.md",
+  "se-technical-writer.agent.md",
+  "taxcore-technical-writer.agent.md",
+  "technical-content-evaluator.agent.md",
+  "technical-writer--voltagent.md",
+  "technical-writer.md"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "5dv-rulez-github-copilot",
+ "version": "1.0.0",
+ "description": "8 github copilot rules (ai engineering)",
+ "rules": [
+  "copilot-sdk-csharp.instructions.md",
+  "copilot-sdk-go.instructions.md",
+  "copilot-sdk-java.instructions.md",
+  "copilot-sdk-nodejs.instructions.md",
+  "copilot-sdk-python.instructions.md",
+  "copilot-thought-logging.instructions.md",
+  "taming-copilot.instructions.md",
+  "typespec-m365-copilot.instructions.md"
+ ]
+}

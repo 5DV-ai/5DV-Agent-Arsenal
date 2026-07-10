@@ -1,0 +1,12 @@
+{
+ "name": "5dv-agentz-compliance-privacy",
+ "version": "1.0.0",
+ "description": "5 compliance privacy agents (security compliance)",
+ "agents": [
+  "compliance-auditor--voltagent.md",
+  "compliance-auditor.md",
+  "gdpr-ccpa-compliance.md",
+  "hipaa-compliance.md",
+  "license-engineer.md"
+ ]
+}

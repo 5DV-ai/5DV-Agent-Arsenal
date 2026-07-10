@@ -1,0 +1,8 @@
+{
+ "name": "5dv-rulez-security-operations",
+ "version": "1.0.0",
+ "description": "1 security operations rules (security compliance)",
+ "rules": [
+  "security-and-owasp.instructions.md"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "5dv-rulez-databases",
+ "version": "1.0.0",
+ "description": "8 databases rules (data analytics)",
+ "rules": [
+  "database.md",
+  "database.mdc",
+  "mongo-dba.instructions.md",
+  "ms-sql-dba.instructions.md",
+  "nodejs-mongodb-tutorial.mdc",
+  "postgresql.mdc",
+  "snowflake-data-engineering.mdc",
+  "sql-sp-generation.instructions.md"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "5dv-agentz-project-management",
+ "version": "1.0.0",
+ "description": "26 project management agents (productivity knowledge)",
+ "agents": [
+  "assumption-mapping.md",
+  "atlassian-requirements-to-jira.agent.md",
+  "backlog-grooming.md",
+  "business-analyst--voltagent.md",
+  "business-analyst.md",
+  "implementation-plan.agent.md",
+  "monday-bug-fixer.agent.md",
+  "one-shot-feature-issue-planner.agent.md",
+  "plan.agent.md",
+  "planner.agent.md",
+  "planner.md",
+  "prd.agent.md",
+  "product-manager--voltagent.md",
+  "product-manager.md",
+  "project-idea-validator.md",
+  "project-manager--voltagent.md",
+  "project-manager.md",
+  "refine-issue.agent.md",
+  "research-technical-spike.agent.md",
+  "scrum-master--voltagent.md",
+  "scrum-master.md",
+  "se-product-manager-advisor.agent.md",
+  "simple-app-idea-generator.agent.md",
+  "spec-miner.md",
+  "specification.agent.md",
+  "task-planner.agent.md"
+ ]
+}

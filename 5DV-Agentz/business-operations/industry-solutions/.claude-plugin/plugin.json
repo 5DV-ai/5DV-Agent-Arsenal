@@ -1,0 +1,25 @@
+{
+ "name": "5dv-agentz-industry-solutions",
+ "version": "1.0.0",
+ "description": "18 industry solutions agents (business operations)",
+ "agents": [
+  "ai-customer-support-agent",
+  "ai-legal-agent-team",
+  "ai-life-insurance-advisor-agent",
+  "ai-medical-imaging-agent",
+  "ai-real-estate-agent-team",
+  "ai-recruitment-agent-team",
+  "customer-support-voice-agent",
+  "e-commerce-engineer.md",
+  "education-tech.md",
+  "healthcare-admin.md",
+  "healthcare-engineer.md",
+  "healthcare-reviewer.md",
+  "insurance-claim-live-agent-team",
+  "legal-advisor--voltagent.md",
+  "legal-advisor.md",
+  "media-streaming.md",
+  "real-estate-tech.md",
+  "shopify-expert.agent.md"
+ ]
+}

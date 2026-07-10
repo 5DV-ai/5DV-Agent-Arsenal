@@ -1,0 +1,22 @@
+{
+ "name": "5dv-agentz-observability-sre",
+ "version": "1.0.0",
+ "description": "15 observability sre agents (cloud infrastructure)",
+ "agents": [
+  "arch-linux-expert.agent.md",
+  "centos-linux-expert.agent.md",
+  "chaos-engineer--voltagent.md",
+  "chaos-engineer.md",
+  "debian-linux-expert.agent.md",
+  "devops-incident-responder.md",
+  "dynatrace-expert.agent.md",
+  "elasticsearch-observability.agent.md",
+  "fedora-linux-expert.agent.md",
+  "incident-responder--voltagent.md",
+  "incident-responder.md",
+  "new-relic-incident-response.agent.md",
+  "pagerduty-incident-responder.agent.md",
+  "sre-engineer--voltagent.md",
+  "sre-engineer.md"
+ ]
+}

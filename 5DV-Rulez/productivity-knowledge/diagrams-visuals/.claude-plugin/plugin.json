@@ -1,0 +1,8 @@
+{
+ "name": "5dv-rulez-diagrams-visuals",
+ "version": "1.0.0",
+ "description": "1 diagrams visuals rules (productivity knowledge)",
+ "rules": [
+  "draw-io.instructions.md"
+ ]
+}

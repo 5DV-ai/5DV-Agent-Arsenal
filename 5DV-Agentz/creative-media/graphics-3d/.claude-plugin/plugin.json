@@ -1,0 +1,10 @@
+{
+ "name": "5dv-agentz-graphics-3d",
+ "version": "1.0.0",
+ "description": "3 graphics 3d agents (creative media)",
+ "agents": [
+  "ai-game-design-agent-team",
+  "game-developer--voltagent.md",
+  "game-developer.md"
+ ]
+}

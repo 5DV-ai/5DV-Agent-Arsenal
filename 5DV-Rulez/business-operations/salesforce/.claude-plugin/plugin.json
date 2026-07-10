@@ -1,0 +1,10 @@
+{
+ "name": "5dv-rulez-salesforce",
+ "version": "1.0.0",
+ "description": "3 salesforce rules (business operations)",
+ "rules": [
+  "apex.instructions.md",
+  "lwc.instructions.md",
+  "salesforce-apex.mdc"
+ ]
+}

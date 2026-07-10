@@ -1,0 +1,8 @@
+{
+ "name": "5dv-rulez-skill-authoring",
+ "version": "1.0.0",
+ "description": "1 skill authoring rules (ai engineering)",
+ "rules": [
+  "agent-skills.instructions.md"
+ ]
+}

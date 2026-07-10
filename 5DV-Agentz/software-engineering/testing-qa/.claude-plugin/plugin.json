@@ -1,0 +1,23 @@
+{
+ "name": "5dv-agentz-testing-qa",
+ "version": "1.0.0",
+ "description": "16 testing qa agents (software engineering)",
+ "agents": [
+  "devtools-regression-investigator.agent.md",
+  "diffblue-cover.agent.md",
+  "e2e-runner.md",
+  "playwright-tester.agent.md",
+  "pr-test-analyzer.md",
+  "qa-automation.md",
+  "qa-expert.md",
+  "qa-subagent.agent.md",
+  "tdd-green.agent.md",
+  "tdd-guide.md",
+  "tdd-red.agent.md",
+  "tdd-refactor.agent.md",
+  "test-architect.md",
+  "test-automator.md",
+  "testing-infrastructure.md",
+  "ui-ux-tester.md"
+ ]
+}

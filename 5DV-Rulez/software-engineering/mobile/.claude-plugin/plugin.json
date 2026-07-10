@@ -1,0 +1,23 @@
+{
+ "name": "5dv-rulez-mobile",
+ "version": "1.0.0",
+ "description": "16 mobile rules (software engineering)",
+ "rules": [
+  "android-jetpack-compose.mdc",
+  "dart-n-flutter.instructions.md",
+  "dotnet-maui-9-to-dotnet-maui-10-upgrade.instructions.md",
+  "dotnet-maui.instructions.md",
+  "flutter-app-expert.mdc",
+  "flutter-development-guidelines.mdc",
+  "flutter-riverpod.mdc",
+  "harmony-arkts.mdc",
+  "kotlin-ktor-development.mdc",
+  "kotlin-springboot-best-practices.mdc",
+  "nativescript--devwf.mdc",
+  "nativescript.mdc",
+  "springboot-4-migration.instructions.md",
+  "swift-uikit.mdc",
+  "swiftui-guidelines.mdc",
+  "uikit-guidelines.mdc"
+ ]
+}

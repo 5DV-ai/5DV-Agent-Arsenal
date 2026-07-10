@@ -1,0 +1,9 @@
+{
+ "name": "5dv-rulez-context-memory",
+ "version": "1.0.0",
+ "description": "2 context memory rules (ai engineering)",
+ "rules": [
+  "context-engineering.instructions.md",
+  "memory-bank.instructions.md"
+ ]
+}

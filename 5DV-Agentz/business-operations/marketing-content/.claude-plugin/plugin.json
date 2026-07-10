@@ -1,0 +1,22 @@
+{
+ "name": "5dv-agentz-marketing-content",
+ "version": "1.0.0",
+ "description": "15 marketing content agents (business operations)",
+ "agents": [
+  "ai-journalist-agent",
+  "ai-seo-audit-team",
+  "ai-writing-auditor.md",
+  "automate-social-media",
+  "content-marketer.md",
+  "content-quality-editor.md",
+  "content-strategist.md",
+  "linkedin-post-writer.agent.md",
+  "marketing-agent.md",
+  "marketing-analyst.md",
+  "reepl-linkedin.agent.md",
+  "search-ai-optimization-expert.agent.md",
+  "seo-specialist--from-02.md",
+  "seo-specialist--voltagent.md",
+  "seo-specialist.md"
+ ]
+}

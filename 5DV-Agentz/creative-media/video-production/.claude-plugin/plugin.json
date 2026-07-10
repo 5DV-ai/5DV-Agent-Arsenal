@@ -1,0 +1,11 @@
+{
+ "name": "5dv-agentz-video-production",
+ "version": "1.0.0",
+ "description": "4 video production agents (creative media)",
+ "agents": [
+  "ai-blog-to-podcast-agent",
+  "ai-movie-production-agent",
+  "ai-news-and-podcast-agents",
+  "my-podcast"
+ ]
+}

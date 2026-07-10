@@ -1,0 +1,9 @@
+{
+ "name": "5dv-rulez-observability-sre",
+ "version": "1.0.0",
+ "description": "2 observability sre rules (cloud infrastructure)",
+ "rules": [
+  "monitoring.md",
+  "release-it"
+ ]
+}

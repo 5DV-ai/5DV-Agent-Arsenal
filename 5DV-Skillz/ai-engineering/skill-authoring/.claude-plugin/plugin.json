@@ -1,0 +1,16 @@
+{
+ "name": "5dv-skillz-skill-authoring",
+ "version": "1.0.0",
+ "description": "9 skill authoring skills (ai engineering)",
+ "skills": [
+  "10-andruia-skill-smith",
+  "hermes-imports",
+  "manage-skills",
+  "microsoft-skill-creator",
+  "skill-comply",
+  "skill-scout",
+  "skill-stocktake",
+  "writing-skills",
+  "writing-skills--openclaw-medical-skills"
+ ]
+}

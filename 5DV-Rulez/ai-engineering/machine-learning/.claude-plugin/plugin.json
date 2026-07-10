@@ -1,0 +1,10 @@
+{
+ "name": "5dv-rulez-machine-learning",
+ "version": "1.0.0",
+ "description": "3 machine learning rules (ai engineering)",
+ "rules": [
+  "pandas-scikit-learn-guide.mdc",
+  "pytorch-scikit-learn.mdc",
+  "tensorflow-deep-learning.mdc"
+ ]
+}

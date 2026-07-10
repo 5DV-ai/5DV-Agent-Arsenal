@@ -1,0 +1,11 @@
+{
+ "name": "5dv-skillz-salesforce",
+ "version": "1.0.0",
+ "description": "4 salesforce skills (business operations)",
+ "skills": [
+  "salesforce-apex-quality",
+  "salesforce-component-standards",
+  "salesforce-development",
+  "salesforce-flow-design"
+ ]
+}

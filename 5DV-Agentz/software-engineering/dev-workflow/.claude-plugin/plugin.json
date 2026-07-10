@@ -1,0 +1,31 @@
+{
+ "name": "5dv-agentz-dev-workflow",
+ "version": "1.0.0",
+ "description": "24 dev workflow agents (software engineering)",
+ "agents": [
+  "address-comments.agent.md",
+  "build-engineer--voltagent.md",
+  "build-engineer.md",
+  "cli-developer--voltagent.md",
+  "cli-developer.md",
+  "code-explorer.md",
+  "dependency-manager--voltagent.md",
+  "dependency-manager.md",
+  "dx-optimizer--voltagent.md",
+  "dx-optimizer.md",
+  "git-workflow-manager--voltagent.md",
+  "git-workflow-manager.md",
+  "launchdarkly-flag-cleanup.agent.md",
+  "monorepo-architect.md",
+  "monorepo-tooling.md",
+  "opensource-forker.md",
+  "opensource-packager.md",
+  "opensource-sanitizer.md",
+  "repo-architect.agent.md",
+  "software-engineer-agent-v1.agent.md",
+  "swe-subagent.agent.md",
+  "terminal-helper.agent.md",
+  "tooling-engineer--voltagent.md",
+  "tooling-engineer.md"
+ ]
+}

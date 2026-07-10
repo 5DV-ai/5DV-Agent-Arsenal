@@ -1,0 +1,12 @@
+{
+ "name": "5dv-rulez-graphics-3d",
+ "version": "1.0.0",
+ "description": "5 graphics 3d rules (creative media)",
+ "rules": [
+  "ascii-simulation-game.mdc",
+  "blender-python-addon.mdc",
+  "dragonruby-best-practices.mdc",
+  "unity-cursor-ai-c.mdc",
+  "webassembly-z80-cellular-automata-prom.mdc"
+ ]
+}

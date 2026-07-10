@@ -1,0 +1,183 @@
+{
+ "bucket": "5DV-MCPz",
+ "total": 16,
+ "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
+ "components": [
+  {
+   "type": "mcp",
+   "name": "crypto-defi",
+   "id": "mcp:5DV-MCPz/from-CCT-10/crypto-defi.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/crypto-defi.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/crypto-defi.json"
+  },
+  {
+   "type": "mcp",
+   "name": "data-science",
+   "id": "mcp:5DV-MCPz/from-CCT-10/data-science.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/data-science.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/data-science.json"
+  },
+  {
+   "type": "mcp",
+   "name": "design",
+   "id": "mcp:5DV-MCPz/from-CCT-10/design.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/design.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/design.json"
+  },
+  {
+   "type": "mcp",
+   "name": "devops",
+   "id": "mcp:5DV-MCPz/from-CCT-10/devops.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/devops.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/devops.json"
+  },
+  {
+   "type": "mcp",
+   "name": "ecommerce",
+   "id": "mcp:5DV-MCPz/from-CCT-10/ecommerce.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/ecommerce.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/ecommerce.json"
+  },
+  {
+   "type": "mcp",
+   "name": "finance",
+   "id": "mcp:5DV-MCPz/from-CCT-10/finance.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/finance.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/finance.json"
+  },
+  {
+   "type": "mcp",
+   "name": "frontend",
+   "id": "mcp:5DV-MCPz/from-CCT-10/frontend.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/frontend.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/frontend.json"
+  },
+  {
+   "type": "mcp",
+   "name": "fullstack",
+   "id": "mcp:5DV-MCPz/from-CCT-10/fullstack.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/fullstack.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/fullstack.json"
+  },
+  {
+   "type": "mcp",
+   "name": "kubernetes",
+   "id": "mcp:5DV-MCPz/from-CCT-10/kubernetes.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/kubernetes.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/kubernetes.json"
+  },
+  {
+   "type": "mcp",
+   "name": "llm-cost",
+   "id": "mcp:5DV-MCPz/from-CCT-10/llm-cost.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/llm-cost.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/llm-cost.json"
+  },
+  {
+   "type": "mcp",
+   "name": "mobile",
+   "id": "mcp:5DV-MCPz/from-CCT-10/mobile.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/mobile.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/mobile.json"
+  },
+  {
+   "type": "mcp",
+   "name": "observability",
+   "id": "mcp:5DV-MCPz/from-CCT-10/observability.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/observability.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/observability.json"
+  },
+  {
+   "type": "mcp",
+   "name": "recommended",
+   "id": "mcp:5DV-MCPz/from-CCT-10/recommended.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/recommended.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/recommended.json"
+  },
+  {
+   "type": "mcp",
+   "name": "research",
+   "id": "mcp:5DV-MCPz/from-CCT-10/research.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/research.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/research.json"
+  },
+  {
+   "type": "mcp",
+   "name": "security",
+   "id": "mcp:5DV-MCPz/from-CCT-10/security.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/security.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/security.json"
+  },
+  {
+   "type": "mcp",
+   "name": "workflow-automation",
+   "id": "mcp:5DV-MCPz/from-CCT-10/workflow-automation.json",
+   "bucket": "5DV-MCPz",
+   "vocation": null,
+   "occupation": null,
+   "description": "",
+   "path": "5DV-MCPz/from-CCT-10/workflow-automation.json",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/from-CCT-10/workflow-automation.json"
+  }
+ ]
+}

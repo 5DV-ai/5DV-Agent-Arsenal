@@ -1,0 +1,27 @@
+{
+ "name": "5dv-agentz-platform-engineering",
+ "version": "1.0.0",
+ "description": "20 platform engineering agents (cloud infrastructure)",
+ "agents": [
+  "arm-migration.agent.md",
+  "cloud-architect--voltagent.md",
+  "cloud-architect.md",
+  "kubernetes-specialist--voltagent.md",
+  "kubernetes-specialist.md",
+  "kubestellar-console.agent.md",
+  "platform-engineer--voltagent.md",
+  "platform-engineer.md",
+  "platform-sre-kubernetes.agent.md",
+  "terraform-aws-implement.agent.md",
+  "terraform-aws-planning.agent.md",
+  "terraform-azure-implement.agent.md",
+  "terraform-azure-planning.agent.md",
+  "terraform-engineer--voltagent.md",
+  "terraform-engineer.md",
+  "terraform-iac-reviewer.agent.md",
+  "terraform.agent.md",
+  "terragrunt-expert.md",
+  "terratest-module-testing.agent.md",
+  "windows-infra-admin.md"
+ ]
+}

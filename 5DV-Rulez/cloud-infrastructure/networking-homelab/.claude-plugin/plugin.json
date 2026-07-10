@@ -1,0 +1,12 @@
+{
+ "name": "5dv-rulez-networking-homelab",
+ "version": "1.0.0",
+ "description": "5 networking homelab rules (cloud infrastructure)",
+ "rules": [
+  "arch-linux.instructions.md",
+  "centos-linux.instructions.md",
+  "debian-linux.instructions.md",
+  "fedora-linux.instructions.md",
+  "network-troubleshoot.mdc"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "5dv-skillz-prompt-engineering",
+ "version": "1.0.0",
+ "description": "9 prompt engineering skills (ai engineering)",
+ "skills": [
+  "boost-prompt",
+  "finalize-agent-prompt",
+  "llm-application-dev-prompt-optimize",
+  "prompt-engineer",
+  "prompt-engineering",
+  "prompt-engineering--awesome-cursor-skills",
+  "prompt-optimizer",
+  "prompt-optimizer--awesome-openclaw-skills",
+  "tldr-prompt"
+ ]
+}

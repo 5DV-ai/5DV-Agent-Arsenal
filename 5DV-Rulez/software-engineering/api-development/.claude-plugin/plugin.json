@@ -1,0 +1,19 @@
+{
+ "name": "5dv-rulez-api-development",
+ "version": "1.0.0",
+ "description": "12 api development rules (software engineering)",
+ "rules": [
+  "api-design.md",
+  "aspnet-rest-apis.instructions.md",
+  "fastapi-production-architecture.mdc",
+  "fastapi.mdc",
+  "go-servemux-rest-api.mdc",
+  "momen-cursurrules-prompt-file.mdc",
+  "plasticode-telegram-api.mdc",
+  "py-fast-api.mdc",
+  "python-312-fastapi-best-practices-prom.mdc",
+  "python-fastapi-best-practices-prompt-f.mdc",
+  "python-fastapi-scalable-api-prompt-fil.mdc",
+  "python-fastapi.mdc"
+ ]
+}

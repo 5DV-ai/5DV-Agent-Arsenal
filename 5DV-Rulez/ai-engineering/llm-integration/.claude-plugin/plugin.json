@@ -1,0 +1,8 @@
+{
+ "name": "5dv-rulez-llm-integration",
+ "version": "1.0.0",
+ "description": "1 llm integration rules (ai engineering)",
+ "rules": [
+  "genaiscript.instructions.md"
+ ]
+}

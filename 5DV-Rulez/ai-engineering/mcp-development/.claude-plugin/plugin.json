@@ -1,0 +1,21 @@
+{
+ "name": "5dv-rulez-mcp-development",
+ "version": "1.0.0",
+ "description": "14 mcp development rules (ai engineering)",
+ "rules": [
+  "csharp-mcp-server.instructions.md",
+  "go-mcp-server.instructions.md",
+  "helium-mcp.mdc",
+  "java-mcp-server.instructions.md",
+  "kotlin-mcp-server.instructions.md",
+  "mcp-m365-copilot.instructions.md",
+  "php-mcp-server.instructions.md",
+  "power-platform-mcp-development.instructions.md",
+  "python-mcp-server.instructions.md",
+  "quarkus-mcp-server-sse.instructions.md",
+  "ruby-mcp-server.instructions.md",
+  "rust-mcp-server.instructions.md",
+  "swift-mcp-server.instructions.md",
+  "typescript-mcp-server.instructions.md"
+ ]
+}

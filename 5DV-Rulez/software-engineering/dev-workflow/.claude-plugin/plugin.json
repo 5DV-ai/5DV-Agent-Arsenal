@@ -1,0 +1,27 @@
+{
+ "name": "5dv-rulez-dev-workflow",
+ "version": "1.0.0",
+ "description": "20 dev workflow rules (software engineering)",
+ "rules": [
+  "caveman-mode.instructions.md",
+  "cmake-vcpkg.instructions.md",
+  "code-pair-interviews.mdc",
+  "context7.instructions.md",
+  "dependency-management.md",
+  "git-conventional-commit-messages.mdc",
+  "git-workflow--root.md",
+  "git-workflow.md",
+  "gitflow.mdc",
+  "github-instructions.mdc",
+  "hooks.instructions.md",
+  "instructions.instructions.md",
+  "localization.instructions.md",
+  "makefile.instructions.md",
+  "no-heredoc.instructions.md",
+  "pr-template.mdc",
+  "spec-driven-workflow-v1.instructions.md",
+  "task-implementation.instructions.md",
+  "tasksync.instructions.md",
+  "update-code-from-shorthand.instructions.md"
+ ]
+}

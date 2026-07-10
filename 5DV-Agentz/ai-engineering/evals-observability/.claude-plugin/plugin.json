@@ -1,0 +1,10 @@
+{
+ "name": "5dv-agentz-evals-observability",
+ "version": "1.0.0",
+ "description": "3 evals observability agents (ai engineering)",
+ "agents": [
+  "agent-evaluator.md",
+  "comet-opik.agent.md",
+  "conversation-analyzer.md"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "5dv-agentz-architecture-design",
+ "version": "1.0.0",
+ "description": "17 architecture design agents (software engineering)",
+ "agents": [
+  "adr-generator.agent.md",
+  "ai-system-architect-r1",
+  "arch.agent.md",
+  "architect-reviewer.md",
+  "architect.md",
+  "blueprint-mode.agent.md",
+  "cast-imaging-impact-analysis.agent.md",
+  "cast-imaging-software-discovery.agent.md",
+  "cast-imaging-structural-quality-advisor.agent.md",
+  "code-architect.md",
+  "event-driven-architect.md",
+  "hlbpa.agent.md",
+  "microservices-architect--voltagent.md",
+  "microservices-architect.md",
+  "principal-software-engineer.agent.md",
+  "project-architecture-planner.agent.md",
+  "se-system-architecture-reviewer.agent.md"
+ ]
+}

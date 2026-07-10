@@ -1,0 +1,16 @@
+{
+ "name": "5dv-rulez-desktop-tooling",
+ "version": "1.0.0",
+ "description": "9 desktop tooling rules (software engineering)",
+ "rules": [
+  "ankra-cli.mdc",
+  "cloudflare-email-telegram.mdc",
+  "dotnet-wpf.instructions.md",
+  "graphical-apps-development.mdc",
+  "mvvm-toolkit.instructions.md",
+  "pcf-tooling.instructions.md",
+  "pyqt6-eeg-processing.mdc",
+  "vsixtoolkit.instructions.md",
+  "winui3.instructions.md"
+ ]
+}

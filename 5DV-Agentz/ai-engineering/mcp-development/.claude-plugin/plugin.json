@@ -1,0 +1,27 @@
+{
+ "name": "5dv-agentz-mcp-development",
+ "version": "1.0.0",
+ "description": "20 mcp development agents (ai engineering)",
+ "agents": [
+  "ai-mcp-app-builder",
+  "browser-mcp-agent",
+  "csharp-mcp-expert.agent.md",
+  "github-mcp-agent",
+  "go-mcp-expert.agent.md",
+  "java-mcp-expert.agent.md",
+  "kotlin-mcp-expert.agent.md",
+  "mcp-apps-generative-ui-showcase",
+  "mcp-developer--voltagent.md",
+  "mcp-developer.md",
+  "mcp-m365-agent-expert.agent.md",
+  "multi-mcp-agent",
+  "multi-mcp-agent-router",
+  "notion-mcp-agent",
+  "php-mcp-expert.agent.md",
+  "python-mcp-expert.agent.md",
+  "ruby-mcp-expert.agent.md",
+  "rust-mcp-expert.agent.md",
+  "swift-mcp-expert.agent.md",
+  "typescript-mcp-expert.agent.md"
+ ]
+}

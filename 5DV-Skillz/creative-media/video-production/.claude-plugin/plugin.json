@@ -1,0 +1,20 @@
+{
+ "name": "5dv-skillz-video-production",
+ "version": "1.0.0",
+ "description": "13 video production skills (creative media)",
+ "skills": [
+  "add-video",
+  "ffmpeg-video-editor",
+  "remotion",
+  "remotion-best-practices",
+  "remotion-best-practices--awesome-openclaw-skills",
+  "remotion-best-practices-2",
+  "remotion-server",
+  "remotion-video-toolkit",
+  "screen-recording",
+  "taste",
+  "ui-demo",
+  "video-editing",
+  "videodb"
+ ]
+}

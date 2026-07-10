@@ -1,0 +1,15 @@
+{
+ "name": "5dv-agentz-design-ux",
+ "version": "1.0.0",
+ "description": "8 design ux agents (creative media)",
+ "agents": [
+  "design-bridge.md",
+  "multimodal-design-agent-team",
+  "multimodal-uiux-feedback-agent-team",
+  "se-ux-ui-designer.agent.md",
+  "ui-designer--voltagent.md",
+  "ui-designer.md",
+  "ux-researcher--voltagent.md",
+  "ux-researcher.md"
+ ]
+}

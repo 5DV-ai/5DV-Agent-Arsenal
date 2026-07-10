@@ -1,0 +1,10 @@
+{
+ "name": "5dv-rulez-design-ux",
+ "version": "1.0.0",
+ "description": "3 design ux rules (creative media)",
+ "rules": [
+  "design-md-brand-systems",
+  "landing-page-image-quality.mdc",
+  "toss-style-design-system.mdc"
+ ]
+}

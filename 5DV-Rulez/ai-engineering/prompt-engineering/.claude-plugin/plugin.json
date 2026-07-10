@@ -1,0 +1,9 @@
+{
+ "name": "5dv-rulez-prompt-engineering",
+ "version": "1.0.0",
+ "description": "2 prompt engineering rules (ai engineering)",
+ "rules": [
+  "ai-prompt-engineering-safety-best-practices.instructions.md",
+  "prompt.instructions.md"
+ ]
+}

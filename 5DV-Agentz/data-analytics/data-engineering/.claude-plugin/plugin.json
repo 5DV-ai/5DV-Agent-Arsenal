@@ -1,0 +1,15 @@
+{
+ "name": "5dv-agentz-data-engineering",
+ "version": "1.0.0",
+ "description": "8 data engineering agents (data analytics)",
+ "agents": [
+  "apify-integration-expert.agent.md",
+  "data-engineer--voltagent.md",
+  "data-engineer.md",
+  "etl-specialist.md",
+  "geospatial-engineer.md",
+  "spark-performance.agent.md",
+  "web-scraping-ai-agent",
+  "youtubescraper"
+ ]
+}

@@ -14,16 +14,24 @@
 
 ## The buckets
 
-| Bucket | Files | Organized? | What it supplies at birth |
+> **v3 (2026-07-10, Karnia):** intake fully processed, `5DV-Rulez` reorganized onto the standard, and a
+> **machine-readable catalog + Claude Code marketplace** now sit on top of the tree — see
+> [`_catalog/README.md`](_catalog/README.md). Counts below are catalog component counts (leaf jobs).
+
+| Bucket | Components | Organized? | What it supplies at birth |
 |---|---|---|---|
-| `5DV-Agentz/` | 1,941 | ✅ standard (673 agents) | agent definitions — the bespoke *specialists* an occupation equips |
-| `5DV-Skillz/` | 2,567 | ✅ standard (1,199 skills) | runnable skills |
-| `5DV-Boilerplatez/` | 2,989 | ☐ raw | runnable starter stacks / templates |
-| `5DV-Rulez/` | 686 | ☐ raw | rule / doctrine files |
+| `5DV-Skillz/` | 5,896 skills | ✅ standard | runnable skills |
+| `5DV-Agentz/` | 578 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
+| `5DV-Rulez/` | 468 rules + 15 collections | ✅ standard | rule / doctrine files |
 | `5DV-Commandz/` | 364 | ☐ raw | slash commands |
-| `5DV-Hookz/` | 71 | ☐ raw | lifecycle hooks |
+| `5DV-Hookz/` | 61 | ☐ raw | lifecycle hooks |
+| `5DV-Boilerplatez/` | 45 projects | ☐ raw | runnable starter stacks / templates |
 | `5DV-MCPz/` | 16 | ☐ raw | MCP servers & configs (ToolPort wiring) |
-| `5DV-Promptz/` | 5 | ☐ raw | prompt libraries |
+| `5DV-Promptz/` | 6 | ☐ raw | prompt libraries |
+
+**To shop programmatically:** fetch `_catalog/catalog.json` (7,544 components) and filter by
+`type`/`vocation`/`occupation`. **To install in Claude Code:** `/plugin marketplace add 5DVai/5DV_Agent_Arsenal`
+then `/plugin install 5dv-<skill|agent|rule>z-<occupation>@5dv-agent-arsenal`.
 
 ## How to shop (the taxonomy)
 

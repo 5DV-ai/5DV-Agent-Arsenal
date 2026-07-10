@@ -1,0 +1,9 @@
+{
+ "name": "5dv-agentz-mlops",
+ "version": "1.0.0",
+ "description": "2 mlops agents (ai engineering)",
+ "agents": [
+  "mlops-engineer--voltagent.md",
+  "mlops-engineer.md"
+ ]
+}

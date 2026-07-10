@@ -1,0 +1,10 @@
+{
+ "name": "5dv-rulez-application-security",
+ "version": "1.0.0",
+ "description": "3 application security rules (security compliance)",
+ "rules": [
+  "security--root.md",
+  "security-devsecops-ssdls-appsec.mdc",
+  "security.md"
+ ]
+}

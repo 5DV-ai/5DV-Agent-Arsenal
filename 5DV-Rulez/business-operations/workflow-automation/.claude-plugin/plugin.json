@@ -1,0 +1,9 @@
+{
+ "name": "5dv-rulez-workflow-automation",
+ "version": "1.0.0",
+ "description": "2 workflow automation rules (business operations)",
+ "rules": [
+  "joyride-user-project.instructions.md",
+  "joyride-workspace-automation.instructions.md"
+ ]
+}

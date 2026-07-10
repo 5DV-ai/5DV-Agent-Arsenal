@@ -1,0 +1,10 @@
+{
+ "name": "5dv-agentz-ai-agent-security",
+ "version": "1.0.0",
+ "description": "3 ai agent security agents (security compliance)",
+ "agents": [
+  "agent-governance-reviewer.agent.md",
+  "ai-agent-governance",
+  "se-responsible-ai-code.agent.md"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "5dv-agentz-personal-productivity",
+ "version": "1.0.0",
+ "description": "5 personal productivity agents (productivity knowledge)",
+ "agents": [
+  "ai-meeting-agent",
+  "chief-of-staff.md",
+  "interview-prep.agent.md",
+  "mentor.agent.md",
+  "mentoring-juniors.agent.md"
+ ]
+}
