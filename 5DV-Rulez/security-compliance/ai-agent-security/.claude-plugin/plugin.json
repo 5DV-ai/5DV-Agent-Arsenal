@@ -1,8 +1,0 @@
-{
- "name": "5dv-rulez-ai-agent-security",
- "version": "1.0.0",
- "description": "1 ai agent security rules (security compliance)",
- "rules": [
-  "agent-safety.instructions.md"
- ]
-}

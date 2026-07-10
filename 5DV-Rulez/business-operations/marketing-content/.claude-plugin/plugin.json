@@ -1,8 +1,0 @@
-{
- "name": "5dv-rulez-marketing-content",
- "version": "1.0.0",
- "description": "1 marketing content rules (business operations)",
- "rules": [
-  "beefreeSDK.mdc"
- ]
-}

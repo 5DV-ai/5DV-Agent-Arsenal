@@ -1,8 +1,0 @@
-{
- "name": "5dv-agentz-api-integration",
- "version": "1.0.0",
- "description": "1 api integration agents (software engineering)",
- "agents": [
-  "slack-expert.md"
- ]
-}

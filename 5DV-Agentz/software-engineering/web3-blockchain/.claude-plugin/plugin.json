@@ -1,9 +1,0 @@
-{
- "name": "5dv-agentz-web3-blockchain",
- "version": "1.0.0",
- "description": "2 web3 blockchain agents (software engineering)",
- "agents": [
-  "blockchain-developer--voltagent.md",
-  "blockchain-developer.md"
- ]
-}

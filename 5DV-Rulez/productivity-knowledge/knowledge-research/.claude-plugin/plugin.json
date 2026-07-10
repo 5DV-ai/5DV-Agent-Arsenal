@@ -1,8 +1,0 @@
-{
- "name": "5dv-rulez-knowledge-research",
- "version": "1.0.0",
- "description": "1 knowledge research rules (productivity knowledge)",
- "rules": [
-  "alpha-skills-quant-factor-research.mdc"
- ]
-}

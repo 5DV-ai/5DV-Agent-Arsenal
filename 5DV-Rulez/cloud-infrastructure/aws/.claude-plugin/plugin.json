@@ -1,8 +1,0 @@
-{
- "name": "5dv-rulez-aws",
- "version": "1.0.0",
- "description": "1 aws rules (cloud infrastructure)",
- "rules": [
-  "aws-appsync.instructions.md"
- ]
-}

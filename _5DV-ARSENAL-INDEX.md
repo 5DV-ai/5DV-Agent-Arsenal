@@ -30,8 +30,9 @@
 | `5DV-Promptz/` | 6 | ☐ raw | prompt libraries |
 
 **To shop programmatically:** fetch `_catalog/catalog.json` (7,544 components) and filter by
-`type`/`vocation`/`occupation`. **To install in Claude Code:** `/plugin marketplace add 5DVai/5DV_Agent_Arsenal`
-then `/plugin install 5dv-<skill|agent|rule>z-<occupation>@5dv-agent-arsenal`.
+`type`/`vocation`/`occupation`. **To install:** `python _catalog/install.py add <id> --app claude-code --dest .`
+(or `bundle <bucket>:<vocation>/<occupation>`). See [`_catalog/README.md`](_catalog/README.md). The Arsenal
+is deliberately free of scattered plugin/marketplace manifests — the catalog is the single interface.
 
 ## How to shop (the taxonomy)
 

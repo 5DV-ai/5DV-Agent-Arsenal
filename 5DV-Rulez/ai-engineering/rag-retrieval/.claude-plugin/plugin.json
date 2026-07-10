@@ -1,9 +1,0 @@
-{
- "name": "5dv-rulez-rag-retrieval",
- "version": "1.0.0",
- "description": "2 rag retrieval rules (ai engineering)",
- "rules": [
-  "beefreeSDK-nocode-content-editor.mdc",
-  "snowflake-cortex-ai.mdc"
- ]
-}

@@ -160,38 +160,22 @@ for bucket in by_bucket:
     json.dump({"bucket":bucket,"total":len(shard),"raw_base":RAW,"components":shard},
               open(os.path.join(ROOT,"_catalog","shards",bucket+".json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
 
-# ---- Claude Code marketplace: one plugin per (organized bucket, occupation) ----
-PLUG={"5DV-Skillz":("skill","skills"),"5DV-Agentz":("agent","agents"),"5DV-Rulez":("rule","rules")}
-plugins=[]
-occ_index={}
+# ---- bundle index: occupation groupings (data only, NOT scattered plugin manifests) ----
+# Our "marketplace" is this single index + catalog.json. No plugin.json/marketplace.json is
+# written into the tree — that scattered-manifest pattern is exactly the "collection of
+# collections" tangle we are removing. Apps install via _catalog/install.py or the raw URLs.
+bundles={}
 for c in components:
-    if c["bucket"] in PLUG and c["vocation"]:
-        occ_index.setdefault((c["bucket"],c["vocation"],c["occupation"]),[]).append(c)
-for (bucket,voc,occ),items in sorted(occ_index.items()):
-    kind,field=PLUG[bucket]
-    slug=f"5dv-{kind}z-{occ}".replace("--","-")
-    src=f"./{bucket}/{voc}/{occ}"
-    plug={"name":slug,"source":src,
-          "description":clip(f"{len(items)} {occ.replace('-',' ')} {kind}s ({voc.replace('-',' ')})",180),
-          "category":voc,"keywords":sorted({occ, voc.split('-')[0]})}
-    plugins.append(plug)
-    # write plugin.json into the occupation dir so it is a valid installable plugin
-    pdir=os.path.join(ROOT,bucket,voc,occ,".claude-plugin")
-    os.makedirs(pdir,exist_ok=True)
-    entries=[os.path.basename(i["path"]) for i in items]
-    pj={"name":slug,"version":"1.0.0",
-        "description":plug["description"], field:sorted(entries)}
-    json.dump(pj,open(os.path.join(pdir,"plugin.json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
-
-marketplace={"name":"5dv-agent-arsenal",
-             "owner":{"name":"5DV","url":REPO},
-             "metadata":{"version":"1.0.0",
-                "description":f"5DV Agent Arsenal — {len(components)} agent components (skills, agents, rules) as installable occupation bundles"},
-             "plugins":plugins}
-os.makedirs(os.path.join(ROOT,".claude-plugin"),exist_ok=True)
-json.dump(marketplace,open(os.path.join(ROOT,".claude-plugin","marketplace.json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
+    if c["vocation"]:
+        key=f"{c['bucket']}:{c['vocation']}/{c['occupation']}"
+        b=bundles.setdefault(key,{"bucket":c["bucket"],"vocation":c["vocation"],
+                                   "occupation":c["occupation"],"count":0,"ids":[]})
+        b["count"]+=1; b["ids"].append(c["id"])
+json.dump({"schema":"5dv-bundles/1","raw_base":RAW,"total_bundles":len(bundles),
+           "bundles":[bundles[k] for k in sorted(bundles)]},
+          open(os.path.join(ROOT,"_catalog","bundles.json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
 
 print(f"catalog: {len(components)} components")
 print("by type:", dict(by_type))
 print("by bucket:", dict(by_bucket))
-print(f"marketplace: {len(plugins)} occupation-bundle plugins")
+print(f"bundles (occupation groupings): {len(bundles)}")

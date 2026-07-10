@@ -1,9 +1,0 @@
-{
- "name": "5dv-rulez-project-management",
- "version": "1.0.0",
- "description": "2 project management rules (productivity knowledge)",
- "rules": [
-  "engineering-ticket-template.mdc",
-  "project-epic-template.mdc"
- ]
-}

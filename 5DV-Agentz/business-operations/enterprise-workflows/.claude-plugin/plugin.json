@@ -1,8 +1,0 @@
-{
- "name": "5dv-agentz-enterprise-workflows",
- "version": "1.0.0",
- "description": "1 enterprise workflows agents (business operations)",
- "agents": [
-  "m365-admin.md"
- ]
-}
