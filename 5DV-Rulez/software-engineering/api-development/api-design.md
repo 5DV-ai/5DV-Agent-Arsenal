@@ -1,46 +1,107 @@
 # API Design
 
-## REST Conventions
-- Use plural nouns for resource paths: `/users`, `/orders`, `/products`.
-- Map HTTP methods to operations: GET (read), POST (create), PUT (full update), PATCH (partial update), DELETE (remove).
-- Use nested routes for relationships: `/users/:id/orders` not `/getUserOrders`.
-- Keep URLs lowercase with hyphens: `/order-items` not `/orderItems`.
-- Limit nesting to two levels. Beyond that, use query parameters or top-level routes.
+Design a RESTful API for a given resource, following consistent patterns and best practices.
 
-## Status Codes
-- 200 OK: Successful read or update.
-- 201 Created: Successful resource creation. Include `Location` header.
-- 204 No Content: Successful delete with no response body.
-- 400 Bad Request: Validation failure or malformed input.
-- 401 Unauthorized: Missing or invalid authentication.
-- 403 Forbidden: Authenticated but lacks permission.
-- 404 Not Found: Resource does not exist.
-- 409 Conflict: Duplicate or state conflict.
-- 422 Unprocessable Entity: Valid syntax but semantic errors.
-- 429 Too Many Requests: Rate limit exceeded. Include `Retry-After` header.
-- 500 Internal Server Error: Unhandled server failure. Never expose stack traces.
+## Usage
 
-## Versioning
-- Use URL path versioning for public APIs: `/api/v1/users`.
-- Use header versioning for internal APIs: `Accept: application/vnd.api.v2+json`.
-- Support the previous version for at least 6 months after deprecation.
-- Return a `Deprecation` header on sunset-path endpoints.
+Invoke with `/api-design <resource or entity>` where the argument is the resource to design endpoints for (e.g., "users", "orders", "blog posts").
 
-## Pagination
-- Use cursor-based pagination for large or real-time datasets: `?cursor=abc&limit=20`.
-- Use offset pagination only for small, static datasets: `?page=1&per_page=25`.
-- Default limit: 20 items. Maximum limit: 100 items.
-- Return pagination metadata in the response: `{ data, meta: { cursor, hasMore, total } }`.
+## Workflow
 
-## Response Format
-- Consistent envelope: `{ data, error, meta }` across all endpoints.
-- Error responses: `{ error: { code: "VALIDATION_ERROR", message: "...", details: [...] } }`.
-- Use ISO 8601 for all timestamps: `2026-01-15T09:30:00Z`.
-- Return `null` for absent optional fields, not missing keys.
-- Include `requestId` in all responses for traceability.
+When this skill is invoked, follow these steps to produce a complete API design.
 
-## Rate Limiting
-- Public endpoints: 60 requests per minute.
-- Authenticated endpoints: 600 requests per minute.
-- Write endpoints: 30 requests per minute.
-- Return `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset` headers.
+### 1. Parse the Resource
+
+- Read `$ARGUMENTS` to identify the resource/entity
+- Determine relationships to other resources if mentioned (e.g., "user orders" implies nesting)
+- Identify the key fields and their types based on context
+
+### 2. Design Endpoints
+
+Follow these conventions strictly:
+
+**Resource Naming**
+- Use plural nouns: `/users`, `/orders`, `/products`
+- Nest for direct relationships: `/users/:id/orders`
+- Use kebab-case for multi-word resources: `/order-items`
+- Prefix all routes: `/api/v1/...`
+
+**Standard CRUD Endpoints**
+
+| Method | Path | Description | Status |
+|--------|------|-------------|--------|
+| GET | `/api/v1/{resources}` | List all (paginated) | 200 |
+| GET | `/api/v1/{resources}/:id` | Get single by ID | 200 / 404 |
+| POST | `/api/v1/{resources}` | Create new | 201 |
+| PUT | `/api/v1/{resources}/:id` | Full replace | 200 / 404 |
+| PATCH | `/api/v1/{resources}/:id` | Partial update | 200 / 404 |
+| DELETE | `/api/v1/{resources}/:id` | Delete | 204 / 404 |
+
+**Response Envelope**
+
+Success (single):
+```json
+{
+  "data": { "id": "...", "type": "resource", ... }
+}
+```
+
+Success (list):
+```json
+{
+  "data": [ ... ],
+  "meta": {
+    "page": { "cursor": "abc123", "limit": 20, "has_more": true },
+    "total": 142
+  }
+}
+```
+
+Error:
+```json
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Human-readable description",
+    "details": [
+      { "field": "email", "message": "must be a valid email address" }
+    ]
+  }
+}
+```
+
+**Pagination, Filtering, Sorting**
+- Cursor-based pagination: `?cursor=abc&limit=20`
+- Filtering by field: `?status=active&created_after=2024-01-01`
+- Sorting: `?sort=created_at&order=desc`
+- Default limit: 20, max limit: 100
+
+**Status Codes**
+- 200: Success
+- 201: Created (include `Location` header)
+- 204: Deleted (no body)
+- 400: Bad request / malformed input
+- 401: Unauthenticated
+- 403: Forbidden / insufficient permissions
+- 404: Resource not found
+- 409: Conflict (duplicate, state conflict)
+- 422: Unprocessable entity (validation failure)
+- 500: Internal server error
+
+### 3. Output
+
+Produce these deliverables:
+
+1. **Endpoint Table**: All endpoints with method, path, description, request body, and response status
+2. **Request/Response Examples**: Show a concrete curl or HTTP example for each endpoint with sample JSON bodies
+3. **OpenAPI Schema Snippet**: A YAML snippet defining the resource schema, compatible with OpenAPI 3.0, including:
+   - The resource schema under `components.schemas`
+   - Path definitions for at least the list and create endpoints
+   - Request body and response schemas
+
+### 4. Design Notes
+
+End with brief notes on:
+- **Auth**: Which endpoints require authentication and what scopes/roles
+- **Rate limiting**: Suggested limits (e.g., 100 req/min for list, 30 req/min for create)
+- **Caching**: Which GET endpoints are cacheable and suggested TTL

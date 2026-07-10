@@ -3,7 +3,7 @@
  "repo": "https://github.com/5DVai/5DV_Agent_Arsenal",
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "schema": "5dv-catalog/1",
- "total": 7544,
+ "total": 7548,
  "by_type": {
   "agent": 578,
   "agent-team": 95,
@@ -12,7 +12,7 @@
   "hook": 61,
   "mcp": 16,
   "prompt": 6,
-  "rule": 468,
+  "rule": 472,
   "rule-collection": 15,
   "skill": 5896
  },
@@ -23,7 +23,7 @@
   "5DV-Hookz": 61,
   "5DV-MCPz": 16,
   "5DV-Promptz": 6,
-  "5DV-Rulez": 483,
+  "5DV-Rulez": 487,
   "5DV-Skillz": 5896
  },
  "components": [
@@ -12866,6 +12866,17 @@
   },
   {
    "type": "rule",
+   "name": "agents-orchestration-guide",
+   "id": "rule:ai-engineering/agent-development/agents-orchestration-guide.md",
+   "bucket": "5DV-Rulez",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "AGENTS.md -- Agent Orchestration Guide",
+   "path": "5DV-Rulez/ai-engineering/agent-development/agents-orchestration-guide.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/ai-engineering/agent-development/agents-orchestration-guide.md"
+  },
+  {
+   "type": "rule",
    "name": "declarative-agents-microsoft365",
    "id": "rule:ai-engineering/agent-development/declarative-agents-microsoft365.instructions.md",
    "bucket": "5DV-Rulez",
@@ -12896,6 +12907,17 @@
    "description": "description: \"Use TokRepo discovery safely before rebuilding reusable AI artifacts. Prefer local discovery or skip for private work; use hosted discovery only with user opt-in and redacted task text. ",
    "path": "5DV-Rulez/ai-engineering/agent-development/tokrepo-agent-discovery.mdc",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/ai-engineering/agent-development/tokrepo-agent-discovery.mdc"
+  },
+  {
+   "type": "rule",
+   "name": "claude-md-project-memory-template",
+   "id": "rule:ai-engineering/claude-code/claude-md-project-memory-template.md",
+   "bucket": "5DV-Rulez",
+   "vocation": "ai-engineering",
+   "occupation": "claude-code",
+   "description": "CLAUDE.md -- Project Memory Template",
+   "path": "5DV-Rulez/ai-engineering/claude-code/claude-md-project-memory-template.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/ai-engineering/claude-code/claude-md-project-memory-template.md"
   },
   {
    "type": "rule",
@@ -14425,6 +14447,17 @@
    "description": "description: \"Cursor rules for secure coding, secret handling, dependency hygiene, authentication, authorization, security testing, and compliance documentation.\"",
    "path": "5DV-Rulez/security-compliance/application-security/security-devsecops-ssdls-appsec.mdc",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/security-compliance/application-security/security-devsecops-ssdls-appsec.mdc"
+  },
+  {
+   "type": "rule",
+   "name": "security-review",
+   "id": "rule:security-compliance/application-security/security-review.md",
+   "bucket": "5DV-Rulez",
+   "vocation": "security-compliance",
+   "occupation": "application-security",
+   "description": "Security Review",
+   "path": "5DV-Rulez/security-compliance/application-security/security-review.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/security-compliance/application-security/security-review.md"
   },
   {
    "type": "rule",
@@ -17868,6 +17901,17 @@
    "description": "description: ROS and ROS2 rules for packages, nodes, launch files, messages, services, actions, simulation, and testing",
    "path": "5DV-Rulez/software-engineering/testing-qa/ros-ros2.mdc",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/software-engineering/testing-qa/ros-ros2.mdc"
+  },
+  {
+   "type": "rule",
+   "name": "tdd-workflow",
+   "id": "rule:software-engineering/testing-qa/tdd-workflow.md",
+   "bucket": "5DV-Rulez",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "TDD Workflow",
+   "path": "5DV-Rulez/software-engineering/testing-qa/tdd-workflow.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Rulez/software-engineering/testing-qa/tdd-workflow.md"
   },
   {
    "type": "rule",

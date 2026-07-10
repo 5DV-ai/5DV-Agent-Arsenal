@@ -1,0 +1,4 @@
+# Private intake — dropped material stays LOCAL and is NEVER pushed (repo goes public).
+*
+!.gitignore
+!README.md
