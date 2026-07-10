@@ -1,0 +1,1934 @@
+[
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-02/everything-claude-code-guardrails.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/claude-code/everything-claude-code-guardrails.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-02/node.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/node.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/accessibility.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/accessibility.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/agents.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/agents.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/api-design.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/api-design.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/code-review.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/code-review.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/coding-style.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/coding-style.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/database.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/database.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/dependency-management.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dependency-management.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/documentation.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/documentation.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/error-handling.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/error-handling.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/git-workflow.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/git-workflow.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/monitoring.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/monitoring.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/naming.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/naming.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/performance.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/performance.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/security.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/security.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-CCT-10/testing.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/testing.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/a11y.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/a11y.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/agent-safety.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/agent-safety.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/agent-skills.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/agent-skills.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/agents.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/agents.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/ai-prompt-engineering-safety-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/ai-prompt-engineering-safety-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/ansible.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/ansible.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/apex.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/business-operations/salesforce/apex.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/arch-linux.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/arch-linux.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/aspnet-rest-apis.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/aspnet-rest-apis.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/astro.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/astro.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/aws-appsync.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/aws/aws-appsync.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-devops-pipelines.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/azure-devops-pipelines.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-durable-functions-csharp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-durable-functions-csharp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-functions-csharp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-functions-csharp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-functions-typescript.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/azure-functions-typescript.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-iot-edge-architecture.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-iot-edge-architecture.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-logic-apps-power-automate.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-logic-apps-power-automate.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-naming.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-naming.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-verified-modules-bicep.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/azure-verified-modules-bicep.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/azure-verified-modules-terraform.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/azure-verified-modules-terraform.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/bicep-code-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/bicep-code-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/blazor.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/blazor.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/caveman-mode.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/caveman-mode.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/centos-linux.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/centos-linux.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/clojure.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/clojure.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/cmake-vcpkg.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/cmake-vcpkg.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/code-review-generic.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/code-review-generic.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/codexer.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/codexer.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/coldfusion-cfc.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/coldfusion-cfc.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/coldfusion-cfm.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/coldfusion-cfm.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/containerization-docker-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/containerization-docker-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/context-engineering.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/context-engineering.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/context7.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/context7.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/convert-cassandra-to-spring-data-cosmos.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/convert-cassandra-to-spring-data-cosmos.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/convert-jpa-to-spring-data-cosmos.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/azure/convert-jpa-to-spring-data-cosmos.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-sdk-csharp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-sdk-csharp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-sdk-go.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-sdk-go.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-sdk-java.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-sdk-java.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-sdk-nodejs.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-sdk-nodejs.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-sdk-python.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-sdk-python.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/copilot-thought-logging.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/copilot-thought-logging.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/cpp-language-service-tools.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/cpp-language-service-tools.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/csharp-ja.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/csharp-ja.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/csharp-ko.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/csharp-ko.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/csharp-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/csharp-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/csharp-razorpages.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/csharp-razorpages.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/csharp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/csharp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dart-n-flutter.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/dart-n-flutter.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-advanced-features.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-advanced-features.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-agentic-workflows.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-agentic-workflows.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-api-reference.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-api-reference.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-authentication-security.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-authentication-security.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-error-handling.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-error-handling.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-file-operations.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-file-operations.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-modules.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-modules.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-pandas-integration.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-integration/dataverse-python-pandas-integration.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-performance-optimization.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/dataverse-python-performance-optimization.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-real-world-usecases.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-real-world-usecases.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-sdk.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python-sdk.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python-testing-debugging.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/dataverse-python-testing-debugging.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dataverse-python.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/dataverse-python.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/debian-linux.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/debian-linux.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/declarative-agents-microsoft365.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/declarative-agents-microsoft365.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/devbox-image-definition.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/devbox-image-definition.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/devops-core-principles.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/devops-core-principles.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-architecture-good-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/dotnet-architecture-good-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-framework.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dotnet-framework.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-maui-9-to-dotnet-maui-10-upgrade.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dotnet-maui-9-to-dotnet-maui-10-upgrade.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-maui.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dotnet-maui.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-upgrade.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dotnet-upgrade.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/dotnet-wpf.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dotnet-wpf.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/draw-io.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/draw-io.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/exclude-prompt-data.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/exclude-prompt-data.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/fedora-linux.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/fedora-linux.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/genaiscript.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/genaiscript.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/generate-modern-terraform-code-for-azure.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/generate-modern-terraform-code-for-azure.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/gilfoyle-code-review.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/gilfoyle-code-review.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/github-actions-ci-cd-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/github-actions-ci-cd-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/go-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/go-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/go.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/go.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/hooks.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/hooks.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/html-css-style-color-guide.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/html-css-style-color-guide.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/instructions.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/instructions.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/java-11-to-java-17-upgrade.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-11-to-java-17-upgrade.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/java-17-to-java-21-upgrade.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-17-to-java-21-upgrade.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/java-21-to-java-25-upgrade.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-21-to-java-25-upgrade.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/java-junit5-assertions.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-junit5-assertions.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/java-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/java-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/joyride-user-project.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/business-operations/workflow-automation/joyride-user-project.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/joyride-workspace-automation.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/business-operations/workflow-automation/joyride-workspace-automation.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/kotlin-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/kotlin-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/kubernetes-deployment-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/kubernetes-deployment-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/kubernetes-manifests.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/kubernetes-manifests.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/langchain-python.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/langchain-python.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/localization.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/localization.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/lwc.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/business-operations/salesforce/lwc.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/makefile.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/makefile.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/markdown-accessibility.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/markdown-accessibility.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/markdown-content-creation.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/markdown-content-creation.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/markdown-gfm.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/markdown-gfm.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/markdown.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/markdown.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/mcp-m365-copilot.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/mcp-m365-copilot.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/memory-bank.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/context-memory/memory-bank.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/mongo-dba.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/mongo-dba.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/moodle.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/moodle.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/ms-sql-dba.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/databases/ms-sql-dba.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/mvvm-toolkit.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/mvvm-toolkit.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/nestjs.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/nestjs.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/nextjs-tailwind.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-tailwind.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/nextjs.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/no-heredoc.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/no-heredoc.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/nodejs-javascript-vitest.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/nodejs-javascript-vitest.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/object-calisthenics.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/object-calisthenics.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/oop-design-patterns.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/oop-design-patterns.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/oqtane.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/oqtane.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-alm.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-alm.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-api-reference.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-api-reference.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-canvas-apps.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-canvas-apps.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-code-components.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-code-components.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-community-resources.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-community-resources.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-dependent-libraries.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-dependent-libraries.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-events.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-events.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-fluent-modern-theming.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-fluent-modern-theming.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-limitations.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-limitations.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-manifest-schema.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-manifest-schema.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-model-driven-apps.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-model-driven-apps.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-overview.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-overview.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-power-pages.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-power-pages.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-react-platform-libraries.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/pcf-react-platform-libraries.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-sample-components.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pcf-sample-components.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/pcf-tooling.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/desktop-tooling/pcf-tooling.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/performance-optimization.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/performance-optimization.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/php-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/php-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/php-symfony.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/php-symfony.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/playwright-dotnet.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/playwright-dotnet.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/playwright-python.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/playwright-python.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/playwright-typescript.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/playwright-typescript.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-apps-canvas-yaml.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/power-apps-canvas-yaml.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-apps-code-apps.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/power-apps-code-apps.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-custom-visuals-development.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/analytics-bi/power-bi-custom-visuals-development.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-data-modeling-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/analytics-bi/power-bi-data-modeling-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-dax-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/analytics-bi/power-bi-dax-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-devops-alm-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/power-bi-devops-alm-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-report-design-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/analytics-bi/power-bi-report-design-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-bi-security-rls-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/analytics-bi/power-bi-security-rls-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-platform-connector.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-integration/power-platform-connector.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/power-platform-mcp-development.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/power-platform-mcp-development.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/powershell-pester-5.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/powershell-pester-5.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/powershell.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/powershell.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/prompt.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/prompt.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/python-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/python-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/qa-engineering-best-practices.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/qa-engineering-best-practices.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/quarkus-mcp-server-sse.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/quarkus-mcp-server-sse.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/quarkus.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/quarkus.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/r.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/r.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/ruby-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/ruby-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/ruby-on-rails.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/ruby-on-rails.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/rust-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/rust-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/rust.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/rust.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/scala-spark.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/data-engineering/scala-spark.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/scala2.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/scala2.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/security-and-owasp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/security-compliance/security-operations/security-and-owasp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/self-explanatory-code-commenting.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/self-explanatory-code-commenting.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/shell.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/shell.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/spec-driven-workflow-v1.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/spec-driven-workflow-v1.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/springboot-4-migration.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/springboot-4-migration.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/springboot.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/springboot.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/sql-sp-generation.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/databases/sql-sp-generation.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/svelte.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/svelte.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/swift-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/swift-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/tailwind-v4-vite.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tailwind-v4-vite.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/taming-copilot.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/taming-copilot.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/tanstack-start-shadcn-tailwind.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-start-shadcn-tailwind.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/task-implementation.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/task-implementation.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/tasksync.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/tasksync.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/terraform-azure.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/terraform-azure.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/terraform-sap-btp.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/terraform-sap-btp.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/terraform.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/terraform.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/typescript-mcp-server.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/typescript-mcp-server.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/typespec-m365-copilot.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/github-copilot/typespec-m365-copilot.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/update-code-from-shorthand.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/update-code-from-shorthand.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/update-docs-on-code-change.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/update-docs-on-code-change.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/use-cliche-data-in-docs.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/use-cliche-data-in-docs.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/vsixtoolkit.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/vsixtoolkit.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/vue.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/winui3.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/winui3.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/from-copilot-12-instructions/wordpress.instructions.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/wordpress.instructions.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/ai-agent-specialist.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/ai-agent-specialist.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/alpha-skills-quant-factor-research.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/knowledge-research/alpha-skills-quant-factor-research.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/android-jetpack-compose-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/android-jetpack-compose.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/angular-novo-elements-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/angular-novo-elements.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/angular-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/angular-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/ankra-cli.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/desktop-tooling/ankra-cli.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/anti-overengineering.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/anti-overengineering.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/anti-sycophancy-code-discipline-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/anti-sycophancy-code-discipline.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/ascii-simulation-game-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/ascii-simulation-game.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/aspnet-abp-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/aspnet-abp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/astro-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/astro-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/automl-hyperparameter-optimization.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/automl-hyperparameter-optimization.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/rag-retrieval/beefreeSDK-nocode-content-editor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/beefreeSDK.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/beefreeSDK.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/blender-python-addon.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/creative-media/graphics-3d/blender-python-addon.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/chrome-extension-dev-js-typescript-cursorrules-pro.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/chrome-extension-dev-js-typescript-pro.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/clean-code.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/clean-code.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cloudflare-email-telegram-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/desktop-tooling/cloudflare-email-telegram.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cloudflare-workers-hono-angular-saas-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/cloudflare-workers-hono-angular-saas.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/code-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/code-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/code-pair-interviews.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/code-pair-interviews.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/code-style-consistency-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/code-style-consistency.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/codequality.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/codequality.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/convex-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/convex.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cpp-programming-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/cpp-programming-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cpp.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/cpp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/cursor-ai-react-typescript-shadcn-ui-p.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cursor-rules-pack-v2-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-integration/cursor-rules-pack-v2.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/cursor-ai-nextjs-14-tailwind-seo-setup.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/cursor-ai-wordpress-draft-macos-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cypress-accessibility-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/cypress-accessibility-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cypress-api-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/cypress-api-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cypress-defect-tracking-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/cypress-defect-tracking.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cypress-e2e-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/cypress-e2e-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/cypress-integration-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/cypress-integration-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/database.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/database.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/deno-integration-techniques-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/deno-integration-techniques-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/docker.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/docker.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/dragonruby-best-practices-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/dragonruby-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/drupal-11-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/drupal-11.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/elixir-engineer-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/elixir-engineer-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/elixir-phoenix-docker-setup-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/elixir-phoenix-docker-setup-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/embedded-stm32-hal.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/embedded-stm32-hal.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/engineering-ticket-template-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/engineering-ticket-template.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/es-module-nodejs-guidelines-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/es-module-nodejs-guidelines-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/fastapi-production-architecture-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/fastapi-production-architecture.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/fastapi.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/fastapi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/flutter-app-expert-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/flutter-app-expert.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/flutter-development-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/flutter-development-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/flutter-riverpod-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/flutter-riverpod.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/fortran.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/fortran.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/gamemaker-gml.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/gamemaker-gml.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/gherkin-style-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/gherkin-style-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/git-conventional-commit-messages.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/git-conventional-commit-messages.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/gitflow.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/gitflow.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/github-code-quality-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/github-code-quality.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/github-cursorrules-prompt-file-instructions.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/github-instructions.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/go-backend-scalability-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/go-backend-scalability.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/go-servemux-rest-api-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/go-servemux-rest-api.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/go-temporal-dsl-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/go-temporal-dsl-prompt-file.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/go.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/go.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/google-adk.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/google-adk.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/graphical-apps-development-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/graphical-apps-development.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/harmony-arkts.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/harmony-arkts.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/helium-mcp-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/mcp-development/helium-mcp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/hol-hedera-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/hol-hedera-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/how-to-documentation-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/how-to-documentation.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/html-tailwind-css-javascript-cursorrules-prompt-fi.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/html-tailwind-css-javascript-prompt-fi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/htmx-basic-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/htmx-basic.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/htmx-django-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/htmx-django.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/htmx-flask-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/htmx-flask.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/htmx-go-basic-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/htmx-go-basic.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/htmx-go-fiber-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/htmx-go-fiber.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/java-general-purpose-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-general-purpose.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/java-springboot-jpa-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/java-springboot-jpa.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/javascript-astro-tailwind-css-cursorrules-prompt-f.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/javascript-astro-tailwind-css-prompt-f.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/javascript-chrome-apis-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/javascript-chrome-apis.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/javascript-typescript-code-quality-cursorrules-pro.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/javascript-typescript-code-quality-pro.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/jest-unit-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/jest-unit-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/knative-istio-typesense-gpu-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/knative-istio-typesense-gpu-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/kotlin-ktor-development-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/kotlin-ktor-development.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/kotlin-springboot-best-practices-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/kotlin-springboot-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/kubernetes-mkdocs-documentation-cursorrules-prompt.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/kubernetes-mkdocs-documentation-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/kubestellar-console.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/platform-engineering/kubestellar-console.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/landing-page-image-quality-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/landing-page-image-quality.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/laravel-php-83-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/laravel-php-83.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/laravel-tall-stack-best-practices-cursorrules-prom.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/laravel-tall-stack-best-practices-prom.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/linux-nvidia-cuda-python-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/linux-nvidia-cuda-python.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/manifest-yaml-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/manifest-yaml.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/medusa-cursorrules.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/medusa.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/medusa.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/medusa--cursor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/momen-cursurrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/momen-cursurrules-prompt-file.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nativescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/nativescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nativescript.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/nativescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nestjs-anti-hallucination-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/nestjs-anti-hallucination.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/netlify-official-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/netlify-official.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/network-troubleshoot.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/networking-homelab/network-troubleshoot.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/next-type-llm.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/next-type-llm.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-app-router-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-app-router.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-material-ui-tailwind-css-cursorrules-prompt.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-material-ui-tailwind-css-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-react-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-react-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-react-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-react-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-seo-dev-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-seo-dev.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-supabase-shadcn-pwa-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-supabase-shadcn-pwa.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-supabase-todo-app-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-supabase-todo-app.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-tailwind-typescript-apps-cursorrules-prompt.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-tailwind-typescript-apps-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-tanstack-query-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-tanstack-query.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-tanstack-query.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-tanstack-query--cursor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-typescript-app-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-typescript-app.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-typescript-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-vercel-supabase-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-vercel-supabase.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs-vercel-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs-vercel-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nextjs15-react19-vercelai-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nextjs15-supabase-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/nextjs15-supabase.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/node-express.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/node-express.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nodejs-mongodb-cursorrules-prompt-file-tutorial.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/databases/nodejs-mongodb-tutorial.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/nodejs-mongodb-jwt-express-react-cursorrules-promp.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/nodejs-mongodb-jwt-express-react-promp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/optimize-dry-solid-principles-cursorrules-prompt-f.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/optimize-dry-solid-principles-prompt-f.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/optimize-rell-blockchain-code-cursorrules-prompt-f.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/web3-blockchain/optimize-rell-blockchain-code-prompt-f.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pandas-scikit-learn-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pandas-scikit-learn-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/plasticode-telegram-api-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/plasticode-telegram-api.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/playwright-accessibility-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/playwright-accessibility-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/playwright-api-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/playwright-api-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/playwright-defect-tracking-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/playwright-defect-tracking.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/playwright-e2e-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/playwright-e2e-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/playwright-integration-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/playwright-integration-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/postgresql.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/postgresql.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pr-review-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/pr-review.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pr-template-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pr-template.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/project-epic-template-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/project-epic-template.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/py-fast-api.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/py-fast-api.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pyqt6-eeg-processing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pyqt6-eeg-processing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pyspark-etl-best-practices-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/pyspark-etl-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python--typescript-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python--typescript-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-312-fastapi-best-practices-cursorrules-prom.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/python-312-fastapi-best-practices-prom.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-containerization-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-containerization.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-cursorrules-prompt-file-best-practices.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-developer-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-developer.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-django-best-practices-cursorrules-prompt-fi.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/python-django-best-practices-prompt-fi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-fastapi-best-practices-cursorrules-prompt-f.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/python-fastapi-best-practices-prompt-f.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-fastapi-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/python-fastapi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-fastapi-scalable-api-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/api-development/python-fastapi-scalable-api-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-flask-json-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/backend-api/python-flask-json-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-github-setup-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-github-setup.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-llm-ml-workflow-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-llm-ml-workflow.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python-projects-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python-projects-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/python.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/python.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/machine-learning/pytorch-scikit-learn.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/qa-bug-report-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/qa-bug-report.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/qwik-basic-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/qwik-basic.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/qwik-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/qwik-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/r-cursorrules-prompt-file-best-practices.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/r-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/rails-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/rails.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-chakra-ui-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-chakra-ui.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-components-creation-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-components-creation.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-formengine-ai-form-builder-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-formengine-ai-form-builder.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-graphql-apollo-client-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-graphql-apollo-client.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-mobx-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-mobx.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-native-expo-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-native-expo.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-native-expo-router-typescript-windows-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-native-expo-router-typescript-windows.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-nextjs-ui-development-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-nextjs-ui-development-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-query-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-query.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-redux-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-redux-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-router-v7.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-router-v7.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-styled-components-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-styled-components.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-tanstack-router-query-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-tanstack-router-query.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-tanstack-router-query.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-tanstack-router-query--cursor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-typescript-nextjs-nodejs-cursorrules-prompt-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-typescript-nextjs-nodejs-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-typescript-symfony-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-typescript-symfony.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react-zustand-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react-zustand.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/react.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/react.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/readme-best-practices-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/productivity-knowledge/documentation/readme-best-practices.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/ros-ros2.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/ros-ros2.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/rtl-right-to-left-i18n-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/rtl-right-to-left-i18n.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/rust-general.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/rust-general.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/rust.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/rust.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/salesforce-apex-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/business-operations/salesforce/salesforce-apex.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/scala-kafka-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/data-engineering/scala-kafka.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/security-devsecops-ssdls-appsec.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/security-compliance/application-security/security-devsecops-ssdls-appsec.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/semiotic-react-dataviz.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/shopify-theme-dev-liquid.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/shopify-theme-dev-liquid.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/snowflake-cortex-ai-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/rag-retrieval/snowflake-cortex-ai.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/snowflake-data-engineering-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/databases/snowflake-data-engineering.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/snowflake-snowpark-dbt-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/data-analytics/data-engineering/snowflake-snowpark-dbt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solana-wallet-aware.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/solana-wallet-aware.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidity-foundry-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/web3-blockchain/solidity-foundry.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidity-hardhat-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/web3-blockchain/solidity-hardhat.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidity-react-blockchain-apps-cursorrules-prompt-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/solidity-react-blockchain-apps-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidjs-basic-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/solidjs-basic.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidjs-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/solidjs-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/solidjs-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/solidjs-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/svelte-5-vs-svelte-4-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/svelte-5-vs-svelte-4.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/svelte.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/svelte.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/sveltekit-restful-api-tailwind-css-cursorrules-pro.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/sveltekit-restful-api-tailwind-css-pro.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/sveltekit-tailwindcss-typescript-cursorrules-promp.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/sveltekit-tailwindcss-typescript-promp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/sveltekit-typescript-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/sveltekit-typescript-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/swift-uikit-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/mobile/swift-uikit.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/swiftui-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/swiftui-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tailwind-css-nextjs-guide-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tailwind-css-nextjs-guide.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tailwind-react-firebase-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tailwind-react-firebase.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tailwind-shadcn-ui-integration-cursorrules-prompt-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tailwind-shadcn-ui-integration-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tailwind.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-query-v5-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/tanstack-query-v5.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-query.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-query.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-router-react-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-router-react.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-router.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-router.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-start-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-start.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tanstack-start.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tanstack-start--cursor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tauri-svelte-typescript-guide-cursorrules-prompt-f.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/tauri-svelte-typescript-guide-prompt-f.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/temporal-python-cursorrules.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/temporal-python.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tensorflow-deep-learning.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/machine-learning/tensorflow-deep-learning.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/testrail-test-case-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/testrail-test-case.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/tokrepo-agent-discovery-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/tokrepo-agent-discovery.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/toss-style-design-system.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/creative-media/design-ux/toss-style-design-system.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-axios-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-axios.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-clasp-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-clasp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-code-convention-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-code-convention.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-expo-jest-detox-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/typescript-expo-jest-detox.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-llm-tech-stack-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-llm-tech-stack.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nestjs-best-practices-cursorrules-promp.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-nestjs-best-practices-promp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nextjs-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nextjs.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nextjs-react-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nextjs-react.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nextjs-react-tailwind-supabase-cursorru.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nextjs-react-tailwind-supabase-cursorru.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nextjs-supabase-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nextjs-supabase.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nodejs-nextjs-ai-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nodejs-nextjs-ai-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nodejs-nextjs-app-cursorrules-prompt-fi.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nodejs-nextjs-app-prompt-fi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nodejs-nextjs-react-ui-css-cursorrules-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nodejs-nextjs-react-ui-css.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-nodejs-react-vite-cursorrules-prompt-fi.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-nodejs-react-vite-prompt-fi.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-react-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-react.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-react-nextjs-cloudflare-cursorrules-pro.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-react-nextjs-cloudflare-pro.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-react-nextui-supabase-cursorrules-promp.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-react-nextui-supabase-promp.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-shadcn-ui-nextjs-cursorrules-prompt-fil.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-shadcn-ui-nextjs-prompt-fil.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-vite-tailwind-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-vite-tailwind.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-vuejs-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript-vuejs.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/typescript-zod-tailwind-nextjs-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typescript.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/typo3cms-extension-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/typo3cms-extension.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/uikit-guidelines-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/uikit-guidelines.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/unity-cursor-ai-c-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/unity-cursor-ai-c.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vercel-deployment-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/vercel-deployment.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vercel-deployment.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/devops-cicd/vercel-deployment--cursor.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vitest-unit-testing-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/vitest-unit-testing.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vscode-extension-dev-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/vscode-extension-dev-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue-3-nuxt-3-development-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue-3-nuxt-3-development.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue-3-nuxt-3-typescript.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue-claude-stack.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/claude-code/vue-claude-stack.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue-pinia-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue-pinia.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/vue3-composition-api-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/frontend-web/vue3-composition-api.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/web-app-optimization-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/web-app-optimization.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/webassembly-z80-cellular-automata-cursorrules-prom.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/webassembly-z80-cellular-automata-prom.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/wordpress-claude-stack.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/ai-engineering/claude-code/wordpress-claude-stack.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/languages/wordpress-php-guzzle-gutenberg-prompt.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/xian-smart-contracts-cursor-rules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/xian-smart-contracts-cursor-rules-prompt-file.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/intake-rules-04/rules/xray-test-case-cursorrules-prompt-file.mdc",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/xray-test-case.mdc"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/coding-style.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/coding-style--root.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/git-workflow.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/git-workflow--root.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/performance.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/performance/performance--root.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/security.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/dev-workflow/security--root.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/testing.md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/testing-qa/testing--root.md"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/a-philosophy-of-software-design",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/a-philosophy-of-software-design"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/clean-architecture",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/clean-architecture"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/clean-code",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/clean-code"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/code-complete",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/code-complete"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/designing-data-intensive-applications",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/designing-data-intensive-applications"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/domain-driven-design",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/domain-driven-design"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/domain-driven-design-distilled",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/domain-driven-design-distilled"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/implementing-domain-driven-design",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/implementing-domain-driven-design"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/patterns-of-enterprise-application-architecture",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/architecture-design/patterns-of-enterprise-application-architecture"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/refactoring",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/refactoring"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/refactoring-guru",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/refactoring-guru"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/release-it",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/cloud-infrastructure/observability-sre/release-it"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/the-pragmatic-programmer",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/the-pragmatic-programmer"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/working-effectively-with-legacy-code",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/software-engineering/code-quality/working-effectively-with-legacy-code"
+ },
+ {
+  "from": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/design-md",
+  "to": "C:/Projects/5DV_Agent_Arsenal/5DV-Rulez/creative-media/design-ux/design-md-brand-systems"
+ }
+]

@@ -1,0 +1,80 @@
+# 5DV Agent Arsenal — Curated Index
+
+> **What this is:** the fleet's **parts warehouse**. When a SAgent is born by *occupation*, its
+> `skills/bespoke/` socket is filled FROM here. This index maps occupations → components so a birth
+> is a *pull*, not a hunt. Raw material is third-party until 5DV-vetted — see the vetting gate below.
+>
+> **Provenance:** mined from `Just_AGENTS\` (Karnia's local collection), pushed 2026-06-30.
+> **v2 (2026-07-02, Karnia):** `5DV-Skillz` and `5DV-Agentz` reorganized under
+> [`_5DV-ORGANIZATION-STANDARD.md`](_5DV-ORGANIZATION-STANDARD.md) — **Vocation → Occupation → Job**,
+> exactly 3 levels deep. The old 20-numbered-domain Skillz layout and the standalone VoltAgent-154
+> pool no longer exist as structures; every component now lives at
+> `<bucket>/<vocation>/<occupation>/<job>`. **The tree itself is now the primary index** — this file
+> holds the doctrine (vetting gate, equip map) on top of it.
+
+## The buckets
+
+| Bucket | Files | Organized? | What it supplies at birth |
+|---|---|---|---|
+| `5DV-Agentz/` | 1,941 | ✅ standard (673 agents) | agent definitions — the bespoke *specialists* an occupation equips |
+| `5DV-Skillz/` | 2,567 | ✅ standard (1,199 skills) | runnable skills |
+| `5DV-Boilerplatez/` | 2,989 | ☐ raw | runnable starter stacks / templates |
+| `5DV-Rulez/` | 686 | ☐ raw | rule / doctrine files |
+| `5DV-Commandz/` | 364 | ☐ raw | slash commands |
+| `5DV-Hookz/` | 71 | ☐ raw | lifecycle hooks |
+| `5DV-MCPz/` | 16 | ☐ raw | MCP servers & configs (ToolPort wiring) |
+| `5DV-Promptz/` | 5 | ☐ raw | prompt libraries |
+
+## How to shop (the taxonomy)
+
+8 vocations, shared across all organized buckets — full occupation table in the
+[standard](_5DV-ORGANIZATION-STANDARD.md):
+
+`ai-engineering` · `software-engineering` · `cloud-infrastructure` · `security-compliance` ·
+`data-analytics` · `business-operations` · `creative-media` · `productivity-knowledge`
+
+- A **skill** for a job: `5DV-Skillz/<vocation>/<occupation>/<skill>/SKILL.md`
+- A **specialist agent** for a job: `5DV-Agentz/<vocation>/<occupation>/<agent>.md` (or `.agent.md`, or a team folder)
+- **Variants:** same-name components with different content sit side by side with a `--<source>`
+  suffix (e.g. `code-reviewer.md` + `code-reviewer--voltagent.md`). Until the vetting pass picks a
+  master, compare and take the stronger.
+- The former **VoltAgent-154** specialists all survive — dissolved into their occupations (clean name
+  or `--voltagent` variant). Its collection scaffolding + subagent-catalog tool: `5DV-Agentz/_meta/legacy-collections/voltagent/`.
+
+## The vetting gate (before ANY component enters a birthed agent)
+
+Raw third-party components do NOT go into `skills/bespoke/` as-is. Each must pass:
+1. **Trigger-only description** — the SKILL.md/agent doc describes WHEN to use, not a workflow summary.
+2. **Tool-contract gate** — input+output schema, stable error surfaces, read-only hints where applicable.
+3. **Security scan** — no eval/exfil/injection hooks; secrets externalized.
+4. **Occupation fit** — it maps to a real job in the taxonomy, not "might be useful someday."
+
+*(This gate is the seed of the world-class upgrade rubric — Al's lifecycle: collect → catalog →
+upgrade → curate one master per job → monitor. Vetting verdicts should be recorded in the coming
+catalog, not in filenames.)*
+
+## Occupation → equip map (starter)
+
+| Occupation (example) | Soul-Type | Pull from (`5DV-Agentz/…`) |
+|---|---|---|
+| **Backend servitor** | servitor | `software-engineering/backend-api/` (`backend-developer`, `microservices-architect`†) + `software-engineering/languages/` as needed + `data-analytics/databases/` (`database-optimizer`, `postgres-pro`) |
+| **Security servitor** | servitor | `security-compliance/security-operations/` (`security-auditor`, `penetration-tester`) + `security-compliance/compliance-privacy/` (`compliance-auditor`) + `security-compliance/application-security/` (`security-engineer`) |
+| **Frontend servo** | servo | `software-engineering/frontend-web/` (`frontend-developer`, `react-specialist`) + `creative-media/design-ux/` (`ui-designer`) + `software-engineering/languages/` (`typescript-pro`) |
+| **Research servitor** | servitor | `productivity-knowledge/knowledge-research/` (`research-analyst`, `scientific-literature-researcher`) + `business-operations/gtm-sales/` (`competitive-analyst`) |
+| **Orchestrator Sovereign** | Sovereign | `ai-engineering/agent-development/` (`agent-organizer`, `multi-agent-coordinator`) + `ai-engineering/context-memory/` (`context-manager`) — *judgment, not hoarding* |
+| **GTM / product servitor** | servitor | `productivity-knowledge/project-management/` (`product-manager`) + `business-operations/marketing-content/` (`content-marketer`) + `business-operations/gtm-sales/` (`growth-loops`) |
+
+† `microservices-architect` lives in `software-engineering/architecture-design/`.
+
+> Sovereigns hold **judgment + routing**, not a tool-hoard. servitors/servos carry the narrow
+> specialist set. Depth ceiling: commander → worker (2 levels).
+
+## Status
+- ✅ Indexed + mapped (this file, v1 2026-06-30 KortX).
+- ✅ Skillz + Agentz reorganized to the standard; per-bucket READMEs + `_meta/` manifests + undo scripts (v2 2026-07-02 Karnia).
+- ☐ Apply the standard to remaining buckets as they fill (Boilerplatez, Rulez, Commandz, Hookz, Promptz).
+- ☐ Build the **component catalog** (machine-readable menu: name · type · voc/occ · one-liner · source · hash · vetting verdict). Prior art: `5DV-Agentz/_meta/legacy-collections/voltagent/tools/subagent-catalog`.
+- ☐ Vet components against the gate (batch, by occupation — highest-traffic first).
+- ☐ Curate one **master per job** (curation manifest over the warehouse — demote, never delete).
+- ☐ Wire vetted masters into the SAgent_Seed `skills/bespoke/` pull-list.
+- ☐ Stand up the **monitor loop** (watch source collections; new arrivals → classify / merge / supersede via catalog diff).

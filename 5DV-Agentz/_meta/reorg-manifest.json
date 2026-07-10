@@ -1,0 +1,3550 @@
+{
+ "date": "2026-07-02",
+ "moves": [
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\a11y-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\a11y-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\academic-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\academic-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\accessibility-runtime-tester.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\accessibility-runtime-tester.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\accessibility-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\accessibility-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\accessibility.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\accessibility.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\address-comments.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\address-comments.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\adr-generator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\adr-generator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\aem-frontend-specialist.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\aem-frontend-specialist.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ag2_adaptive_research_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ag2-adaptive-research-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\agent-evaluator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\evals-observability\\agent-evaluator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\agent-governance-reviewer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\ai-agent-security\\agent-governance-reviewer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\agent-harnessing-playbook.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\agent-harnessing-playbook.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\agent-installer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\agent-installer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\agent-operator-trend-signals-2026.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\agent-operator-trend-signals-2026.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\AgentPaymentProtocol_1.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\agentpaymentprotocol-1.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\AgentPaymentProtocol_2.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\agentpaymentprotocol-2.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-dashboard-canvas-agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\ai-dashboard-canvas-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-deep-research-agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ai-deep-research-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\ai-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-financial-coach-agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-financial-coach-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-knowledge-base",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ai-knowledge-base",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-mcp-app-builder",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\ai-mcp-app-builder",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-orchestrator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-orchestrator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-readiness-reporter.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-readiness-reporter.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-shadcn-component-generator",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\ai-shadcn-component-generator",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-team-dev.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-team-dev.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-team-producer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-team-producer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-team-qa.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-team-qa.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-travel-studio",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-travel-studio",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\AI-Voice-Agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\ai-voice-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_agent_governance",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\ai-agent-security\\ai-agent-governance",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_aqi_analysis_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\ai-aqi-analysis-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_audio_tour_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-audio-tour-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_blog_to_podcast_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\video-production\\ai-blog-to-podcast-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_breakup_recovery_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-breakup-recovery-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_competitor_intelligence_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-competitor-intelligence-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_consultant_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-consultant-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_customer_support_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-customer-support-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_data_analysis_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\ai-data-analysis-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_data_visualisation_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\ai-data-visualisation-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_deep_research_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ai-deep-research-agent--root",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_domain_deep_research_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ai-domain-deep-research-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_email_gtm_outreach_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-email-gtm-outreach-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_email_gtm_reachout_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-email-gtm-reachout-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_finance_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-finance-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_financial_coach_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-financial-coach-agent--root",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_fraud_investigation_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-fraud-investigation-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_game_design_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\graphics-3d\\ai-game-design-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_health_fitness_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-health-fitness-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_home_renovation_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-home-renovation-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_investment_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-investment-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_journalist_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\ai-journalist-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_legal_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-legal-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_life_insurance_advisor_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-life-insurance-advisor-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_medical_imaging_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-medical-imaging-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_meeting_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\personal-productivity\\ai-meeting-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_meme_generator_agent_browseruse",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\generative-media\\ai-meme-generator-agent-browseruse",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_mental_wellbeing_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-mental-wellbeing-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_movie_production_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\video-production\\ai-movie-production-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_music_generator_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\generative-media\\ai-music-generator-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_negotiation_battle_simulator",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-negotiation-battle-simulator",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_news_and_podcast_agents",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\video-production\\ai-news-and-podcast-agents",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_personal_finance_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-personal-finance-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_real_estate_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-real-estate-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_reasoning_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\ai-reasoning-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_recipe_meal_planning_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-recipe-meal-planning-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_recruitment_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\ai-recruitment-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_sales_intelligence_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-sales-intelligence-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_self_evolving_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-self-evolving-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_seo_audit_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\ai-seo-audit-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_services_agency",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ai-services-agency",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_speech_trainer_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-speech-trainer-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_startup_insight_fire1_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-startup-insight-fire1-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_startup_trend_analysis_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\ai-startup-trend-analysis-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_system_architect_r1",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\ai-system-architect-r1",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_teaching_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\ai-teaching-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_travel_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-travel-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_travel_planner_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-travel-planner-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_travel_planner_mcp_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\lifestyle-consumer\\ai-travel-planner-mcp-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai_vc_due_diligence_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\ai-vc-due-diligence-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\always_on_hn_briefing_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\always-on-hn-briefing-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\amplitude-experiment-implementation.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\amplitude-experiment-implementation.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\angular-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\angular-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\api-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\api-designer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-designer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\api-documentation.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-documentation.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\api-gateway-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-gateway-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\apify-integration-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\apify-integration-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\arch-linux-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\arch-linux-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\arch.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\arch.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\arm-migration.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\arm-migration.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\atlassian-requirements-to-jira.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\atlassian-requirements-to-jira.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\automate-social-media",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\automate-social-media",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\autonomous_game_playing_agent_apps",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\autonomous-game-playing-agent-apps",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\autoresearch-agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\autoresearch-agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Awesome Agent Cortex.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\awesome-agent-cortex.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\AwesomeAI_Agents.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\awesomeai-agents.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Awesome_AIAgents.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\awesome-aiagents.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\aws-cloud-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\aws\\aws-cloud-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\aws-incident-triage.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\aws\\aws-incident-triage.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\aws-principal-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\aws\\aws-principal-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\aws-serverless-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\aws\\aws-serverless-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-iac-exporter.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-iac-exporter.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-iac-generator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-iac-generator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-logic-apps-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-logic-apps-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-policy-analyzer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-policy-analyzer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-principal-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-principal-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-saas-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-saas-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-smart-city-iot-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-smart-city-iot-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-verified-modules-bicep.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-verified-modules-bicep.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-verified-modules-owner-triage.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-verified-modules-owner-triage.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\azure-verified-modules-terraform.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-verified-modules-terraform.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\backend-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\backend-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\benchmarking-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\benchmarking-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\bicep-implement.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\bicep-implement.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\bicep-plan.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\bicep-plan.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\blockchain-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\web3-blockchain\\blockchain-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\blueprint-mode.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\blueprint-mode.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\browser_mcp_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\browser-mcp-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\build-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\build-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\build-error-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\build-error-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\business-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cast-imaging-impact-analysis.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\cast-imaging-impact-analysis.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cast-imaging-software-discovery.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\cast-imaging-software-discovery.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cast-imaging-structural-quality-advisor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\cast-imaging-structural-quality-advisor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\caveman-mode.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\context-memory\\caveman-mode.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\centos-linux-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\centos-linux-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\chaos-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\chaos-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\chief-of-staff.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\personal-productivity\\chief-of-staff.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Claude-2",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\harness-configs\\Claude-2",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cli-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\cli-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\clojure-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\clojure-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\clojure-interactive-programming.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\clojure-interactive-programming.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\cloud-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\code-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\code-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\code-explorer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\code-explorer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\code-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\code-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\code-simplifier.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\code-simplifier.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\code-tour.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\code-tour.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Codex",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\harness-configs\\Codex",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\comet-opik.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\evals-observability\\comet-opik.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\comment-analyzer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\comment-analyzer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\competitive-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\competitive-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\compliance-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\compliance-privacy\\compliance-auditor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\computer-vision-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\computer-vision-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\content-strategist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\content-strategist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\context-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\context-memory\\context-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\context-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\context-memory\\context-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\context7.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\context7.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\conversation-analyzer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\evals-observability\\conversation-analyzer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cpp-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\cpp-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cpp-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\cpp-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\critical-thinking.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\critical-thinking.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\csharp-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\csharp-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\csharp-dotnet-janitor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\csharp-dotnet-janitor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\csharp-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\csharp-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\csharp-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\csharp-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\CSharpExpert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\csharp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Cursor",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\harness-configs\\Cursor",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\custom-agent-foundry.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\custom-agent-foundry.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\customer-success.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\customer-success.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\customer_support_voice_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\customer-support-voice-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dart-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dart-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\data-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\data-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-scientist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\data-scientist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-visualization.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\data-visualization.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\database-admin.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\database-admin.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\database-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\database-optimizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\database-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\database-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\debian-linux-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\debian-linux-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\debug.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\debug.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\declarative-agents-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\declarative-agents-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\defender-scout-kql.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\defender-scout-kql.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\delphi-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\delphi-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\demonstrate-understanding.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\demonstrate-understanding.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dependency-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\dependency-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\deployment-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\deployment-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\developer-portal.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\developer-portal.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\devils-advocate.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\devils-advocate.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\devops-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\devops-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\devops-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\devops-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\devpulse_ai",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\devpulse-ai",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\devtools-regression-investigator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\devtools-regression-investigator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\diffblue-cover.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\diffblue-cover.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\django-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\django-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\django-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\django-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\django-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\django-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\doc-updater.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\doc-updater.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\docs-lookup.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\docs-lookup.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\documentation-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\documentation-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dotnet-fullstack-mentor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dotnet-fullstack-mentor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dotnet-maui.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\dotnet-maui.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dotnet-self-learning-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dotnet-self-learning-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dotnet-upgrade.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dotnet-upgrade.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\doublecheck.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\doublecheck.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\droid.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\droid.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\drupal-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\drupal-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dx-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\dx-optimizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\dynatrace-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\dynatrace-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\e-commerce-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\e-commerce-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\e2e-runner.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\e2e-runner.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\earnings_call_analyst_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\earnings-call-analyst-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\education-tech.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\education-tech.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\elasticsearch-observability.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\elasticsearch-observability.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\electron-angular-native.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\desktop-tooling\\electron-angular-native.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\electron-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\desktop-tooling\\electron-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\elixir-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\elixir-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\embedded-systems.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\embedded-systems.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ember.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ember.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\error-coordinator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\error-coordinator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\error-detective.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\error-detective.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\etl-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\etl-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\event-driven-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\event-driven-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\expert-cpp-software-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\expert-cpp-software-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\expert-dotnet-software-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\expert-dotnet-software-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\expert-embedded-c-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\expert-embedded-c-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\expert-nextjs-developer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\expert-nextjs-developer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\expert-react-frontend-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\expert-react-frontend-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\fastapi-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\fastapi-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\feature-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\feature-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\fedora-linux-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\fedora-linux-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\fintech-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\fintech-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\flutter-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\flutter-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\flutter-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\flutter-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\frontend-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\frontend-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\frontend-performance-investigator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\frontend-performance-investigator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\fsharp-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\fsharp-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\fullstack-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\fullstack-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\game-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\graphics-3d\\game-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gan-evaluator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gan-evaluator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gan-generator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gan-generator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gan-planner.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gan-planner.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-browser-tester.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-browser-tester.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-code-simplifier.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-code-simplifier.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-critic.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-critic.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-debugger.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-debugger.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-designer-mobile.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-designer-mobile.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-designer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-designer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-devops.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-devops.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-documentation-writer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-documentation-writer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-implementer-mobile.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-implementer-mobile.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-implementer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-implementer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-mobile-tester.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-mobile-tester.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-orchestrator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-orchestrator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-planner.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-planner.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-researcher.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-researcher.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-reviewer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-reviewer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gem-skill-creator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\gem-skill-creator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\generative-ui-starter-project",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\generative-ui-starter-project",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\generative_ui_agents.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\reference-lists\\generative-ui-agents.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\geospatial-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\geospatial-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\gilfoyle.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\gilfoyle.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\git-workflow-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\git-workflow-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\github-actions-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\github-actions-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\github-actions-node-upgrade.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\github-actions-node-upgrade.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\github_mcp_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\github-mcp-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\go-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\go-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\go-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\go-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\go-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\go-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\golang-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\golang-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\graphql-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\graphql-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\growth-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\growth-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\harmonyos-app-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\harmonyos-app-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\harness-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\harness-optimizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\haskell-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\haskell-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\healthcare-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\healthcare-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\healthcare-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\healthcare-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\hlbpa.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\hlbpa.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\homelab-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\homelab-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\implementation-plan.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\implementation-plan.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\incident-responder.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\incident-responder.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\insiders-a11y-tracker.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\insiders-a11y-tracker.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\insurance_claim_live_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\insurance-claim-live-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\interview-prep.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\personal-productivity\\interview-prep.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\iot-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\iot-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\janitor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\janitor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\java-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\java-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\java-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\java-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\java-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\java-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\java-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\java-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\jfrog-sec.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\jfrog-sec.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\knowledge-synthesizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\knowledge-synthesizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kotlin-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\kotlin-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kotlin-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\kotlin-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kotlin-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\kotlin-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kotlin-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\kotlin-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kubernetes-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\kubernetes-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kubestellar-console.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\kubestellar-console.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\kusto-assistant.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\kusto-assistant.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\laravel-expert-agent.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\laravel-expert-agent.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\launchdarkly-flag-cleanup.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\launchdarkly-flag-cleanup.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\legacy-modernizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\legacy-modernizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\legal-advisor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\legal-advisor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\lingodotdev-i18n.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\lingodotdev-i18n.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\linkedin-post-writer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\linkedin-post-writer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\llm-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\llm-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\loop-operator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\loop-operator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\lua-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\lua-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\markdown-accessibility-assistant.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\markdown-accessibility-assistant.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\market-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\market-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\marketing-agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\marketing-agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\marketing-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\marketing-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mcp-apps-generative-ui-showcase",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\mcp-apps-generative-ui-showcase",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mcp-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\mcp-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mcp-m365-agent-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\mcp-m365-agent-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\media-streaming.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\media-streaming.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mentor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\personal-productivity\\mentor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mentoring-juniors.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\personal-productivity\\mentoring-juniors.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\meta-agentic-project-scaffold.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\meta-agentic-project-scaffold.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\microservices-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\microservices-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\microsoft-study-mode.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\microsoft-study-mode.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\microsoft_learn_contributor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\microsoft-learn-contributor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mixture_of_agents",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\mixture-of-agents",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ml-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\ml-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mle-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\mle-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mlops-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mlops\\mlops-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mobile-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\mobile-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\modernization.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\modernization.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\monday-bug-fixer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\monday-bug-fixer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\mongodb-performance-advisor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\mongodb-performance-advisor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\monorepo-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\monorepo-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\monorepo-tooling.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\monorepo-tooling.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ms-sql-dba.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\ms-sql-dba.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multi-agent-coordinator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\multi-agent-coordinator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multimodal_ai_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\multimodal-ai-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multimodal_coding_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\multimodal-coding-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multimodal_design_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\multimodal-design-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multimodal_uiux_feedback_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\multimodal-uiux-feedback-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multi_agent_researcher",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\multi-agent-researcher",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multi_agent_trust_layer",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\multi-agent-trust-layer",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multi_mcp_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\multi-mcp-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\multi_mcp_agent_router",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\multi-mcp-agent-router",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\my-podcast",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\video-production\\my-podcast",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\neo4j-docker-client-generator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\neo4j-docker-client-generator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\neon-migration-specialist.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\database-migration\\neon-migration-specialist.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\neon-optimization-analyzer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\neon-optimization-analyzer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\network-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\network-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\network-config-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\network-config-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\network-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\network-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\network-troubleshooter.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\network-troubleshooter.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\new-relic-incident-response.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\new-relic-incident-response.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\nextjs-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\nextjs-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\nim-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\nim-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\nlp-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\nlp-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\notion_mcp_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\notion-mcp-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\nuxt-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\nuxt-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ocaml-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\ocaml-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\octopus-deploy-release-notes-mcp.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\octopus-deploy-release-notes-mcp.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\one-shot-feature-issue-planner.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\one-shot-feature-issue-planner.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\openai_research_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\openai-research-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\openapi-to-application.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\openapi-to-application.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\opensource-forker.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\opensource-forker.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\opensource-packager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\opensource-packager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\opensource-sanitizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\opensource-sanitizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\oracle-to-postgres-migration-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\database-migration\\oracle-to-postgres-migration-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\pagerduty-incident-responder.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\pagerduty-incident-responder.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\patent-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\patent-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\payment-integration.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\payment-integration.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\penetration-tester.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\penetration-tester.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\performance-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\performance-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\performance-monitor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\performance-monitor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\performance-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\performance-optimizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\php-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\php-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\php-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\php-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\php-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\php-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\pimcore-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\pimcore-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\plan.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\plan.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\planner.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\planner.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\planner.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\planner.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\platform-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\platform-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\platform-sre-kubernetes.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\platform-sre-kubernetes.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\playwright-tester.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\playwright-tester.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\postgresql-dba.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\postgresql-dba.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-bi-data-modeling-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\power-bi-data-modeling-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-bi-dax-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\power-bi-dax-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-bi-performance-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\power-bi-performance-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-bi-visualization-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\power-bi-visualization-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-platform-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\workflow-automation\\power-platform-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\power-platform-mcp-integration-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\workflow-automation\\power-platform-mcp-integration-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\pr-test-analyzer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\pr-test-analyzer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\prd.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\prd.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\principal-software-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\principal-software-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\product-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\product-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\product_launch_intelligence_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\product-launch-intelligence-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\project-architecture-planner.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\project-architecture-planner.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\project-documenter.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\project-documenter.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\project-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\project-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\prompt-builder.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\prompt-engineering\\prompt-builder.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\prompt-engineer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\prompt-engineering\\prompt-engineer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\prompt-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\prompt-engineering\\prompt-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\python-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\python-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\python-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\python-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\python-notebook-sample-builder.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\python-notebook-sample-builder.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\python-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\python-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\pytorch-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\pytorch-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\qa-automation.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\qa-automation.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\qa-subagent.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\qa-subagent.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\quality-playbook.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\quality-playbook.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rails-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\rails-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-auditor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-auditor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-batching-fixer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-batching-fixer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-class-surgeon.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-class-surgeon.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-commander.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-commander.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-dep-surgeon.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-dep-surgeon.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react18-test-guardian.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react18-test-guardian.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react19-auditor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react19-auditor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react19-commander.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react19-commander.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react19-dep-surgeon.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react19-dep-surgeon.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react19-migrator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react19-migrator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\react19-test-guardian.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react19-test-guardian.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\real-estate-tech.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\real-estate-tech.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\recommendation-engine.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\recommendation-engine.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\reepl-linkedin.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\reepl-linkedin.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\refactor-cleaner.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\refactor-cleaner.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\refactoring-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\refactoring-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\refine-issue.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\refine-issue.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\repo-architect.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\repo-architect.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\research-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\research-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\research-technical-spike.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\research-technical-spike.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\research_agent_gemini_interaction_api",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\research-agent-gemini-interaction-api",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\robotics-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\robotics-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ruby-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\ruby-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rug-orchestrator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\rug-orchestrator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rust-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\rust-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rust-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\rust-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rust-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\rust-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\rust-systems.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\rust-systems.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\sales-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\sales-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\salesforce-apex-triggers.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\salesforce\\salesforce-apex-triggers.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\salesforce-aura-lwc.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\salesforce\\salesforce-aura-lwc.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\salesforce-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\salesforce\\salesforce-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\salesforce-flow.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\salesforce\\salesforce-flow.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\salesforce-visualforce.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\salesforce\\salesforce-visualforce.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\sast-sca-security-analyzer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\sast-sca-security-analyzer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\scala-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\scala-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\scientific-paper-research.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\scientific-paper-research.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\scrum-master.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\scrum-master.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-gitops-ci-specialist.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\se-gitops-ci-specialist.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-product-manager-advisor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\se-product-manager-advisor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-responsible-ai-code.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\ai-agent-security\\se-responsible-ai-code.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-security-reviewer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\se-security-reviewer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-system-architecture-reviewer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\se-system-architecture-reviewer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-technical-writer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\se-technical-writer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\se-ux-ui-designer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\se-ux-ui-designer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\search-ai-optimization-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\search-ai-optimization-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\search-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\search-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\security-auditor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\security-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\security-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\security-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\seo-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\seo-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\shopify-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\shopify-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\silent-failure-hunter.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\silent-failure-hunter.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\simple-app-idea-generator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\simple-app-idea-generator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineer-agent-v1.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\software-engineer-agent-v1.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\spark-performance.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\spark-performance.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\spec-miner.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\spec-miner.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\specification.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\specification.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\sre-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\sre-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\stackhawk-security-onboarding.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\stackhawk-security-onboarding.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\svelte-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\svelte-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\swe-subagent.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\swe-subagent.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\swift-build-resolver.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\swift-build-resolver.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\swift-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\swift-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\swift-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\swift-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\swift-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\swift-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\task-coordinator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\task-coordinator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\task-planner.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\task-planner.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\task-researcher.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\task-researcher.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\taxcore-technical-writer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\taxcore-technical-writer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tdd-green.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\tdd-green.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tdd-guide.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\tdd-guide.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tdd-red.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\tdd-red.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tdd-refactor.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\tdd-refactor.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tech-debt-remediation-plan.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\tech-debt-remediation-plan.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\technical-content-evaluator.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\technical-content-evaluator.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\technical-writer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\technical-writer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\technology-scout.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\technology-scout.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terminal-helper.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\terminal-helper.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-aws-implement.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-aws-implement.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-aws-planning.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-aws-planning.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-azure-implement.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-azure-implement.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-azure-planning.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-azure-planning.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform-iac-reviewer.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-iac-reviewer.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terraform.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\terratest-module-testing.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terratest-module-testing.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\test-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\test-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\testing-infrastructure.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\testing-infrastructure.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Thinking-Beast-Mode.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\thinking-beast-mode.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\tooling-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\tooling-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\trend-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\trend-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\trust_gated_agent_team",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\trust-gated-agent-team",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\type-design-analyzer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\type-design-analyzer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\typescript-mcp-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\typescript-mcp-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\typescript-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\typescript-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\typescript-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\typescript-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ui-designer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\ui-designer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\Ultimate-Transparent-Thinking-Beast-Mode.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\ultimate-transparent-thinking-beast-mode.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ux-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\ux-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\vector-database-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\rag-retrieval\\vector-database-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\voice-assistant.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\voice-assistant.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\voice_rag_openaisdk",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\rag-retrieval\\voice-rag-openaisdk",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\vscode-extension.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\desktop-tooling\\vscode-extension.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\vue-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\vue-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\vue-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\vue-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\vuejs-expert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\vuejs-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\websocket-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\websocket-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\web_scraping_ai_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\web-scraping-ai-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\wg-code-alchemist.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\wg-code-alchemist.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\wg-code-sentinel.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\wg-code-sentinel.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\windows_use_autonomous_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\windows-use-autonomous-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\WinFormsExpert.agent.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\desktop-tooling\\winforms-expert.agent.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\workflow-director.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\workflow-director.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\xai_finance_agent",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\xai-finance-agent",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\YoutubeScraper",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\youtubescraper",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\zig-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\zig-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\01-core-development-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\api-designer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-designer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\backend-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\backend-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\design-bridge.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\design-bridge.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\electron-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\desktop-tooling\\electron-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\frontend-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\frontend-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\fullstack-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\fullstack-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\graphql-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\graphql-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\microservices-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\microservices-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\mobile-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\mobile-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\01-core-development-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\ui-designer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\ui-designer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\01-core-development\\websocket-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\websocket-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\02-language-specialists-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\angular-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\angular-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\cpp-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\cpp-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\csharp-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\csharp-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\django-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\django-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\dotnet-core-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dotnet-core-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\dotnet-framework-4.8-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\dotnet-framework-4.8-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\elixir-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\elixir-expert--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\expo-react-native-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\expo-react-native-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\fastapi-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\fastapi-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\flutter-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\flutter-expert--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\golang-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\golang-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\java-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\java-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\javascript-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\javascript-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\kotlin-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\kotlin-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\laravel-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\laravel-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\nextjs-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\nextjs-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\node-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\node-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\php-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\php-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\powershell-5.1-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\powershell-5.1-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\powershell-7-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\powershell-7-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\python-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\python-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\rails-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\rails-expert--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\react-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\react-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\02-language-specialists-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\rust-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\rust-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\spring-boot-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\spring-boot-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\sql-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\sql-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\swift-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\swift-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\symfony-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\symfony-specialist.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\typescript-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\typescript-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\02-language-specialists\\vue-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\vue-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\03-infrastructure-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\azure-infra-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\azure\\azure-infra-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\cloud-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\cloud-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\database-administrator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\database-administrator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\deployment-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\deployment-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\devops-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\devops-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\devops-incident-responder.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\devops-incident-responder.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\docker-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\devops-cicd\\docker-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\incident-responder.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\incident-responder--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\kubernetes-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\kubernetes-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\network-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\network-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\platform-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\platform-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\03-infrastructure-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\security-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\application-security\\security-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\sre-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\sre-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\terraform-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terraform-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\terragrunt-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\terragrunt-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\03-infrastructure\\windows-infra-admin.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\platform-engineering\\windows-infra-admin.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\04-quality-security-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\accessibility-tester.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\frontend-web\\accessibility-tester.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\ad-security-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\ad-security-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\ai-writing-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\ai-writing-auditor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\architect-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\architecture-design\\architect-reviewer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\chaos-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\observability-sre\\chaos-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\code-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\code-reviewer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\compliance-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\compliance-privacy\\compliance-auditor--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\debugger.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\debugger.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\error-detective.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\error-detective--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\gdpr-ccpa-compliance.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\compliance-privacy\\gdpr-ccpa-compliance.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\penetration-tester.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\penetration-tester--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\performance-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\performance-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\powershell-security-hardening.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\powershell-security-hardening.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\qa-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\qa-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\04-quality-security-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\security-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\security-operations\\security-auditor--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\test-automator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\test-automator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\04-quality-security\\ui-ux-tester.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\testing-qa\\ui-ux-tester.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\05-data-ai-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\ai-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\ai-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\data-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\data-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\data-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\data-engineering\\data-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\data-scientist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\data-scientist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\database-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\database-optimizer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\llm-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\llm-integration\\llm-architect--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\machine-learning-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\machine-learning-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\ml-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\ml-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\mlops-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mlops\\mlops-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\nlp-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\nlp-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\postgres-pro.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\databases\\postgres-pro.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\prompt-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\prompt-engineering\\prompt-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\05-data-ai-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\05-data-ai\\reinforcement-learning-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\machine-learning\\reinforcement-learning-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\06-developer-experience-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\build-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\build-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\cli-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\cli-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\dependency-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\dependency-manager--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\documentation-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\documentation-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\dx-optimizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\dx-optimizer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\git-workflow-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\git-workflow-manager--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\legacy-modernizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\legacy-modernizer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\mcp-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\mcp-development\\mcp-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\powershell-module-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\powershell-module-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\powershell-ui-architect.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\powershell-ui-architect.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\readme-generator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\readme-generator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\06-developer-experience-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\refactoring-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\refactoring-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\slack-expert.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-integration\\slack-expert.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\tooling-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\dev-workflow\\tooling-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\06-developer-experience\\visual-asset-generator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\generative-media\\visual-asset-generator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\07-specialized-domains-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\api-documenter.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\api-documenter.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\blockchain-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\web3-blockchain\\blockchain-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\embedded-systems.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\languages\\embedded-systems--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\fintech-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\fintech-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\game-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\graphics-3d\\game-developer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\healthcare-admin.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\healthcare-admin.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\hipaa-compliance.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\compliance-privacy\\hipaa-compliance.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\iot-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\cloud-infrastructure\\networking-homelab\\iot-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\m365-admin.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\enterprise-workflows\\m365-admin.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\mobile-app-developer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\mobile\\mobile-app-developer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\payment-integration.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\payment-integration--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\quant-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\quant-analyst.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\07-specialized-domains-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\risk-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\finance-trading\\risk-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\07-specialized-domains\\seo-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\seo-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\08-business-product-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\assumption-mapping.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\assumption-mapping.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\backlog-grooming.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\backlog-grooming.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\business-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\business-analyst--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\content-marketer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\content-marketer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\content-quality-editor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\content-quality-editor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\customer-success-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\customer-success-manager.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\growth-loops.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\growth-loops.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\legal-advisor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\industry-solutions\\legal-advisor--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\license-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\security-compliance\\compliance-privacy\\license-engineer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\product-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\product-manager--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\project-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\project-manager--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\08-business-product-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\sales-engineer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\sales-engineer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\scrum-master.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\scrum-master--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\technical-writer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\documentation\\technical-writer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\ux-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\creative-media\\design-ux\\ux-researcher--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\08-business-product\\wordpress-master.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\backend-api\\wordpress-master.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\09-meta-orchestration-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\agent-installer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\agent-installer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\agent-organizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\agent-organizer.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\codebase-orchestrator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\codebase-orchestrator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\context-manager.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\context-memory\\context-manager--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\error-coordinator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\error-coordinator--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\it-ops-orchestrator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\it-ops-orchestrator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\knowledge-synthesizer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\knowledge-synthesizer--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\multi-agent-coordinator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\multi-agent-coordinator--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\performance-monitor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\performance\\performance-monitor--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\09-meta-orchestration-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\task-distributor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\task-distributor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\09-meta-orchestration\\workflow-orchestrator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\workflow-orchestrator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\10-research-analysis-claude-plugin",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\ab-test-analysis.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\ab-test-analysis.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\cohort-analysis.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\data-analytics\\analytics-bi\\cohort-analysis.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\competitive-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\competitive-analyst--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\data-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\data-researcher--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\first-principles-thinking.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\first-principles-thinking.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\market-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\gtm-sales\\market-researcher--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\project-idea-validator.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\project-management\\project-idea-validator.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\10-research-analysis-README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\research-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\research-analyst--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\scientific-literature-researcher.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\scientific-literature-researcher.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\search-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\search-specialist--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\categories\\10-research-analysis\\trend-analyst.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\productivity-knowledge\\knowledge-research\\trend-analyst--voltagent.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\README.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\README.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\CLAUDE.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\CLAUDE.md",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\tools",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\tools",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-01\\skill-auditor.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\skill-authoring\\skill-auditor.md",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-01-plugins\\make-scenario-builder",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\workflow-automation\\make-scenario-builder",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-01-plugins\\n8n-workflow-designer",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\workflow-automation\\n8n-workflow-designer",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-01-plugins\\tonone",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\ai-engineering\\agent-development\\tonone",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-02\\code-reviewer.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\code-reviewer--from-02.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-02\\seo-specialist.md",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\business-operations\\marketing-content\\seo-specialist--from-02.md",
+   "kind": "variant"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-CCT-plugins\\api-architect",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\api-development\\api-architect",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\from-CCT-plugins\\code-guardian",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\software-engineering\\code-quality\\code-guardian",
+   "kind": "agent"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\.claude",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\root-claude",
+   "kind": "meta"
+  },
+  {
+   "from": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\VoltAgent-154-subagents\\.claude-plugin",
+   "to": "C:\\Projects\\5DV_Agent_Arsenal\\5DV-Agentz\\_meta\\legacy-collections\\voltagent\\root-claude-plugin",
+   "kind": "meta"
+  }
+ ]
+}

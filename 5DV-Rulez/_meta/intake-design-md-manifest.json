@@ -1,0 +1,298 @@
+[
+ {
+  "from": "_intake-staging/design-md-collection/design-md/airbnb",
+  "to": "design-md/airbnb"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/airtable",
+  "to": "design-md/airtable"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/apple",
+  "to": "design-md/apple"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/binance",
+  "to": "design-md/binance"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/bmw",
+  "to": "design-md/bmw"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/bmw-m",
+  "to": "design-md/bmw-m"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/bugatti",
+  "to": "design-md/bugatti"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/cal",
+  "to": "design-md/cal"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/claude",
+  "to": "design-md/claude"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/clay",
+  "to": "design-md/clay"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/clickhouse",
+  "to": "design-md/clickhouse"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/cohere",
+  "to": "design-md/cohere"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/coinbase",
+  "to": "design-md/coinbase"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/composio",
+  "to": "design-md/composio"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/cursor",
+  "to": "design-md/cursor"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/dell-1996",
+  "to": "design-md/dell-1996"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/elevenlabs",
+  "to": "design-md/elevenlabs"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/expo",
+  "to": "design-md/expo"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/ferrari",
+  "to": "design-md/ferrari"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/figma",
+  "to": "design-md/figma"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/framer",
+  "to": "design-md/framer"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/hashicorp",
+  "to": "design-md/hashicorp"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/hp",
+  "to": "design-md/hp"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/ibm",
+  "to": "design-md/ibm"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/intercom",
+  "to": "design-md/intercom"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/kraken",
+  "to": "design-md/kraken"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/lamborghini",
+  "to": "design-md/lamborghini"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/linear.app",
+  "to": "design-md/linear.app"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/lovable",
+  "to": "design-md/lovable"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/mastercard",
+  "to": "design-md/mastercard"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/meta",
+  "to": "design-md/meta"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/minimax",
+  "to": "design-md/minimax"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/mintlify",
+  "to": "design-md/mintlify"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/miro",
+  "to": "design-md/miro"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/mistral.ai",
+  "to": "design-md/mistral.ai"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/mongodb",
+  "to": "design-md/mongodb"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/nike",
+  "to": "design-md/nike"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/nintendo-2001",
+  "to": "design-md/nintendo-2001"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/notion",
+  "to": "design-md/notion"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/nvidia",
+  "to": "design-md/nvidia"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/ollama",
+  "to": "design-md/ollama"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/opencode.ai",
+  "to": "design-md/opencode.ai"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/pinterest",
+  "to": "design-md/pinterest"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/playstation",
+  "to": "design-md/playstation"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/posthog",
+  "to": "design-md/posthog"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/raycast",
+  "to": "design-md/raycast"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/renault",
+  "to": "design-md/renault"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/replicate",
+  "to": "design-md/replicate"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/resend",
+  "to": "design-md/resend"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/revolut",
+  "to": "design-md/revolut"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/runwayml",
+  "to": "design-md/runwayml"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/sanity",
+  "to": "design-md/sanity"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/sentry",
+  "to": "design-md/sentry"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/shopify",
+  "to": "design-md/shopify"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/slack",
+  "to": "design-md/slack"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/spacex",
+  "to": "design-md/spacex"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/spotify",
+  "to": "design-md/spotify"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/starbucks",
+  "to": "design-md/starbucks"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/stripe",
+  "to": "design-md/stripe"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/supabase",
+  "to": "design-md/supabase"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/superhuman",
+  "to": "design-md/superhuman"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/tesla",
+  "to": "design-md/tesla"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/theverge",
+  "to": "design-md/theverge"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/together.ai",
+  "to": "design-md/together.ai"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/uber",
+  "to": "design-md/uber"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/vercel",
+  "to": "design-md/vercel"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/vodafone",
+  "to": "design-md/vodafone"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/voltagent",
+  "to": "design-md/voltagent"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/warp",
+  "to": "design-md/warp"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/webflow",
+  "to": "design-md/webflow"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/wired",
+  "to": "design-md/wired"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/wise",
+  "to": "design-md/wise"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/x.ai",
+  "to": "design-md/x.ai"
+ },
+ {
+  "from": "_intake-staging/design-md-collection/design-md/zapier",
+  "to": "design-md/zapier"
+ }
+]

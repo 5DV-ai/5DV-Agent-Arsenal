@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-06-29T14:08:36Z",
+  "library_root": "C:\\Projects\\Just_AGENTS",
+  "queries": [
+    "model context protocol agent",
+    "agent memory framework",
+    "coding agent rules"
+  ],
+  "errors": [],
+  "candidates": [
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "bucket": "5DV-MCPz",
+      "score": 90,
+      "outcome": "clone-for-analysis",
+      "rationale": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond; classified as 5DV-MCPz; signals: claude, codex, cursor, mcp",
+      "risks": [],
+      "platform_signals": [
+        "claude",
+        "codex",
+        "cursor",
+        "mcp"
+      ],
+      "duplicate": false,
+      "duplicate_reason": "",
+      "stars": 223338,
+      "forks": 34182,
+      "open_issues": 108,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "pushed_at": "2026-06-29T04:55:36Z",
+      "updated_at": "2026-06-29T14:05:59Z",
+      "query": "model context protocol agent"
+    }
+  ]
+}

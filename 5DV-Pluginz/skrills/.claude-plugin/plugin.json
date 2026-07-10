@@ -1,0 +1,46 @@
+{
+  "name": "skrills",
+  "version": "0.8.2",
+  "description": "Skill synchronization and management for Claude Code, Codex, GitHub Copilot, and Cursor. Provides 36 MCP tools for validation, sync, intelligence, research, and tracing.",
+  "author": {
+    "name": "skrills",
+    "url": "https://github.com/athola/skrills"
+  },
+  "repository": "https://github.com/athola/skrills",
+  "homepage": "https://github.com/athola/skrills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "sync",
+    "validation",
+    "codex",
+    "copilot",
+    "cursor",
+    "claude-code"
+  ],
+  "commands": [
+    "./commands/analyze-skills.md",
+    "./commands/create-skill.md",
+    "./commands/search-skills.md",
+    "./commands/skill-diff.md",
+    "./commands/skill-metrics.md",
+    "./commands/skill-trace-disable.md",
+    "./commands/skill-trace-enable.md",
+    "./commands/skill-trace-status.md",
+    "./commands/suggest-skills.md",
+    "./commands/sync-all.md",
+    "./commands/sync-from-claude.md",
+    "./commands/sync-from-copilot.md",
+    "./commands/sync-from-cursor.md",
+    "./commands/sync-status.md",
+    "./commands/sync-to-copilot.md",
+    "./commands/sync-to-cursor.md",
+    "./commands/validate-skills.md"
+  ],
+  "mcpServers": {
+    "skrills": {
+      "command": "skrills",
+      "args": ["serve"]
+    }
+  }
+}
