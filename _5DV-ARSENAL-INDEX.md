@@ -4,6 +4,12 @@
 > `skills/bespoke/` socket is filled FROM here. This index maps occupations → components so a birth
 > is a *pull*, not a hunt. Raw material is third-party until 5DV-vetted — see the vetting gate below.
 >
+> **▶ AI working here: read [`_5DV-AI-OPERATING-GUIDE.md`](_5DV-AI-OPERATING-GUIDE.md) FIRST — it is the law.**
+> The interface is [`_catalog/`](_catalog/README.md) (catalog + installer), not scattered manifests.
+> Intake: [`_INTAKE-PRIVATE/`](_INTAKE-PRIVATE/) (local-only) → [`_INTAKE-PUBLIC/`](_INTAKE-PUBLIC/) → sort.
+> **v4 (2026-07-10, Karnia):** all 7 component buckets on the standard; tonone exploded (189 skills);
+> raw buckets sorted; foreign packaging stripped; **7,737 components** total. Repo is going public.
+>
 > **Provenance:** mined from `Just_AGENTS\` (Karnia's local collection), pushed 2026-06-30.
 > **v2 (2026-07-02, Karnia):** `5DV-Skillz` and `5DV-Agentz` reorganized under
 > [`_5DV-ORGANIZATION-STANDARD.md`](_5DV-ORGANIZATION-STANDARD.md) — **Vocation → Occupation → Job**,
