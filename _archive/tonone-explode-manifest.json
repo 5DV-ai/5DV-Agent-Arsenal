@@ -1,0 +1,758 @@
+[
+ {
+  "from": "tonone/apex",
+  "to": "business-operations/salesforce/apex"
+ },
+ {
+  "from": "tonone/apex-plan",
+  "to": "ai-engineering/agent-development/apex-plan"
+ },
+ {
+  "from": "tonone/apex-recon",
+  "to": "ai-engineering/agent-development/apex-recon"
+ },
+ {
+  "from": "tonone/apex-review",
+  "to": "ai-engineering/agent-development/apex-review"
+ },
+ {
+  "from": "tonone/apex-status",
+  "to": "software-engineering/dev-workflow/apex-status"
+ },
+ {
+  "from": "tonone/apex-takeover",
+  "to": "ai-engineering/agent-development/apex-takeover"
+ },
+ {
+  "from": "tonone/atlas",
+  "to": "productivity-knowledge/documentation/atlas"
+ },
+ {
+  "from": "tonone/atlas-adr",
+  "to": "productivity-knowledge/documentation/atlas-adr"
+ },
+ {
+  "from": "tonone/atlas-changelog",
+  "to": "software-engineering/dev-workflow/atlas-changelog"
+ },
+ {
+  "from": "tonone/atlas-map",
+  "to": "productivity-knowledge/diagrams-visuals/atlas-map"
+ },
+ {
+  "from": "tonone/atlas-onboard",
+  "to": "productivity-knowledge/documentation/atlas-onboard"
+ },
+ {
+  "from": "tonone/atlas-present",
+  "to": "software-engineering/frontend-web/atlas-present"
+ },
+ {
+  "from": "tonone/atlas-recon",
+  "to": "software-engineering/testing-qa/atlas-recon"
+ },
+ {
+  "from": "tonone/atlas-report",
+  "to": "software-engineering/frontend-web/atlas-report"
+ },
+ {
+  "from": "tonone/buzz",
+  "to": "business-operations/marketing-content/buzz"
+ },
+ {
+  "from": "tonone/buzz-community",
+  "to": "business-operations/industry-solutions/buzz-community"
+ },
+ {
+  "from": "tonone/buzz-launch",
+  "to": "business-operations/marketing-content/buzz-launch"
+ },
+ {
+  "from": "tonone/buzz-pitch",
+  "to": "software-engineering/testing-qa/buzz-pitch"
+ },
+ {
+  "from": "tonone/buzz-recon",
+  "to": "software-engineering/testing-qa/buzz-recon"
+ },
+ {
+  "from": "tonone/buzz-social",
+  "to": "business-operations/marketing-content/buzz-social"
+ },
+ {
+  "from": "tonone/cortex",
+  "to": "ai-engineering/rag-retrieval/cortex"
+ },
+ {
+  "from": "tonone/cortex-eval",
+  "to": "software-engineering/performance/cortex-eval"
+ },
+ {
+  "from": "tonone/cortex-integrate",
+  "to": "ai-engineering/prompt-engineering/cortex-integrate"
+ },
+ {
+  "from": "tonone/cortex-model",
+  "to": "ai-engineering/mlops/cortex-model"
+ },
+ {
+  "from": "tonone/cortex-prompt",
+  "to": "ai-engineering/prompt-engineering/cortex-prompt"
+ },
+ {
+  "from": "tonone/cortex-recon",
+  "to": "ai-engineering/machine-learning/cortex-recon"
+ },
+ {
+  "from": "tonone/crest",
+  "to": "business-operations/gtm-sales/crest"
+ },
+ {
+  "from": "tonone/crest-compete",
+  "to": "business-operations/gtm-sales/crest-compete"
+ },
+ {
+  "from": "tonone/crest-narrative",
+  "to": "business-operations/gtm-sales/crest-narrative"
+ },
+ {
+  "from": "tonone/crest-okr",
+  "to": "data-analytics/analytics-bi/crest-okr"
+ },
+ {
+  "from": "tonone/crest-recon",
+  "to": "productivity-knowledge/project-management/crest-recon"
+ },
+ {
+  "from": "tonone/crest-roadmap",
+  "to": "productivity-knowledge/project-management/crest-roadmap"
+ },
+ {
+  "from": "tonone/deal",
+  "to": "cloud-infrastructure/devops-cicd/deal"
+ },
+ {
+  "from": "tonone/deal-close",
+  "to": "ai-engineering/agent-development/deal-close"
+ },
+ {
+  "from": "tonone/deal-pipeline",
+  "to": "cloud-infrastructure/devops-cicd/deal-pipeline"
+ },
+ {
+  "from": "tonone/deal-playbook",
+  "to": "business-operations/gtm-sales/deal-playbook"
+ },
+ {
+  "from": "tonone/deal-pricing",
+  "to": "ai-engineering/agent-development/deal-pricing"
+ },
+ {
+  "from": "tonone/deal-recon",
+  "to": "creative-media/motion-animation/deal-recon"
+ },
+ {
+  "from": "tonone/draft",
+  "to": "creative-media/design-ux/draft"
+ },
+ {
+  "from": "tonone/draft-flow",
+  "to": "creative-media/design-ux/draft-flow"
+ },
+ {
+  "from": "tonone/draft-ia",
+  "to": "creative-media/design-ux/draft-ia"
+ },
+ {
+  "from": "tonone/draft-landing",
+  "to": "creative-media/design-ux/draft-landing"
+ },
+ {
+  "from": "tonone/draft-patterns",
+  "to": "creative-media/design-ux/draft-patterns"
+ },
+ {
+  "from": "tonone/draft-recon",
+  "to": "creative-media/design-ux/draft-recon"
+ },
+ {
+  "from": "tonone/draft-review",
+  "to": "creative-media/design-ux/draft-review"
+ },
+ {
+  "from": "tonone/draft-wireframe",
+  "to": "creative-media/design-ux/draft-wireframe"
+ },
+ {
+  "from": "tonone/echo",
+  "to": "productivity-knowledge/knowledge-research/echo"
+ },
+ {
+  "from": "tonone/echo-feedback",
+  "to": "productivity-knowledge/knowledge-research/echo-feedback"
+ },
+ {
+  "from": "tonone/echo-interview",
+  "to": "productivity-knowledge/personal-productivity/echo-interview"
+ },
+ {
+  "from": "tonone/echo-jobs",
+  "to": "productivity-knowledge/knowledge-research/echo-jobs"
+ },
+ {
+  "from": "tonone/echo-recon",
+  "to": "productivity-knowledge/knowledge-research/echo-recon"
+ },
+ {
+  "from": "tonone/echo-segment",
+  "to": "data-analytics/analytics-bi/echo-segment"
+ },
+ {
+  "from": "tonone/flux",
+  "to": "data-analytics/data-engineering/flux"
+ },
+ {
+  "from": "tonone/flux-health",
+  "to": "cloud-infrastructure/devops-cicd/flux-health"
+ },
+ {
+  "from": "tonone/flux-migrate",
+  "to": "data-analytics/databases/flux-migrate"
+ },
+ {
+  "from": "tonone/flux-pipeline",
+  "to": "cloud-infrastructure/devops-cicd/flux-pipeline"
+ },
+ {
+  "from": "tonone/flux-query",
+  "to": "software-engineering/performance/flux-query"
+ },
+ {
+  "from": "tonone/flux-recon",
+  "to": "business-operations/industry-solutions/flux-recon"
+ },
+ {
+  "from": "tonone/flux-schema",
+  "to": "data-analytics/data-engineering/flux-schema"
+ },
+ {
+  "from": "tonone/forge",
+  "to": "cloud-infrastructure/platform-engineering/forge"
+ },
+ {
+  "from": "tonone/forge-audit",
+  "to": "cloud-infrastructure/platform-engineering/forge-audit"
+ },
+ {
+  "from": "tonone/forge-cost",
+  "to": "business-operations/finance-trading/forge-cost"
+ },
+ {
+  "from": "tonone/forge-diagnose",
+  "to": "software-engineering/performance/forge-diagnose"
+ },
+ {
+  "from": "tonone/forge-infra",
+  "to": "cloud-infrastructure/platform-engineering/forge-infra"
+ },
+ {
+  "from": "tonone/forge-network",
+  "to": "cloud-infrastructure/networking-homelab/forge-network"
+ },
+ {
+  "from": "tonone/forge-recon",
+  "to": "cloud-infrastructure/platform-engineering/forge-recon"
+ },
+ {
+  "from": "tonone/form",
+  "to": "creative-media/design-ux/form"
+ },
+ {
+  "from": "tonone/form-audit",
+  "to": "creative-media/design-ux/form-audit"
+ },
+ {
+  "from": "tonone/form-brand",
+  "to": "creative-media/design-ux/form-brand"
+ },
+ {
+  "from": "tonone/form-brief",
+  "to": "creative-media/design-ux/form-brief"
+ },
+ {
+  "from": "tonone/form-component",
+  "to": "creative-media/design-ux/form-component"
+ },
+ {
+  "from": "tonone/form-deck",
+  "to": "creative-media/design-ux/form-deck"
+ },
+ {
+  "from": "tonone/form-email",
+  "to": "creative-media/design-ux/form-email"
+ },
+ {
+  "from": "tonone/form-exam",
+  "to": "creative-media/design-ux/form-exam"
+ },
+ {
+  "from": "tonone/form-logo",
+  "to": "creative-media/design-ux/form-logo"
+ },
+ {
+  "from": "tonone/form-mobile",
+  "to": "creative-media/design-ux/form-mobile"
+ },
+ {
+  "from": "tonone/form-palette",
+  "to": "creative-media/design-ux/form-palette"
+ },
+ {
+  "from": "tonone/form-social",
+  "to": "creative-media/design-ux/form-social"
+ },
+ {
+  "from": "tonone/form-style",
+  "to": "creative-media/design-ux/form-style"
+ },
+ {
+  "from": "tonone/form-tokens",
+  "to": "creative-media/design-ux/form-tokens"
+ },
+ {
+  "from": "tonone/form-web",
+  "to": "creative-media/design-ux/form-web"
+ },
+ {
+  "from": "tonone/helm",
+  "to": "business-operations/salesforce/helm"
+ },
+ {
+  "from": "tonone/helm-arbiter",
+  "to": "productivity-knowledge/project-management/helm-arbiter"
+ },
+ {
+  "from": "tonone/helm-brief",
+  "to": "productivity-knowledge/project-management/helm-brief"
+ },
+ {
+  "from": "tonone/helm-handoff",
+  "to": "productivity-knowledge/project-management/helm-handoff"
+ },
+ {
+  "from": "tonone/helm-plan",
+  "to": "productivity-knowledge/project-management/helm-plan"
+ },
+ {
+  "from": "tonone/helm-recon",
+  "to": "productivity-knowledge/knowledge-research/helm-recon"
+ },
+ {
+  "from": "tonone/ink",
+  "to": "business-operations/marketing-content/ink"
+ },
+ {
+  "from": "tonone/ink-calendar",
+  "to": "productivity-knowledge/personal-productivity/ink-calendar"
+ },
+ {
+  "from": "tonone/ink-case",
+  "to": "ai-engineering/agent-development/ink-case"
+ },
+ {
+  "from": "tonone/ink-post",
+  "to": "business-operations/marketing-content/ink-post"
+ },
+ {
+  "from": "tonone/ink-recon",
+  "to": "business-operations/industry-solutions/ink-recon"
+ },
+ {
+  "from": "tonone/ink-seo",
+  "to": "business-operations/marketing-content/ink-seo"
+ },
+ {
+  "from": "tonone/keep",
+  "to": "business-operations/industry-solutions/keep"
+ },
+ {
+  "from": "tonone/keep-expand",
+  "to": "ai-engineering/agent-development/keep-expand"
+ },
+ {
+  "from": "tonone/keep-health",
+  "to": "business-operations/industry-solutions/keep-health"
+ },
+ {
+  "from": "tonone/keep-onboard",
+  "to": "business-operations/marketing-content/keep-onboard"
+ },
+ {
+  "from": "tonone/keep-playbook",
+  "to": "ai-engineering/agent-development/keep-playbook"
+ },
+ {
+  "from": "tonone/keep-recon",
+  "to": "creative-media/motion-animation/keep-recon"
+ },
+ {
+  "from": "tonone/lens",
+  "to": "data-analytics/analytics-bi/lens"
+ },
+ {
+  "from": "tonone/lens-audit",
+  "to": "data-analytics/analytics-bi/lens-audit"
+ },
+ {
+  "from": "tonone/lens-chart",
+  "to": "data-analytics/analytics-bi/lens-chart"
+ },
+ {
+  "from": "tonone/lens-dashboard",
+  "to": "data-analytics/databases/lens-dashboard"
+ },
+ {
+  "from": "tonone/lens-metrics",
+  "to": "data-analytics/databases/lens-metrics"
+ },
+ {
+  "from": "tonone/lens-recon",
+  "to": "software-engineering/testing-qa/lens-recon"
+ },
+ {
+  "from": "tonone/lens-report",
+  "to": "cloud-infrastructure/devops-cicd/lens-report"
+ },
+ {
+  "from": "tonone/lumen",
+  "to": "software-engineering/testing-qa/lumen"
+ },
+ {
+  "from": "tonone/lumen-abtest",
+  "to": "software-engineering/testing-qa/lumen-abtest"
+ },
+ {
+  "from": "tonone/lumen-funnel",
+  "to": "data-analytics/analytics-bi/lumen-funnel"
+ },
+ {
+  "from": "tonone/lumen-instrument",
+  "to": "data-analytics/analytics-bi/lumen-instrument"
+ },
+ {
+  "from": "tonone/lumen-metrics",
+  "to": "data-analytics/analytics-bi/lumen-metrics"
+ },
+ {
+  "from": "tonone/lumen-recon",
+  "to": "data-analytics/analytics-bi/lumen-recon"
+ },
+ {
+  "from": "tonone/pave",
+  "to": "cloud-infrastructure/platform-engineering/pave"
+ },
+ {
+  "from": "tonone/pave-audit",
+  "to": "cloud-infrastructure/devops-cicd/pave-audit"
+ },
+ {
+  "from": "tonone/pave-catalog",
+  "to": "cloud-infrastructure/devops-cicd/pave-catalog"
+ },
+ {
+  "from": "tonone/pave-contribute",
+  "to": "cloud-infrastructure/devops-cicd/pave-contribute"
+ },
+ {
+  "from": "tonone/pave-env",
+  "to": "cloud-infrastructure/platform-engineering/pave-env"
+ },
+ {
+  "from": "tonone/pave-golden",
+  "to": "cloud-infrastructure/devops-cicd/pave-golden"
+ },
+ {
+  "from": "tonone/pave-recon",
+  "to": "cloud-infrastructure/devops-cicd/pave-recon"
+ },
+ {
+  "from": "tonone/pitch",
+  "to": "business-operations/gtm-sales/pitch"
+ },
+ {
+  "from": "tonone/pitch-copy",
+  "to": "business-operations/marketing-content/pitch-copy"
+ },
+ {
+  "from": "tonone/pitch-landing",
+  "to": "business-operations/marketing-content/pitch-landing"
+ },
+ {
+  "from": "tonone/pitch-launch",
+  "to": "software-engineering/languages/pitch-launch"
+ },
+ {
+  "from": "tonone/pitch-message",
+  "to": "business-operations/marketing-content/pitch-message"
+ },
+ {
+  "from": "tonone/pitch-position",
+  "to": "business-operations/marketing-content/pitch-position"
+ },
+ {
+  "from": "tonone/pitch-recon",
+  "to": "business-operations/marketing-content/pitch-recon"
+ },
+ {
+  "from": "tonone/prism",
+  "to": "creative-media/design-ux/prism"
+ },
+ {
+  "from": "tonone/prism-audit",
+  "to": "software-engineering/frontend-web/prism-audit"
+ },
+ {
+  "from": "tonone/prism-chart",
+  "to": "software-engineering/frontend-web/prism-chart"
+ },
+ {
+  "from": "tonone/prism-component",
+  "to": "software-engineering/frontend-web/prism-component"
+ },
+ {
+  "from": "tonone/prism-dashboard",
+  "to": "data-analytics/analytics-bi/prism-dashboard"
+ },
+ {
+  "from": "tonone/prism-recon",
+  "to": "software-engineering/frontend-web/prism-recon"
+ },
+ {
+  "from": "tonone/prism-stack",
+  "to": "software-engineering/frontend-web/prism-stack"
+ },
+ {
+  "from": "tonone/prism-ui",
+  "to": "software-engineering/frontend-web/prism-ui"
+ },
+ {
+  "from": "tonone/proof",
+  "to": "software-engineering/testing-qa/proof"
+ },
+ {
+  "from": "tonone/proof-api",
+  "to": "software-engineering/api-development/proof-api"
+ },
+ {
+  "from": "tonone/proof-audit",
+  "to": "software-engineering/testing-qa/proof-audit"
+ },
+ {
+  "from": "tonone/proof-design",
+  "to": "software-engineering/testing-qa/proof-design"
+ },
+ {
+  "from": "tonone/proof-e2e",
+  "to": "software-engineering/testing-qa/proof-e2e"
+ },
+ {
+  "from": "tonone/proof-recon",
+  "to": "software-engineering/testing-qa/proof-recon"
+ },
+ {
+  "from": "tonone/proof-strategy",
+  "to": "software-engineering/testing-qa/proof-strategy"
+ },
+ {
+  "from": "tonone/relay",
+  "to": "cloud-infrastructure/devops-cicd/relay"
+ },
+ {
+  "from": "tonone/relay-audit",
+  "to": "cloud-infrastructure/devops-cicd/relay-audit"
+ },
+ {
+  "from": "tonone/relay-deploy",
+  "to": "cloud-infrastructure/devops-cicd/relay-deploy"
+ },
+ {
+  "from": "tonone/relay-docker",
+  "to": "cloud-infrastructure/platform-engineering/relay-docker"
+ },
+ {
+  "from": "tonone/relay-pipeline",
+  "to": "cloud-infrastructure/devops-cicd/relay-pipeline"
+ },
+ {
+  "from": "tonone/relay-recon",
+  "to": "software-engineering/testing-qa/relay-recon"
+ },
+ {
+  "from": "tonone/relay-ship",
+  "to": "cloud-infrastructure/devops-cicd/relay-ship"
+ },
+ {
+  "from": "tonone/spine",
+  "to": "software-engineering/backend-api/spine"
+ },
+ {
+  "from": "tonone/spine-api",
+  "to": "software-engineering/api-development/spine-api"
+ },
+ {
+  "from": "tonone/spine-design",
+  "to": "software-engineering/backend-api/spine-design"
+ },
+ {
+  "from": "tonone/spine-perf",
+  "to": "software-engineering/performance/spine-perf"
+ },
+ {
+  "from": "tonone/spine-recon",
+  "to": "software-engineering/backend-api/spine-recon"
+ },
+ {
+  "from": "tonone/spine-review",
+  "to": "software-engineering/backend-api/spine-review"
+ },
+ {
+  "from": "tonone/spine-service",
+  "to": "software-engineering/backend-api/spine-service"
+ },
+ {
+  "from": "tonone/surge",
+  "to": "business-operations/gtm-sales/surge"
+ },
+ {
+  "from": "tonone/surge-activation",
+  "to": "business-operations/gtm-sales/surge-activation"
+ },
+ {
+  "from": "tonone/surge-experiment",
+  "to": "software-engineering/testing-qa/surge-experiment"
+ },
+ {
+  "from": "tonone/surge-landing",
+  "to": "business-operations/gtm-sales/surge-landing"
+ },
+ {
+  "from": "tonone/surge-plg",
+  "to": "creative-media/motion-animation/surge-plg"
+ },
+ {
+  "from": "tonone/surge-recon",
+  "to": "business-operations/gtm-sales/surge-recon"
+ },
+ {
+  "from": "tonone/surge-retention",
+  "to": "business-operations/marketing-content/surge-retention"
+ },
+ {
+  "from": "tonone/tonone-onboard",
+  "to": "ai-engineering/agent-development/tonone-onboard"
+ },
+ {
+  "from": "tonone/touch",
+  "to": "software-engineering/mobile/touch"
+ },
+ {
+  "from": "tonone/touch-app",
+  "to": "software-engineering/mobile/touch-app"
+ },
+ {
+  "from": "tonone/touch-audit",
+  "to": "security-compliance/compliance-privacy/touch-audit"
+ },
+ {
+  "from": "tonone/touch-feature",
+  "to": "software-engineering/mobile/touch-feature"
+ },
+ {
+  "from": "tonone/touch-recon",
+  "to": "software-engineering/mobile/touch-recon"
+ },
+ {
+  "from": "tonone/touch-release",
+  "to": "software-engineering/mobile/touch-release"
+ },
+ {
+  "from": "tonone/touch-ui",
+  "to": "software-engineering/mobile/touch-ui"
+ },
+ {
+  "from": "tonone/vigil",
+  "to": "cloud-infrastructure/observability-sre/vigil"
+ },
+ {
+  "from": "tonone/vigil-alert",
+  "to": "cloud-infrastructure/observability-sre/vigil-alert"
+ },
+ {
+  "from": "tonone/vigil-check",
+  "to": "software-engineering/testing-qa/vigil-check"
+ },
+ {
+  "from": "tonone/vigil-incident",
+  "to": "cloud-infrastructure/observability-sre/vigil-incident"
+ },
+ {
+  "from": "tonone/vigil-instrument",
+  "to": "ai-engineering/evals-observability/vigil-instrument"
+ },
+ {
+  "from": "tonone/vigil-recon",
+  "to": "software-engineering/testing-qa/vigil-recon"
+ },
+ {
+  "from": "tonone/volt",
+  "to": "software-engineering/desktop-tooling/volt"
+ },
+ {
+  "from": "tonone/volt-driver",
+  "to": "software-engineering/desktop-tooling/volt-driver"
+ },
+ {
+  "from": "tonone/volt-firmware",
+  "to": "software-engineering/architecture-design/volt-firmware"
+ },
+ {
+  "from": "tonone/volt-ota",
+  "to": "software-engineering/architecture-design/volt-ota"
+ },
+ {
+  "from": "tonone/volt-power",
+  "to": "business-operations/finance-trading/volt-power"
+ },
+ {
+  "from": "tonone/volt-recon",
+  "to": "software-engineering/code-quality/volt-recon"
+ },
+ {
+  "from": "tonone/warden",
+  "to": "business-operations/industry-solutions/warden"
+ },
+ {
+  "from": "tonone/warden-audit",
+  "to": "security-compliance/security-operations/warden-audit"
+ },
+ {
+  "from": "tonone/warden-harden",
+  "to": "security-compliance/application-security/warden-harden"
+ },
+ {
+  "from": "tonone/warden-iam",
+  "to": "security-compliance/application-security/warden-iam"
+ },
+ {
+  "from": "tonone/warden-recon",
+  "to": "security-compliance/compliance-privacy/warden-recon"
+ },
+ {
+  "from": "tonone/warden-scan",
+  "to": "security-compliance/security-operations/warden-scan"
+ },
+ {
+  "from": "tonone/warden-threat",
+  "to": "security-compliance/application-security/warden-threat"
+ }
+]

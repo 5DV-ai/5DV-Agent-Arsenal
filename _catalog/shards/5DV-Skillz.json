@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Skillz",
- "total": 5896,
+ "total": 6085,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -508,6 +508,50 @@
    "description": "A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent-memory-mcp, and prevents skill overuse for simple tasks.",
    "path": "5DV-Skillz/ai-engineering/agent-development/antigravity-skill-orchestrator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/antigravity-skill-orchestrator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "apex-plan",
+   "id": "skill:ai-engineering/agent-development/apex-plan",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Plan and scope a project — discovery, challenge assumptions, present S/M/L options with token and cost estimates. Use when asked to \"plan this\", \"scope this\", \"how should we build X\", or when a new pr",
+   "path": "5DV-Skillz/ai-engineering/agent-development/apex-plan",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/apex-plan/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "apex-recon",
+   "id": "skill:ai-engineering/agent-development/apex-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Engineering lead reconnaissance — inventory the project before planning. Use when asked to \"understand this project\", \"orient me on this codebase\", \"what's the state of the repo\", \"what's in progress\"",
+   "path": "5DV-Skillz/ai-engineering/agent-development/apex-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/apex-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "apex-review",
+   "id": "skill:ai-engineering/agent-development/apex-review",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Cross-cutting review of recent work — catches gaps between specialists. Use when asked to \"review what we built\", \"check the work\", \"pre-launch review\", or after completing a significant chunk of work",
+   "path": "5DV-Skillz/ai-engineering/agent-development/apex-review",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/apex-review/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "apex-takeover",
+   "id": "skill:ai-engineering/agent-development/apex-takeover",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "System takeover — take ownership of an existing codebase or inherited system. Use when \"we acquired this\", \"previous team left\", \"take over this system\", \"inherited this codebase\".",
+   "path": "5DV-Skillz/ai-engineering/agent-development/apex-takeover",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/apex-takeover/SKILL.md"
   },
   {
    "type": "skill",
@@ -1762,6 +1806,28 @@
    "description": "Give agents persistent structural memory of a codebase — navigate dependencies, track public APIs, and understand why connections exist without re-reading the whole repo.",
    "path": "5DV-Skillz/ai-engineering/agent-development/data-structure-protocol",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/data-structure-protocol/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "deal-close",
+   "id": "skill:ai-engineering/agent-development/deal-close",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Close a specific deal — diagnose why a deal is stalling, write a tailored proposal, design the closing sequence, or navigate procurement. Use when a specific deal is stuck, \"how do I close this\", \"wri",
+   "path": "5DV-Skillz/ai-engineering/agent-development/deal-close",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/deal-close/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "deal-pricing",
+   "id": "skill:ai-engineering/agent-development/deal-pricing",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Design pricing strategy and packaging — tiers, value metrics, enterprise pricing, freemium design, and pricing page copy. Use when asked to \"design our pricing\", \"should we change our price\", \"how do ",
+   "path": "5DV-Skillz/ai-engineering/agent-development/deal-pricing",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/deal-pricing/SKILL.md"
   },
   {
    "type": "skill",
@@ -3107,6 +3173,17 @@
   },
   {
    "type": "skill",
+   "name": "ink-case",
+   "id": "skill:ai-engineering/agent-development/ink-case",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Write customer case studies and success stories — interview guide, story structure, and publish-ready case study with metrics. Use when asked to \"write a case study\", \"document a customer success stor",
+   "path": "5DV-Skillz/ai-engineering/agent-development/ink-case",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/ink-case/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "inngest",
    "id": "skill:ai-engineering/agent-development/inngest",
    "bucket": "5DV-Skillz",
@@ -3236,6 +3313,28 @@
    "description": "One sentence - what this skill does and when to invoke it",
    "path": "5DV-Skillz/ai-engineering/agent-development/jobs-to-be-done-analyst",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/jobs-to-be-done-analyst/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep-expand",
+   "id": "skill:ai-engineering/agent-development/keep-expand",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Design expansion revenue playbooks — upsell triggers, seat expansion sequences, tier upgrade paths, and cross-sell motions. Use when asked to \"grow existing customers\", \"increase NRR\", \"design upsell\"",
+   "path": "5DV-Skillz/ai-engineering/agent-development/keep-expand",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/keep-expand/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep-playbook",
+   "id": "skill:ai-engineering/agent-development/keep-playbook",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "Write churn prevention and win-back playbooks — risk intervention sequences, save conversation guides, and win-back email campaigns. Use when asked to \"prevent churn\", \"save at-risk customers\", \"win b",
+   "path": "5DV-Skillz/ai-engineering/agent-development/keep-playbook",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/keep-playbook/SKILL.md"
   },
   {
    "type": "skill",
@@ -5714,6 +5813,17 @@
   },
   {
    "type": "skill",
+   "name": "tonone-onboard",
+   "id": "skill:ai-engineering/agent-development/tonone-onboard",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "description": "First-run onboarding tour — guided walkthrough of tonone''s 23 agents, key skills, and worktree sessions. Two paths — expert (~90 sec) and newcomer (~8 min). Use when asked \"how do I use tonone\", \"wha",
+   "path": "5DV-Skillz/ai-engineering/agent-development/tonone-onboard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/tonone-onboard/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "tool-use-guardian",
    "id": "skill:ai-engineering/agent-development/tool-use-guardian",
    "bucket": "5DV-Skillz",
@@ -7760,6 +7870,17 @@
   },
   {
    "type": "skill",
+   "name": "vigil-instrument",
+   "id": "skill:ai-engineering/evals-observability/vigil-instrument",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "evals-observability",
+   "description": "Instrument a service with OpenTelemetry — RED metrics, structured logs, distributed tracing, and health checks. Outputs actual code and config, not a plan. Use when asked to \"add monitoring\", \"instrum",
+   "path": "5DV-Skillz/ai-engineering/evals-observability/vigil-instrument",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/evals-observability/vigil-instrument/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "agentic-workflows",
    "id": "skill:ai-engineering/github-copilot/agentic-workflows",
    "bucket": "5DV-Skillz",
@@ -8142,6 +8263,17 @@
    "description": "|",
    "path": "5DV-Skillz/ai-engineering/machine-learning/confusion-matrix-generator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/machine-learning/confusion-matrix-generator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "cortex-recon",
+   "id": "skill:ai-engineering/machine-learning/cortex-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "machine-learning",
+   "description": "ML reconnaissance — inventory all models, pipelines, data sources, and monitoring. Use when asked \"what ML do we have\", \"model inventory\", or \"ML assessment\".",
+   "path": "5DV-Skillz/ai-engineering/machine-learning/cortex-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/machine-learning/cortex-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -9135,6 +9267,17 @@
   },
   {
    "type": "skill",
+   "name": "cortex-model",
+   "id": "skill:ai-engineering/mlops/cortex-model",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "mlops",
+   "description": "Build an ML pipeline — from data to trained model to serving endpoint. Use when asked to \"build ML model\", \"train a model\", \"prediction pipeline\", \"classification\", or \"regression\".",
+   "path": "5DV-Skillz/ai-engineering/mlops/cortex-model",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/mlops/cortex-model/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "fastapi-ml-endpoint",
    "id": "skill:ai-engineering/mlops/fastapi-ml-endpoint",
    "bucket": "5DV-Skillz",
@@ -9421,6 +9564,28 @@
   },
   {
    "type": "skill",
+   "name": "cortex-integrate",
+   "id": "skill:ai-engineering/prompt-engineering/cortex-integrate",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "prompt-engineering",
+   "description": "Design and implement an AI feature integration — model selection, architecture pattern, system prompt, data flow, error handling, cost estimate. Use when asked to \"add AI to this\", \"LLM integration\", ",
+   "path": "5DV-Skillz/ai-engineering/prompt-engineering/cortex-integrate",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/prompt-engineering/cortex-integrate/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "cortex-prompt",
+   "id": "skill:ai-engineering/prompt-engineering/cortex-prompt",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "prompt-engineering",
+   "description": "Build a production-ready prompt package — system prompt, few-shot examples, output format, edge case handling, eval criteria. Use when asked to \"prompt engineering\", \"build a prompt\", \"write a system ",
+   "path": "5DV-Skillz/ai-engineering/prompt-engineering/cortex-prompt",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/prompt-engineering/cortex-prompt/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "finalize-agent-prompt",
    "id": "skill:ai-engineering/prompt-engineering/finalize-agent-prompt",
    "bucket": "5DV-Skillz",
@@ -9561,6 +9726,17 @@
    "description": "Search ChEMBL bioactive molecules database with natural language queries. Find compounds and assay data with Valyu semantic search.",
    "path": "5DV-Skillz/ai-engineering/rag-retrieval/chembl-search",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/rag-retrieval/chembl-search/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "cortex",
+   "id": "skill:ai-engineering/rag-retrieval/cortex",
+   "bucket": "5DV-Skillz",
+   "vocation": "ai-engineering",
+   "occupation": "rag-retrieval",
+   "description": "ML/AI engineer — LLM integrations, prompt engineering, model pipelines, evals, RAG.",
+   "path": "5DV-Skillz/ai-engineering/rag-retrieval/cortex",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/rag-retrieval/cortex/SKILL.md"
   },
   {
    "type": "skill",
@@ -10488,6 +10664,17 @@
   },
   {
    "type": "skill",
+   "name": "forge-cost",
+   "id": "skill:business-operations/finance-trading/forge-cost",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "finance-trading",
+   "description": "Audit cloud infrastructure costs and produce a concrete optimization plan with specific changes and estimated savings. Use when asked to \"how much is this costing\", \"reduce cloud spend\", \"cost optimiz",
+   "path": "5DV-Skillz/business-operations/finance-trading/forge-cost",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/finance-trading/forge-cost/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "hyperliquid",
    "id": "skill:business-operations/finance-trading/hyperliquid",
    "bucket": "5DV-Skillz",
@@ -10884,6 +11071,17 @@
   },
   {
    "type": "skill",
+   "name": "volt-power",
+   "id": "skill:business-operations/finance-trading/volt-power",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "finance-trading",
+   "description": "Power management audit — analyze sleep modes, wake sources, power state machines, radio duty cycles, and battery life estimates. Use when asked to \"audit power usage\", \"optimize battery life\", \"review",
+   "path": "5DV-Skillz/business-operations/finance-trading/volt-power",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/finance-trading/volt-power/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "Wave Accounting Automation",
    "id": "skill:business-operations/finance-trading/wave-accounting-automation",
    "bucket": "5DV-Skillz",
@@ -11024,6 +11222,50 @@
    "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clea",
    "path": "5DV-Skillz/business-operations/gtm-sales/connections-optimizer",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/connections-optimizer/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "crest",
+   "id": "skill:business-operations/gtm-sales/crest",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Product strategist — roadmaps, competitive analysis, OKRs, strategic narratives.",
+   "path": "5DV-Skillz/business-operations/gtm-sales/crest",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/crest/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "crest-compete",
+   "id": "skill:business-operations/gtm-sales/crest-compete",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Competitive analysis ending in a clear positioning call — where to play, how to win. Use when asked to \"analyze competitors\", \"competitive landscape\", \"how do we compare to X\", \"competitive positionin",
+   "path": "5DV-Skillz/business-operations/gtm-sales/crest-compete",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/crest-compete/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "crest-narrative",
+   "id": "skill:business-operations/gtm-sales/crest-narrative",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Strategic narrative — write a standalone strategy memo that frames product direction, bets, and rationale for a planning horizon. Use when asked to \"write a strategy doc\", \"product vision\", \"strategic",
+   "path": "5DV-Skillz/business-operations/gtm-sales/crest-narrative",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/crest-narrative/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "deal-playbook",
+   "id": "skill:business-operations/gtm-sales/deal-playbook",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Write sales playbooks — outbound sequences, discovery call guides, objection handling scripts, and demo frameworks. Use when asked to \"write a sales playbook\", \"build an outbound sequence\", \"help me h",
+   "path": "5DV-Skillz/business-operations/gtm-sales/deal-playbook",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/deal-playbook/SKILL.md"
   },
   {
    "type": "skill",
@@ -11247,6 +11489,17 @@
   },
   {
    "type": "skill",
+   "name": "pitch",
+   "id": "skill:business-operations/gtm-sales/pitch",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Product marketer — positioning, messaging, value prop, GTM strategy, and launch copy.",
+   "path": "5DV-Skillz/business-operations/gtm-sales/pitch",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/pitch/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "recruitment",
    "id": "skill:business-operations/gtm-sales/recruitment",
    "bucket": "5DV-Skillz",
@@ -11321,6 +11574,50 @@
    "description": "|",
    "path": "5DV-Skillz/business-operations/gtm-sales/strategy-advisor",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/strategy-advisor/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge",
+   "id": "skill:business-operations/gtm-sales/surge",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Growth engineer — acquisition channels, activation funnels, retention playbooks, and PLG strategy.",
+   "path": "5DV-Skillz/business-operations/gtm-sales/surge",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/surge/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge-activation",
+   "id": "skill:business-operations/gtm-sales/surge-activation",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "|",
+   "path": "5DV-Skillz/business-operations/gtm-sales/surge-activation",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/surge-activation/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge-landing",
+   "id": "skill:business-operations/gtm-sales/surge-landing",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "|",
+   "path": "5DV-Skillz/business-operations/gtm-sales/surge-landing",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/surge-landing/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge-recon",
+   "id": "skill:business-operations/gtm-sales/surge-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "gtm-sales",
+   "description": "Growth state reconnaissance — scan existing onboarding flows, acquisition channels, conversion funnels, and growth experiment logs to understand current growth state. Use when asked to \"what's our gro",
+   "path": "5DV-Skillz/business-operations/gtm-sales/surge-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/gtm-sales/surge-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -15691,6 +15988,17 @@
   },
   {
    "type": "skill",
+   "name": "buzz-community",
+   "id": "skill:business-operations/industry-solutions/buzz-community",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Build and manage open source community — Discord/Slack structure, contributor onboarding, ambassador program, community flywheel design, and GitHub community health. Use when asked to \"build a communi",
+   "path": "5DV-Skillz/business-operations/industry-solutions/buzz-community",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/buzz-community/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "cancer-metabolism-agent",
    "id": "skill:business-operations/industry-solutions/cancer-metabolism-agent",
    "bucket": "5DV-Skillz",
@@ -16857,6 +17165,17 @@
   },
   {
    "type": "skill",
+   "name": "flux-recon",
+   "id": "skill:business-operations/industry-solutions/flux-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Database reconnaissance — full inventory of schema, migrations, data volume, backups, connection pooling, and query patterns. Use when asked to \"assess this database\", \"understand the schema\", or \"dat",
+   "path": "5DV-Skillz/business-operations/industry-solutions/flux-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/flux-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "foldseek",
    "id": "skill:business-operations/industry-solutions/foldseek",
    "bucket": "5DV-Skillz",
@@ -17253,6 +17572,17 @@
   },
   {
    "type": "skill",
+   "name": "ink-recon",
+   "id": "skill:business-operations/industry-solutions/ink-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Content marketing reconnaissance — audit current content, SEO health, competitor content gaps, and content distribution. Use when asked to \"audit our content\", \"what's our SEO state\", \"where are the c",
+   "path": "5DV-Skillz/business-operations/industry-solutions/ink-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/ink-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "install-legal-data-hunter",
    "id": "skill:business-operations/industry-solutions/legal-data-hunter-zacharie-laik",
    "bucket": "5DV-Skillz",
@@ -17360,6 +17690,28 @@
    "description": ">",
    "path": "5DV-Skillz/business-operations/industry-solutions/jurisrank-argentine-supreme-court-analysis-adrian-lerer",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/jurisrank-argentine-supreme-court-analysis-adrian-lerer/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep",
+   "id": "skill:business-operations/industry-solutions/keep",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Customer Success engineer — onboarding optimization, health scoring, expansion revenue, churn prevention, and NRR growth.",
+   "path": "5DV-Skillz/business-operations/industry-solutions/keep",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/keep/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep-health",
+   "id": "skill:business-operations/industry-solutions/keep-health",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Design a customer health scoring model — define signals, weights, thresholds, and action triggers. Use when asked to \"build health scoring\", \"how do we predict churn\", \"what signals indicate a custome",
+   "path": "5DV-Skillz/business-operations/industry-solutions/keep-health",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/keep-health/SKILL.md"
   },
   {
    "type": "skill",
@@ -19937,6 +20289,17 @@
   },
   {
    "type": "skill",
+   "name": "warden",
+   "id": "skill:business-operations/industry-solutions/warden",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "description": "Security engineer — IAM, secrets, threat modeling, hardening, auth, and supply chain security.",
+   "path": "5DV-Skillz/business-operations/industry-solutions/warden",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/industry-solutions/warden/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "wearable-analysis-agent",
    "id": "skill:business-operations/industry-solutions/wearable-analysis-agent",
    "bucket": "5DV-Skillz",
@@ -20146,6 +20509,39 @@
   },
   {
    "type": "skill",
+   "name": "buzz",
+   "id": "skill:business-operations/marketing-content/buzz",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "PR & Community engineer — press pitches, social media, open source community, DevRel, and coordinated launch moments.",
+   "path": "5DV-Skillz/business-operations/marketing-content/buzz",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/buzz/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "buzz-launch",
+   "id": "skill:business-operations/marketing-content/buzz-launch",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Design and execute a launch plan — Product Hunt, HN Show HN, newsletter coordination, social posts, and community launch moment. Use when asked to \"launch [feature/product]\", \"plan a launch\", \"help us",
+   "path": "5DV-Skillz/business-operations/marketing-content/buzz-launch",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/buzz-launch/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "buzz-social",
+   "id": "skill:business-operations/marketing-content/buzz-social",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Social media strategy and post drafting — HN posts, Twitter/X threads, LinkedIn posts, Reddit comments, and developer community content. Use when asked to \"write a HN post\", \"draft social posts\", \"hel",
+   "path": "5DV-Skillz/business-operations/marketing-content/buzz-social",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/buzz-social/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "content-creator",
    "id": "skill:business-operations/marketing-content/content-creator",
    "bucket": "5DV-Skillz",
@@ -20333,6 +20729,50 @@
   },
   {
    "type": "skill",
+   "name": "ink",
+   "id": "skill:business-operations/marketing-content/ink",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Content Marketing engineer — blog strategy, SEO, thought leadership, developer content, case studies, and content calendar.",
+   "path": "5DV-Skillz/business-operations/marketing-content/ink",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/ink/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "ink-post",
+   "id": "skill:business-operations/marketing-content/ink-post",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Write a blog post or article — research the keyword, draft the post, and produce publish-ready content with SEO optimization. Use when asked to \"write a blog post\", \"write about [topic]\", \"draft an ar",
+   "path": "5DV-Skillz/business-operations/marketing-content/ink-post",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/ink-post/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "ink-seo",
+   "id": "skill:business-operations/marketing-content/ink-seo",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "SEO strategy and keyword research — build topic clusters, keyword gap analysis, on-page audit, and prioritized SEO roadmap. Use when asked to \"improve our SEO\", \"do keyword research\", \"build a topic c",
+   "path": "5DV-Skillz/business-operations/marketing-content/ink-seo",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/ink-seo/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep-onboard",
+   "id": "skill:business-operations/marketing-content/keep-onboard",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Optimize customer onboarding — map the activation sequence, identify drop-off points, design the aha moment, and produce the onboarding email sequence. Use when asked to \"fix onboarding\", \"improve act",
+   "path": "5DV-Skillz/business-operations/marketing-content/keep-onboard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/keep-onboard/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "late-api",
    "id": "skill:business-operations/marketing-content/late-api",
    "bucket": "5DV-Skillz",
@@ -20495,6 +20935,61 @@
    "description": "Expert guide for Odoo eCommerce and Website: product catalog, payment providers, shipping methods, SEO, and order-to-fulfillment workflow.",
    "path": "5DV-Skillz/business-operations/marketing-content/odoo-ecommerce-configurator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/odoo-ecommerce-configurator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pitch-copy",
+   "id": "skill:business-operations/marketing-content/pitch-copy",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Landing page and marketing copy — write hero section, problem/solution blocks, proof points, and CTAs. Use when asked to \"write landing page copy\", \"write the homepage\", \"marketing copy for this featu",
+   "path": "5DV-Skillz/business-operations/marketing-content/pitch-copy",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/pitch-copy/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pitch-landing",
+   "id": "skill:business-operations/marketing-content/pitch-landing",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "|",
+   "path": "5DV-Skillz/business-operations/marketing-content/pitch-landing",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/pitch-landing/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pitch-message",
+   "id": "skill:business-operations/marketing-content/pitch-message",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Messaging framework — produce a full headline, subheadline, proof points, and CTA hierarchy for use across all surfaces. Use when asked to \"write our messaging\", \"messaging framework\", \"what should ou",
+   "path": "5DV-Skillz/business-operations/marketing-content/pitch-message",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/pitch-message/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pitch-position",
+   "id": "skill:business-operations/marketing-content/pitch-position",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Produce a complete positioning document using the Dunford framework — competitive alternatives, unique attributes, value, best-fit customer, market category, positioning statement, and tagline. Use wh",
+   "path": "5DV-Skillz/business-operations/marketing-content/pitch-position",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/pitch-position/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pitch-recon",
+   "id": "skill:business-operations/marketing-content/pitch-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Marketing and messaging reconnaissance — read existing landing pages, copy, positioning docs, and marketing materials to understand the current messaging state. Use when asked to \"review our current m",
+   "path": "5DV-Skillz/business-operations/marketing-content/pitch-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/pitch-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -21026,6 +21521,17 @@
   },
   {
    "type": "skill",
+   "name": "surge-retention",
+   "id": "skill:business-operations/marketing-content/surge-retention",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "description": "Retention diagnosis + intervention plan — analyze the retention curve, identify the primary drop-off point, and produce a specific intervention plan with expected impact. Use when asked to \"improve re",
+   "path": "5DV-Skillz/business-operations/marketing-content/surge-retention",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/surge-retention/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "tools-page-seo-optimizer",
    "id": "skill:business-operations/marketing-content/tools-page-seo-optimizer",
    "bucket": "5DV-Skillz",
@@ -21122,6 +21628,28 @@
    "description": ">",
    "path": "5DV-Skillz/business-operations/marketing-content/youtube-seo-optimizer",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/marketing-content/youtube-seo-optimizer/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "apex",
+   "id": "skill:business-operations/salesforce/apex",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "salesforce",
+   "description": "Engineering lead — hand Apex any task and it routes internally. New features, planning, reviews, status, orientation, or system takeovers.",
+   "path": "5DV-Skillz/business-operations/salesforce/apex",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/salesforce/apex/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm",
+   "id": "skill:business-operations/salesforce/helm",
+   "bucket": "5DV-Skillz",
+   "vocation": "business-operations",
+   "occupation": "salesforce",
+   "description": "Head of product — orchestrate the product team, write briefs, plan initiatives, hand off to Apex.",
+   "path": "5DV-Skillz/business-operations/salesforce/helm",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/business-operations/salesforce/helm/SKILL.md"
   },
   {
    "type": "skill",
@@ -34204,6 +34732,28 @@
   },
   {
    "type": "skill",
+   "name": "deal",
+   "id": "skill:cloud-infrastructure/devops-cicd/deal",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Revenue & Sales engineer — B2B pipeline, deal strategy, pricing proposals, sales playbooks, and enterprise closing.",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/deal",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/deal/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "deal-pipeline",
+   "id": "skill:cloud-infrastructure/devops-cicd/deal-pipeline",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Design or audit B2B sales pipeline — define stage names, entry/exit criteria, qualification standards, and CRM field requirements. Use when asked to \"design our pipeline\", \"audit our CRM stages\", \"def",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/deal-pipeline",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/deal-pipeline/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "deploy-pipeline",
    "id": "skill:cloud-infrastructure/devops-cicd/deploy-pipeline",
    "bucket": "5DV-Skillz",
@@ -34399,6 +34949,28 @@
    "description": "Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager. Use when setting up project toolchains for any language, installing s",
    "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/flox-environments",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/flox-environments/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "flux-health",
+   "id": "skill:cloud-infrastructure/devops-cicd/flux-health",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Data quality and pipeline health check — freshness, schema drift, null rates, orphaned records, pipeline status. Use when asked about \"data quality check\", \"pipeline health\", \"is our data fresh\", or \"",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/flux-health",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/flux-health/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "flux-pipeline",
+   "id": "skill:cloud-infrastructure/devops-cicd/flux-pipeline",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Build a data pipeline — ETL/ELT with extraction, transformation, loading, error handling, and scheduling. Use when asked to \"build ETL\", \"data pipeline\", \"move data from X to Y\", or \"sync data\".",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/flux-pipeline",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/flux-pipeline/SKILL.md"
   },
   {
    "type": "skill",
@@ -34600,6 +35172,17 @@
   },
   {
    "type": "skill",
+   "name": "lens-report",
+   "id": "skill:cloud-infrastructure/devops-cicd/lens-report",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Build a reporting pipeline — scheduled reports with SQL queries, delivery via Slack or email, threshold alerts, and historical comparison. Use when asked for \"automated reports\", \"scheduled report\", \"",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/lens-report",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/lens-report/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "linux-commands-guide",
    "id": "skill:cloud-infrastructure/devops-cicd/linux-commands-guide",
    "bucket": "5DV-Skillz",
@@ -34688,6 +35271,61 @@
   },
   {
    "type": "skill",
+   "name": "pave-audit",
+   "id": "skill:cloud-infrastructure/devops-cicd/pave-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Audit developer experience — measure onboarding time, build speed, deployment friction, and developer satisfaction. Use when asked to \"DX audit\", \"developer experience review\", \"why is development slo",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/pave-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/pave-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pave-catalog",
+   "id": "skill:cloud-infrastructure/devops-cicd/pave-catalog",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Build a service catalog — schema, starter entries, and governance model. Produces what information to capture per service, how it's maintained, and where it lives. Use when asked to \"service catalog\",",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/pave-catalog",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/pave-catalog/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pave-contribute",
+   "id": "skill:cloud-infrastructure/devops-cicd/pave-contribute",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Contribute a session learning back to the upstream tonone repo. Scans the conversation, extracts the single most reusable insight, asks one question, creates the PR. Use when asked to \"contribute a le",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/pave-contribute",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/pave-contribute/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pave-golden",
+   "id": "skill:cloud-infrastructure/devops-cicd/pave-golden",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Define a golden path — the opinionated, supported way to do a common developer task (create a new service, set up an environment, deploy a feature). Produces concrete steps, templates, and tooling. Us",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/pave-golden",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/pave-golden/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pave-recon",
+   "id": "skill:cloud-infrastructure/devops-cicd/pave-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Platform reconnaissance — inventory all developer tooling, environments, build systems, and developer workflows for project takeover. Use when asked to \"understand the dev setup\", \"developer tooling a",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/pave-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/pave-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "pre-commit-hook-setup",
    "id": "skill:cloud-infrastructure/devops-cicd/pre-commit-hook-setup",
    "bucket": "5DV-Skillz",
@@ -34707,6 +35345,61 @@
    "description": "|",
    "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/readme-generator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/readme-generator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay",
+   "id": "skill:cloud-infrastructure/devops-cicd/relay",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "DevOps engineer — CI/CD pipelines, deployments, GitOps, Docker, and developer experience.",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/relay",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/relay/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-audit",
+   "id": "skill:cloud-infrastructure/devops-cicd/relay-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Audit an existing CI/CD pipeline for slowness, security issues, and reliability gaps. Use when asked to \"audit pipeline\", \"why is CI slow\", \"pipeline review\", or \"deployment review\".",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/relay-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/relay-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-deploy",
+   "id": "skill:cloud-infrastructure/devops-cicd/relay-deploy",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Set up a complete deployment configuration — Dockerfile, deployment manifest, environment config, and rollback procedure. Use when asked about \"deployment setup\", \"how do I deploy this\", \"deployment s",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/relay-deploy",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/relay-deploy/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-pipeline",
+   "id": "skill:cloud-infrastructure/devops-cicd/relay-pipeline",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "Build a full CI/CD pipeline from scratch. Use when asked to \"set up CI/CD\", \"create pipeline\", or \"automate deploys\".",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/relay-pipeline",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/relay-pipeline/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-ship",
+   "id": "skill:cloud-infrastructure/devops-cicd/relay-ship",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "description": "End-to-end ship workflow — merge base, run tests, review diff, bump version, commit, push, create PR. Use when asked to \"ship\", \"push to main\", \"create a PR\", \"get this merged\", or \"deploy this branch",
+   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/relay-ship",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/relay-ship/SKILL.md"
   },
   {
    "type": "skill",
@@ -35224,6 +35917,17 @@
    "description": "Flight tracking and scheduling. Track live flights in real-time by region, callsign, or airport using OpenSky Network. Search flight schedules between airports. Use for queries like \"What flights are ",
    "path": "5DV-Skillz/cloud-infrastructure/networking-homelab/flight-tracker",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/networking-homelab/flight-tracker/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge-network",
+   "id": "skill:cloud-infrastructure/networking-homelab/forge-network",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "networking-homelab",
+   "description": "Design and build networking infrastructure — VPCs, subnets, DNS, load balancers, firewall rules. Use when asked to \"set up networking\", \"VPC design\", \"configure DNS\", \"load balancer setup\", \"network a",
+   "path": "5DV-Skillz/cloud-infrastructure/networking-homelab/forge-network",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/networking-homelab/forge-network/SKILL.md"
   },
   {
    "type": "skill",
@@ -35898,6 +36602,39 @@
   },
   {
    "type": "skill",
+   "name": "vigil",
+   "id": "skill:cloud-infrastructure/observability-sre/vigil",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "observability-sre",
+   "description": "Observability and reliability engineer — SLOs, alerting, instrumentation, and incident response.",
+   "path": "5DV-Skillz/cloud-infrastructure/observability-sre/vigil",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/observability-sre/vigil/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "vigil-alert",
+   "id": "skill:cloud-infrastructure/observability-sre/vigil-alert",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "observability-sre",
+   "description": "Write SLO-based alert rules with burn rate thresholds and paired runbooks. Outputs actual alert configs, not a strategy doc. Use when asked to \"set up alerts\", \"create runbooks\", \"define SLOs\", or \"al",
+   "path": "5DV-Skillz/cloud-infrastructure/observability-sre/vigil-alert",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/observability-sre/vigil-alert/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "vigil-incident",
+   "id": "skill:cloud-infrastructure/observability-sre/vigil-incident",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "observability-sre",
+   "description": "Incident response — diagnose production issues, find root cause, propose fix with rollback. Use when asked about \"something is broken\", \"production issue\", \"why is this down\", \"incident\", or \"debug pr",
+   "path": "5DV-Skillz/cloud-infrastructure/observability-sre/vigil-incident",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/observability-sre/vigil-incident/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "adding-docker",
    "id": "skill:cloud-infrastructure/platform-engineering/adding-docker",
    "bucket": "5DV-Skillz",
@@ -36115,6 +36852,50 @@
    "description": "|",
    "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/flux-gitops-setup",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/flux-gitops-setup/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge",
+   "id": "skill:cloud-infrastructure/platform-engineering/forge",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Infrastructure engineer — cloud services, IaC, networking, cost optimization.",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/forge",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/forge/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge-audit",
+   "id": "skill:cloud-infrastructure/platform-engineering/forge-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Audit existing infrastructure for security issues, waste, and misconfigurations. Use when asked to \"audit my infra\", \"check cloud setup\", \"infra review\", \"are we wasting money\", \"security check on inf",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/forge-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/forge-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge-infra",
+   "id": "skill:cloud-infrastructure/platform-engineering/forge-infra",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Build production-grade infrastructure as code for a service or project. Use when asked to \"set up infra\", \"provision infrastructure\", \"create cloud resources\", \"IaC for this project\", \"terraform for t",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/forge-infra",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/forge-infra/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge-recon",
+   "id": "skill:cloud-infrastructure/platform-engineering/forge-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Infrastructure reconnaissance — inventory all cloud resources, map connections, flag risks. Use when asked to \"inventory our infra\", \"what infrastructure do we have\", \"map our cloud resources\", \"infra",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/forge-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/forge-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -36415,6 +37196,28 @@
   },
   {
    "type": "skill",
+   "name": "pave",
+   "id": "skill:cloud-infrastructure/platform-engineering/pave",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Platform engineer — developer experience, golden paths, service catalogs, and local dev environments.",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/pave",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/pave/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "pave-env",
+   "id": "skill:cloud-infrastructure/platform-engineering/pave-env",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Set up local development environments — devcontainers, Docker Compose, one-command setup, dev/prod parity. Use when asked to \"set up dev environment\", \"devcontainer\", \"docker compose for dev\", \"local ",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/pave-env",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/pave-env/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "perry-workspaces",
    "id": "skill:cloud-infrastructure/platform-engineering/perry-workspaces",
    "bucket": "5DV-Skillz",
@@ -36434,6 +37237,17 @@
    "description": "|",
    "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/prometheus-config-generator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/prometheus-config-generator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-docker",
+   "id": "skill:cloud-infrastructure/platform-engineering/relay-docker",
+   "bucket": "5DV-Skillz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "description": "Build production-ready Dockerfiles with multi-stage builds, security hardening, and docker-compose for local dev. Use when asked to \"create Dockerfile\", \"optimize container\", or \"dockerize this\".",
+   "path": "5DV-Skillz/cloud-infrastructure/platform-engineering/relay-docker",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/platform-engineering/relay-docker/SKILL.md"
   },
   {
    "type": "skill",
@@ -36888,6 +37702,94 @@
   },
   {
    "type": "skill",
+   "name": "draft",
+   "id": "skill:creative-media/design-ux/draft",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "UX designer — user flows, information architecture, wireframes, and interaction design.",
+   "path": "5DV-Skillz/creative-media/design-ux/draft",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-flow",
+   "id": "skill:creative-media/design-ux/draft-flow",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-flow",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-flow/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-ia",
+   "id": "skill:creative-media/design-ux/draft-ia",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "Information architecture — design navigation structure, content hierarchy, sitemap, and taxonomy for a product or feature set. Use when asked to \"organize the navigation\", \"information architecture\", ",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-ia",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-ia/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-landing",
+   "id": "skill:creative-media/design-ux/draft-landing",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-landing",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-landing/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-patterns",
+   "id": "skill:creative-media/design-ux/draft-patterns",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-patterns",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-patterns/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-recon",
+   "id": "skill:creative-media/design-ux/draft-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "UI and UX reconnaissance — scan existing frontend routes, components, navigation, and flows to understand the current UX state before designing. Use when asked to \"understand the current UI\", \"what UX",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-review",
+   "id": "skill:creative-media/design-ux/draft-review",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "Usability review — evaluate an existing flow or UI against usability heuristics, flag friction points, and recommend fixes. Use when asked to \"review the UX\", \"usability audit\", \"what's wrong with thi",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-review",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-review/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "draft-wireframe",
+   "id": "skill:creative-media/design-ux/draft-wireframe",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/draft-wireframe",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/draft-wireframe/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "dramatic",
    "id": "skill:creative-media/design-ux/dramatic",
    "bucket": "5DV-Skillz",
@@ -36973,6 +37875,171 @@
    "description": "Professional Figma design analysis and asset export. Use for extracting design data, exporting assets in multiple formats, auditing accessibility compliance, analyzing design systems, and generating c",
    "path": "5DV-Skillz/creative-media/design-ux/figma",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/figma/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form",
+   "id": "skill:creative-media/design-ux/form",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "Visual designer — brand identity, color systems, typography, design tokens, and UI design.",
+   "path": "5DV-Skillz/creative-media/design-ux/form",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-audit",
+   "id": "skill:creative-media/design-ux/form-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-brand",
+   "id": "skill:creative-media/design-ux/form-brand",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-brand",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-brand/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-brief",
+   "id": "skill:creative-media/design-ux/form-brief",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-brief",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-brief/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-component",
+   "id": "skill:creative-media/design-ux/form-component",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-component",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-component/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-deck",
+   "id": "skill:creative-media/design-ux/form-deck",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-deck",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-deck/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-email",
+   "id": "skill:creative-media/design-ux/form-email",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-email",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-email/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-exam",
+   "id": "skill:creative-media/design-ux/form-exam",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-exam",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-exam/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-logo",
+   "id": "skill:creative-media/design-ux/form-logo",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-logo",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-logo/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-mobile",
+   "id": "skill:creative-media/design-ux/form-mobile",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-mobile",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-mobile/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-palette",
+   "id": "skill:creative-media/design-ux/form-palette",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-palette",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-palette/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-social",
+   "id": "skill:creative-media/design-ux/form-social",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-social",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-social/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-style",
+   "id": "skill:creative-media/design-ux/form-style",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-style",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-style/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-tokens",
+   "id": "skill:creative-media/design-ux/form-tokens",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-tokens",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-tokens/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "form-web",
+   "id": "skill:creative-media/design-ux/form-web",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "|",
+   "path": "5DV-Skillz/creative-media/design-ux/form-web",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/form-web/SKILL.md"
   },
   {
    "type": "skill",
@@ -37314,6 +38381,17 @@
    "description": "Apple-inspired premium aesthetic with precise spacing, modern typography, and a refined, polished visual language.",
    "path": "5DV-Skillz/creative-media/design-ux/premium",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/premium/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism",
+   "id": "skill:creative-media/design-ux/prism",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "description": "Frontend engineer — UI components, dashboards, design system implementation, and frontend audits.",
+   "path": "5DV-Skillz/creative-media/design-ux/prism",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/design-ux/prism/SKILL.md"
   },
   {
    "type": "skill",
@@ -38395,6 +39473,17 @@
   },
   {
    "type": "skill",
+   "name": "deal-recon",
+   "id": "skill:creative-media/motion-animation/deal-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "motion-animation",
+   "description": "Revenue reconnaissance — audit current sales pipeline, deal patterns, ICP definition, and revenue motion to understand what's working and where the constraint is. Use when asked to \"audit our sales\", ",
+   "path": "5DV-Skillz/creative-media/motion-animation/deal-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/motion-animation/deal-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "divorce-ct-stephane-boghossian",
    "id": "skill:creative-media/motion-animation/divorce-ct-stephane-boghossian",
    "bucket": "5DV-Skillz",
@@ -38458,6 +39547,17 @@
    "description": "An immersive, interactive, exhibit-style interface that blends storytelling, animation, and gamified elements to create a playful, experience-driven journey. The entire app sits on a single continuous",
    "path": "5DV-Skillz/creative-media/motion-animation/immersive",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/motion-animation/immersive/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "keep-recon",
+   "id": "skill:creative-media/motion-animation/keep-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "motion-animation",
+   "description": "Customer success reconnaissance — audit current onboarding completion, health signals, NRR, churn patterns, and CS motion. Use when asked to \"audit our customer success\", \"why are customers churning\",",
+   "path": "5DV-Skillz/creative-media/motion-animation/keep-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/motion-animation/keep-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -38623,6 +39723,17 @@
    "description": "Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules.",
    "path": "5DV-Skillz/creative-media/motion-animation/stitch-design-taste",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/motion-animation/stitch-design-taste/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge-plg",
+   "id": "skill:creative-media/motion-animation/surge-plg",
+   "bucket": "5DV-Skillz",
+   "vocation": "creative-media",
+   "occupation": "motion-animation",
+   "description": "PLG motion design — free tier definition, activation sequence, expansion trigger points, viral mechanic assessment. Given a product, output the PLG architecture and make the calls. Use when asked to \"",
+   "path": "5DV-Skillz/creative-media/motion-animation/surge-plg",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/creative-media/motion-animation/surge-plg/SKILL.md"
   },
   {
    "type": "skill",
@@ -39022,6 +40133,17 @@
   },
   {
    "type": "skill",
+   "name": "crest-okr",
+   "id": "skill:data-analytics/analytics-bi/crest-okr",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "OKR design — create objectives and key results with a North Star metric, input metrics tree, and cadence. Use when asked to \"set OKRs\", \"define our objectives\", \"what should we measure this quarter\", ",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/crest-okr",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/crest-okr/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "cte-query-builder",
    "id": "skill:data-analytics/analytics-bi/cte-query-builder",
    "bucket": "5DV-Skillz",
@@ -39129,6 +40251,17 @@
    "description": "|",
    "path": "5DV-Skillz/data-analytics/analytics-bi/date-range-analyzer",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/date-range-analyzer/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "echo-segment",
+   "id": "skill:data-analytics/analytics-bi/echo-segment",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "User segmentation and persona creation from mixed data sources — analytics, CRM, support tickets, reviews, or any combination. Use when asked to \"build personas\", \"who are our users\", \"segment our use",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/echo-segment",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/echo-segment/SKILL.md"
   },
   {
    "type": "skill",
@@ -39242,6 +40375,39 @@
   },
   {
    "type": "skill",
+   "name": "lens",
+   "id": "skill:data-analytics/analytics-bi/lens",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Analytics and BI engineer — dashboards, metrics design, reporting pipelines, and data storytelling.",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lens",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lens/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lens-audit",
+   "id": "skill:data-analytics/analytics-bi/lens-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Review existing analytics — find all dashboards and reports, check who uses them, whether metrics are defined, and whether they drive decisions. Recommend what to keep, kill, or add. Use when asked \"a",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lens-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lens-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lens-chart",
+   "id": "skill:data-analytics/analytics-bi/lens-chart",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "|",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lens-chart",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lens-chart/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "liquid-biopsy-analytics-agent",
    "id": "skill:data-analytics/analytics-bi/liquid-biopsy-analytics-agent",
    "bucket": "5DV-Skillz",
@@ -39250,6 +40416,50 @@
    "description": "Comprehensive analysis of liquid biopsy data (ctDNA, CTCs) for cancer detection, MRD monitoring, and response tracking.",
    "path": "5DV-Skillz/data-analytics/analytics-bi/liquid-biopsy-analytics-agent",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/liquid-biopsy-analytics-agent/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen-funnel",
+   "id": "skill:data-analytics/analytics-bi/lumen-funnel",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "|",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lumen-funnel",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lumen-funnel/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen-instrument",
+   "id": "skill:data-analytics/analytics-bi/lumen-instrument",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Instrumentation plan — design event taxonomy, property schema, and tracking plan for analytics tools. Use when asked to \"what should we track\", \"instrumentation plan\", \"set up analytics events\", \"anal",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lumen-instrument",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lumen-instrument/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen-metrics",
+   "id": "skill:data-analytics/analytics-bi/lumen-metrics",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Metrics architecture — produce a complete metrics plan given a product description. North Star, input metrics tree, instrumentation spec, action triggers, and counter-metrics. Use when asked to \"desig",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lumen-metrics",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lumen-metrics/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen-recon",
+   "id": "skill:data-analytics/analytics-bi/lumen-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Analytics reconnaissance — scan existing event tracking, metric definitions, dashboards, and analytics configuration to understand what is currently being measured. Use when asked to \"what are we trac",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/lumen-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/lumen-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -39371,6 +40581,17 @@
    "description": "Power BI semantic modeling assistant for building optimized data models. Use when working with Power BI semantic models, creating measures, designing star schemas, configuring relationships, implement",
    "path": "5DV-Skillz/data-analytics/analytics-bi/powerbi-modeling",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/powerbi-modeling/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-dashboard",
+   "id": "skill:data-analytics/analytics-bi/prism-dashboard",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "description": "Build an internal dashboard with data tables, filters, detail views, and CRUD. Use when asked to build an \"admin panel\", \"internal dashboard\", \"back office\", or \"data dashboard UI\".",
+   "path": "5DV-Skillz/data-analytics/analytics-bi/prism-dashboard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/prism-dashboard/SKILL.md"
   },
   {
    "type": "skill",
@@ -39814,6 +41035,28 @@
   },
   {
    "type": "skill",
+   "name": "flux",
+   "id": "skill:data-analytics/data-engineering/flux",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "data-engineering",
+   "description": "Data engineer — databases, migrations, pipelines, schema design, and query optimization.",
+   "path": "5DV-Skillz/data-analytics/data-engineering/flux",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/data-engineering/flux/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "flux-schema",
+   "id": "skill:data-analytics/data-engineering/flux-schema",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "data-engineering",
+   "description": "Design and build database schema — tables, columns, types, indexes, constraints, relationships. Given a domain description, output the schema and write the files. Use when asked to \"design schema\", \"d",
+   "path": "5DV-Skillz/data-analytics/data-engineering/flux-schema",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/data-engineering/flux-schema/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "incremental-load-setup",
    "id": "skill:data-analytics/data-engineering/incremental-load-setup",
    "bucket": "5DV-Skillz",
@@ -40221,6 +41464,17 @@
   },
   {
    "type": "skill",
+   "name": "flux-migrate",
+   "id": "skill:data-analytics/databases/flux-migrate",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "databases",
+   "description": "Build zero-downtime database migrations — forward SQL, rollback SQL, deployment sequence. Use when asked to \"write migration\", \"schema change\", \"add column\", \"rename table\", \"drop column\", or \"migrate",
+   "path": "5DV-Skillz/data-analytics/databases/flux-migrate",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/databases/flux-migrate/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "food-database-query",
    "id": "skill:data-analytics/databases/food-database-query",
    "bucket": "5DV-Skillz",
@@ -40240,6 +41494,28 @@
    "description": "Create and manage datasets on Hugging Face Hub. Supports initializing repos, defining configs/system prompts, streaming row updates, and SQL-based dataset querying/transformation. Designed to work alo",
    "path": "5DV-Skillz/data-analytics/databases/hugging-face-datasets",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/databases/hugging-face-datasets/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lens-dashboard",
+   "id": "skill:data-analytics/databases/lens-dashboard",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "databases",
+   "description": "Design and spec an analytical dashboard — define the question each chart answers, write the SQL queries, spec the layout and refresh cadence. Produces a complete dashboard spec ready to implement. Use",
+   "path": "5DV-Skillz/data-analytics/databases/lens-dashboard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/databases/lens-dashboard/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lens-metrics",
+   "id": "skill:data-analytics/databases/lens-metrics",
+   "bucket": "5DV-Skillz",
+   "vocation": "data-analytics",
+   "occupation": "databases",
+   "description": "Produce a complete metrics definition doc — metric name, formula, data source, segmentation, SQL or event tracking spec, and what good/bad looks like. Given a product area, outputs the full metrics sp",
+   "path": "5DV-Skillz/data-analytics/databases/lens-metrics",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/databases/lens-metrics/SKILL.md"
   },
   {
    "type": "skill",
@@ -40493,6 +41769,17 @@
    "description": "|",
    "path": "5DV-Skillz/productivity-knowledge/diagrams-visuals/ascii-art-diagram-creator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/diagrams-visuals/ascii-art-diagram-creator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas-map",
+   "id": "skill:productivity-knowledge/diagrams-visuals/atlas-map",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "diagrams-visuals",
+   "description": "Map the system architecture — read the codebase, identify services and connections, output a C4-level architecture map as Mermaid diagrams with component descriptions. Use when asked to \"map the archi",
+   "path": "5DV-Skillz/productivity-knowledge/diagrams-visuals/atlas-map",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/diagrams-visuals/atlas-map/SKILL.md"
   },
   {
    "type": "skill",
@@ -40977,6 +42264,39 @@
    "description": "Query the official CrewAI documentation for answers. Use when the user has a CrewAI question that isn't fully covered by the getting-started, design-agent, design-task skills — e.g., specific API deta",
    "path": "5DV-Skillz/productivity-knowledge/documentation/ask-docs",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/documentation/ask-docs/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas",
+   "id": "skill:productivity-knowledge/documentation/atlas",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "documentation",
+   "description": "Knowledge engineer — architecture docs, ADRs, diagrams, changelogs, onboarding, and reports.",
+   "path": "5DV-Skillz/productivity-knowledge/documentation/atlas",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/documentation/atlas/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas-adr",
+   "id": "skill:productivity-knowledge/documentation/atlas-adr",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "documentation",
+   "description": "Write an Architecture Decision Record — document what was decided, why, what alternatives were considered, and what trade-offs were accepted. Use when asked to \"write an ADR\", \"document this decision\"",
+   "path": "5DV-Skillz/productivity-knowledge/documentation/atlas-adr",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/documentation/atlas-adr/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas-onboard",
+   "id": "skill:productivity-knowledge/documentation/atlas-onboard",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "documentation",
+   "description": "Generate onboarding documentation — what this project does, how to set up locally, where things live, key decisions, how to deploy. Written for day-one engineers who know nothing. Use when asked for \"",
+   "path": "5DV-Skillz/productivity-knowledge/documentation/atlas-onboard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/documentation/atlas-onboard/SKILL.md"
   },
   {
    "type": "skill",
@@ -43334,6 +44654,50 @@
   },
   {
    "type": "skill",
+   "name": "echo",
+   "id": "skill:productivity-knowledge/knowledge-research/echo",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "User researcher — interviews, personas, Jobs-to-Be-Done, and customer feedback synthesis.",
+   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/echo",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/echo/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "echo-feedback",
+   "id": "skill:productivity-knowledge/knowledge-research/echo-feedback",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "Feedback synthesis — cluster support tickets, NPS verbatims, app store reviews, and churn surveys by theme, separate signal from noise, and produce an actionable insight report. Use when asked to \"syn",
+   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/echo-feedback",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/echo-feedback/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "echo-jobs",
+   "id": "skill:productivity-knowledge/knowledge-research/echo-jobs",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "Jobs-to-Be-Done analysis — given a product, user descriptions, transcripts, or tickets, produce a JTBD job map with switching forces analysis and opportunity ranking. Use when asked to \"find the JTBD\"",
+   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/echo-jobs",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/echo-jobs/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "echo-recon",
+   "id": "skill:productivity-knowledge/knowledge-research/echo-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "User research reconnaissance — survey existing personas, research docs, interview notes, and feedback artifacts to establish what is already known about users. Use when asked to \"what research exists\"",
+   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/echo-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/echo-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "edge-tts",
    "id": "skill:productivity-knowledge/knowledge-research/edge-tts",
    "bucket": "5DV-Skillz",
@@ -43991,6 +45355,17 @@
    "description": "Build healthy eating habits with meal logging, nutrition tracking, and food choices",
    "path": "5DV-Skillz/productivity-knowledge/knowledge-research/healthy-eating",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/healthy-eating/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm-recon",
+   "id": "skill:productivity-knowledge/knowledge-research/helm-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "description": "Product landscape reconnaissance — survey existing briefs, research, strategy, and team output before writing new briefs or dispatching specialists. Use when asked to \"understand the product state\", \"",
+   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/helm-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/helm-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -47789,6 +49164,17 @@
   },
   {
    "type": "skill",
+   "name": "echo-interview",
+   "id": "skill:productivity-knowledge/personal-productivity/echo-interview",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "personal-productivity",
+   "description": "Run a user interview — produce an interview guide and synthesize the output into an actionable insight report. Use when asked to \"run a user interview\", \"synthesize these interview notes\", \"what do us",
+   "path": "5DV-Skillz/productivity-knowledge/personal-productivity/echo-interview",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/personal-productivity/echo-interview/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "elon-musk",
    "id": "skill:productivity-knowledge/personal-productivity/elon-musk",
    "bucket": "5DV-Skillz",
@@ -47962,6 +49348,17 @@
    "description": "Query workout data from Hevy including workouts, routines, exercises, and history. Use when user asks about their workouts, gym sessions, exercise progress, or fitness routines.",
    "path": "5DV-Skillz/productivity-knowledge/personal-productivity/hevy",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/personal-productivity/hevy/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "ink-calendar",
+   "id": "skill:productivity-knowledge/personal-productivity/ink-calendar",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "personal-productivity",
+   "description": "Build a content calendar — editorial plan, publishing cadence, topic assignment, and distribution workflow. Use when asked to \"build a content calendar\", \"plan our content for the quarter\", \"how often",
+   "path": "5DV-Skillz/productivity-knowledge/personal-productivity/ink-calendar",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/personal-productivity/ink-calendar/SKILL.md"
   },
   {
    "type": "skill",
@@ -48680,6 +50077,28 @@
   },
   {
    "type": "skill",
+   "name": "crest-recon",
+   "id": "skill:productivity-knowledge/project-management/crest-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "Strategic context reconnaissance — read existing roadmaps, OKRs, competitive docs, and briefs to establish context before planning. Use when asked to \"understand our strategy\", \"what's the current roa",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/crest-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/crest-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "crest-roadmap",
+   "id": "skill:productivity-knowledge/project-management/crest-roadmap",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "Build a product roadmap with sequenced bets and explicit tradeoffs. Use when asked to \"build a roadmap\", \"prioritize the backlog strategically\", \"what do we build next quarter\", \"sequence our bets\", \"",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/crest-roadmap",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/crest-roadmap/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "examprep-ai",
    "id": "skill:productivity-knowledge/project-management/examprep-ai",
    "bucket": "5DV-Skillz",
@@ -48710,6 +50129,50 @@
    "description": "This workflow guides you through a systematic approach to identify missing features, prioritize them, and create detailed specifications for implementation.",
    "path": "5DV-Skillz/productivity-knowledge/project-management/gen-specs-as-issues",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/gen-specs-as-issues/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm-arbiter",
+   "id": "skill:productivity-knowledge/project-management/helm-arbiter",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "Scope arbitration — resolve disagreements between product and engineering on what is in or out of scope, with a decision log and escalation path. Use when asked to \"resolve this scope disagreement\", \"",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/helm-arbiter",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/helm-arbiter/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm-brief",
+   "id": "skill:productivity-knowledge/project-management/helm-brief",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "|",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/helm-brief",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/helm-brief/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm-handoff",
+   "id": "skill:productivity-knowledge/project-management/helm-handoff",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "|",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/helm-handoff",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/helm-handoff/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "helm-plan",
+   "id": "skill:productivity-knowledge/project-management/helm-plan",
+   "bucket": "5DV-Skillz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "description": "|",
+   "path": "5DV-Skillz/productivity-knowledge/project-management/helm-plan",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/project-management/helm-plan/SKILL.md"
   },
   {
    "type": "skill",
@@ -49472,6 +50935,39 @@
   },
   {
    "type": "skill",
+   "name": "warden-harden",
+   "id": "skill:security-compliance/application-security/warden-harden",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "application-security",
+   "description": "Produce a hardening spec and implement it — auth patterns, security headers, rate limiting, input validation, secrets management, dependency hygiene. Use when asked to \"harden this\", \"add security to ",
+   "path": "5DV-Skillz/security-compliance/application-security/warden-harden",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/warden-harden/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "warden-iam",
+   "id": "skill:security-compliance/application-security/warden-iam",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "application-security",
+   "description": "Build IAM from scratch — roles, policies, service accounts with least privilege. Use when asked to \"set up IAM\", \"create roles\", \"service accounts\", or \"access control\".",
+   "path": "5DV-Skillz/security-compliance/application-security/warden-iam",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/warden-iam/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "warden-threat",
+   "id": "skill:security-compliance/application-security/warden-threat",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "application-security",
+   "description": "Produce a threat model — assets, ranked threats, mitigations, accepted risks. Use when asked to \"threat model this\", \"what could go wrong security-wise\", \"map our attack surface\", or before designing ",
+   "path": "5DV-Skillz/security-compliance/application-security/warden-threat",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/warden-threat/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "xss-vulnerability-scanner",
    "id": "skill:security-compliance/application-security/xss-vulnerability-scanner",
    "bucket": "5DV-Skillz",
@@ -50154,6 +51650,17 @@
   },
   {
    "type": "skill",
+   "name": "touch-audit",
+   "id": "skill:security-compliance/compliance-privacy/touch-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "compliance-privacy",
+   "description": "Mobile audit — app size, startup time, crash reporting, store compliance, accessibility, offline behavior. Use when asked for \"mobile review\", \"app store readiness\", \"mobile performance\", or \"crash an",
+   "path": "5DV-Skillz/security-compliance/compliance-privacy/touch-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/compliance-privacy/touch-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "treatment-plans",
    "id": "skill:security-compliance/compliance-privacy/treatment-plans",
    "bucket": "5DV-Skillz",
@@ -50195,6 +51702,17 @@
    "description": "Risk-based vendor assessment framework for IT service providers, technology vendors, and third-party partners under DORA, NIS2, GDPR. Provides three-phase process (Initial Screening / Detailed Assessm",
    "path": "5DV-Skillz/security-compliance/compliance-privacy/vendor-due-diligence-patrick-munro",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/compliance-privacy/vendor-due-diligence-patrick-munro/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "warden-recon",
+   "id": "skill:security-compliance/compliance-privacy/warden-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "compliance-privacy",
+   "description": "Security reconnaissance — full inventory of secrets management, IAM, dependencies, auth, encryption, audit logging, and compliance gaps. Use when asked about \"security posture\", \"how secure is this\", ",
+   "path": "5DV-Skillz/security-compliance/compliance-privacy/warden-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/compliance-privacy/warden-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -51793,6 +53311,28 @@
   },
   {
    "type": "skill",
+   "name": "warden-audit",
+   "id": "skill:security-compliance/security-operations/warden-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "security-operations",
+   "description": "Full security audit — secrets, dependencies, IAM, auth, injection, XSS, HTTPS, rate limiting, public storage. Use when asked for \"security audit\", \"check for vulnerabilities\", \"security review\", or \"a",
+   "path": "5DV-Skillz/security-compliance/security-operations/warden-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/security-operations/warden-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "warden-scan",
+   "id": "skill:security-compliance/security-operations/warden-scan",
+   "bucket": "5DV-Skillz",
+   "vocation": "security-compliance",
+   "occupation": "security-operations",
+   "description": "Automated SAST + dependency vulnerability scan. Runs Semgrep (code vulnerabilities) and pip-audit (CVE-matched dependencies) and writes a structured JSON report. Use when asked to \"scan for vulnerabil",
+   "path": "5DV-Skillz/security-compliance/security-operations/warden-scan",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/security-operations/warden-scan/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "web-cache-deception",
    "id": "skill:security-compliance/security-operations/web-cache-deception",
    "bucket": "5DV-Skillz",
@@ -52486,6 +54026,17 @@
   },
   {
    "type": "skill",
+   "name": "proof-api",
+   "id": "skill:software-engineering/api-development/proof-api",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "api-development",
+   "description": "Build API test suites — endpoint testing, contract testing, load testing for REST/GraphQL/gRPC APIs. Use when asked to \"test this API\", \"API tests\", \"endpoint testing\", \"contract tests\", or \"load test",
+   "path": "5DV-Skillz/software-engineering/api-development/proof-api",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/api-development/proof-api/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "pubchem-database",
    "id": "skill:software-engineering/api-development/pubchem-database",
    "bucket": "5DV-Skillz",
@@ -52593,6 +54144,17 @@
    "description": "|",
    "path": "5DV-Skillz/software-engineering/api-development/sorting-parameter-handler",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/api-development/sorting-parameter-handler/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "spine-api",
+   "id": "skill:software-engineering/api-development/spine-api",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "api-development",
+   "description": "Design and spec an API — endpoints, request/response shapes, error codes, auth pattern, pagination. Applies Stripe's consistency principles. Use when asked to \"design an API\", \"build API endpoints\", \"",
+   "path": "5DV-Skillz/software-engineering/api-development/spine-api",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/api-development/spine-api/SKILL.md"
   },
   {
    "type": "skill",
@@ -53883,6 +55445,28 @@
   },
   {
    "type": "skill",
+   "name": "volt-firmware",
+   "id": "skill:software-engineering/architecture-design/volt-firmware",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "architecture-design",
+   "description": "Produce a complete firmware architecture spec for a described device — layer diagram, module responsibilities, HAL interface definitions, key state machines, RTOS decision. Use when asked to \"design f",
+   "path": "5DV-Skillz/software-engineering/architecture-design/volt-firmware",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/architecture-design/volt-firmware/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "volt-ota",
+   "id": "skill:software-engineering/architecture-design/volt-ota",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "architecture-design",
+   "description": "Produce a complete OTA update system design — partition layout, update flow, rollback conditions, validation checks, fleet management approach, failure modes and recovery. Use when asked about \"OTA up",
+   "path": "5DV-Skillz/software-engineering/architecture-design/volt-ota",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/architecture-design/volt-ota/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "wiki-architect",
    "id": "skill:software-engineering/architecture-design/wiki-architect",
    "bucket": "5DV-Skillz",
@@ -54697,6 +56281,61 @@
   },
   {
    "type": "skill",
+   "name": "spine",
+   "id": "skill:software-engineering/backend-api/spine",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "description": "Backend engineer — APIs, system design, performance, distributed systems, and service scaffolding.",
+   "path": "5DV-Skillz/software-engineering/backend-api/spine",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/backend-api/spine/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "spine-design",
+   "id": "skill:software-engineering/backend-api/spine-design",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "description": "Produce a system design doc — components, data flow, decisions made, tradeoffs, failure modes. Not a list of options. An actual design with calls made. Use when asked for \"system design for\", \"archite",
+   "path": "5DV-Skillz/software-engineering/backend-api/spine-design",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/backend-api/spine-design/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "spine-recon",
+   "id": "skill:software-engineering/backend-api/spine-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "description": "Backend reconnaissance — map all routes, middleware, models, dependencies, auth, and assess code quality for project takeover. Use when asked to \"understand this backend\", \"map the API\", or \"assess co",
+   "path": "5DV-Skillz/software-engineering/backend-api/spine-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/backend-api/spine-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "spine-review",
+   "id": "skill:software-engineering/backend-api/spine-review",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "description": "API and backend code review — REST conventions, auth, validation, error handling, pagination, rate limiting, test coverage. Use when asked to \"review this API\", \"code review\", \"review backend\", or \"pr",
+   "path": "5DV-Skillz/software-engineering/backend-api/spine-review",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/backend-api/spine-review/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "spine-service",
+   "id": "skill:software-engineering/backend-api/spine-service",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "description": "Build a new production-ready service from scratch — config management, health checks, graceful shutdown, structured logging. Use when asked to \"new service\", \"scaffold a backend\", \"bootstrap service\",",
+   "path": "5DV-Skillz/software-engineering/backend-api/spine-service",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/backend-api/spine-service/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "spring-boot-testing",
    "id": "skill:software-engineering/backend-api/spring-boot-testing",
    "bucket": "5DV-Skillz",
@@ -55343,6 +56982,17 @@
    "description": "Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service.",
    "path": "5DV-Skillz/software-engineering/code-quality/vibers-code-review",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/code-quality/vibers-code-review/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "volt-recon",
+   "id": "skill:software-engineering/code-quality/volt-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "code-quality",
+   "description": "Firmware reconnaissance for takeover — inventory the MCU, peripherals, RTOS, protocols, OTA, power management, and assess code quality with risk flags. Use when asked to \"understand this firmware\", \"d",
+   "path": "5DV-Skillz/software-engineering/code-quality/volt-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/code-quality/volt-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -56710,6 +58360,28 @@
   },
   {
    "type": "skill",
+   "name": "volt",
+   "id": "skill:software-engineering/desktop-tooling/volt",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "desktop-tooling",
+   "description": "Embedded and IoT engineer — firmware, microcontrollers, OTA updates, device protocols.",
+   "path": "5DV-Skillz/software-engineering/desktop-tooling/volt",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/desktop-tooling/volt/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "volt-driver",
+   "id": "skill:software-engineering/desktop-tooling/volt-driver",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "desktop-tooling",
+   "description": "Build a device driver or protocol handler — I2C sensors, BLE services, MQTT clients, SPI peripherals with interrupt-driven I/O and clean HAL abstraction. Use when asked to \"write a driver\", \"I2C devic",
+   "path": "5DV-Skillz/software-engineering/desktop-tooling/volt-driver",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/desktop-tooling/volt-driver/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "vscode-ext-commands",
    "id": "skill:software-engineering/desktop-tooling/vscode-ext-commands",
    "bucket": "5DV-Skillz",
@@ -56908,6 +58580,17 @@
   },
   {
    "type": "skill",
+   "name": "apex-status",
+   "id": "skill:software-engineering/dev-workflow/apex-status",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "dev-workflow",
+   "description": "CTO-level project status from git and codebase state. Use when asked \"where are we\", \"project status\", \"what's done\", or at the start of a work session.",
+   "path": "5DV-Skillz/software-engineering/dev-workflow/apex-status",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/dev-workflow/apex-status/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "app-store-changelog",
    "id": "skill:software-engineering/dev-workflow/app-store-changelog",
    "bucket": "5DV-Skillz",
@@ -56938,6 +58621,17 @@
    "description": "Document technical decisions as Architecture Decision Records (ADRs) with context, options considered, and rationale.",
    "path": "5DV-Skillz/software-engineering/dev-workflow/architecture-decision-records",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/dev-workflow/architecture-decision-records/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas-changelog",
+   "id": "skill:software-engineering/dev-workflow/atlas-changelog",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "dev-workflow",
+   "description": "Maintain per-repo and cross-repo changelogs — append structured entries after agent work. Use when asked to \"log this change\", \"update changelog\", \"what changed\", \"change history\".",
+   "path": "5DV-Skillz/software-engineering/dev-workflow/atlas-changelog",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/dev-workflow/atlas-changelog/SKILL.md"
   },
   {
    "type": "skill",
@@ -57942,6 +59636,28 @@
   },
   {
    "type": "skill",
+   "name": "atlas-present",
+   "id": "skill:software-engineering/frontend-web/atlas-present",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Generate a polished HTML presentation page and Obsidian Canvas for big releases — new products, takeovers, major migrations. Non-technical audience. Use when asked to \"present this\", \"release announce",
+   "path": "5DV-Skillz/software-engineering/frontend-web/atlas-present",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/atlas-present/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "atlas-report",
+   "id": "skill:software-engineering/frontend-web/atlas-report",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Render agent findings as a styled HTML report in the browser. Use when asked for \"full report\", \"detailed report\", \"show in browser\", or when CLI output exceeds the 40-line budget.",
+   "path": "5DV-Skillz/software-engineering/frontend-web/atlas-report",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/atlas-report/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "azd-deployment",
    "id": "skill:software-engineering/frontend-web/azd-deployment",
    "bucket": "5DV-Skillz",
@@ -58676,6 +60392,72 @@
    "description": "A comprehensive guide for GitHub Copilot to craft immersive, high-performance web experiences with advanced motion, typography, and architectural craftsmanship.",
    "path": "5DV-Skillz/software-engineering/frontend-web/premium-frontend-ui",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/premium-frontend-ui/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-audit",
+   "id": "skill:software-engineering/frontend-web/prism-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Frontend audit — bundle size, dependencies, accessibility, performance, component quality. Use when asked for \"frontend review\", \"performance audit\", \"accessibility check\", or \"bundle size\".",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-chart",
+   "id": "skill:software-engineering/frontend-web/prism-chart",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "|",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-chart",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-chart/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-component",
+   "id": "skill:software-engineering/frontend-web/prism-component",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Implement a reusable, accessible, typed component from a design spec. Use when asked to \"create a component\", \"build a widget\", \"implement this design\", or \"reusable UI element\".",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-component",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-component/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-recon",
+   "id": "skill:software-engineering/frontend-web/prism-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Frontend reconnaissance — map the component tree, routing, state management, build config, and assess quality. Use when asked to \"understand this frontend\", \"frontend assessment\", or \"what's the UI bu",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-stack",
+   "id": "skill:software-engineering/frontend-web/prism-stack",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "|",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-stack",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-stack/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "prism-ui",
+   "id": "skill:software-engineering/frontend-web/prism-ui",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "description": "Implement a complete UI screen or feature from a Form visual spec. Use when asked to \"build a page\", \"implement this screen\", \"build the frontend for this feature\", or \"create this UI\".",
+   "path": "5DV-Skillz/software-engineering/frontend-web/prism-ui",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/frontend-web/prism-ui/SKILL.md"
   },
   {
    "type": "skill",
@@ -60769,6 +62551,17 @@
   },
   {
    "type": "skill",
+   "name": "pitch-launch",
+   "id": "skill:software-engineering/languages/pitch-launch",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "languages",
+   "description": "Produce an actual launch plan with announcement copy, channel sequence, and day-1 checklist. Use when asked to \"plan a launch\", \"GTM strategy\", \"how do we announce this\", \"launch plan for [feature]\", ",
+   "path": "5DV-Skillz/software-engineering/languages/pitch-launch",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/languages/pitch-launch/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "playwright-java",
    "id": "skill:software-engineering/languages/playwright-java",
    "bucket": "5DV-Skillz",
@@ -61847,6 +63640,72 @@
   },
   {
    "type": "skill",
+   "name": "touch",
+   "id": "skill:software-engineering/mobile/touch",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "Mobile engineer — native iOS/Android, cross-platform, app stores, mobile performance.",
+   "path": "5DV-Skillz/software-engineering/mobile/touch",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "touch-app",
+   "id": "skill:software-engineering/mobile/touch-app",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "Produce a complete mobile app architecture design — platform choice, navigation structure, state management, data layer, key screens. Use when asked to \"build a mobile app\", \"new app\", \"create iOS/And",
+   "path": "5DV-Skillz/software-engineering/mobile/touch-app",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch-app/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "touch-feature",
+   "id": "skill:software-engineering/mobile/touch-feature",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "Produce a mobile feature spec — user story, technical approach, component breakdown, platform-specific considerations, edge cases. Use when asked to \"add a screen\", \"spec this feature\", \"mobile featur",
+   "path": "5DV-Skillz/software-engineering/mobile/touch-feature",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch-feature/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "touch-recon",
+   "id": "skill:software-engineering/mobile/touch-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "Mobile reconnaissance — understand the app's tech stack, architecture, dependencies, and health for takeover. Use when asked to \"understand this app\", \"mobile assessment\", or \"app health\".",
+   "path": "5DV-Skillz/software-engineering/mobile/touch-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "touch-release",
+   "id": "skill:software-engineering/mobile/touch-release",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "Set up mobile release pipeline — Fastlane, code signing, CI, beta distribution, versioning. Use when asked about \"app store setup\", \"release pipeline\", \"fastlane\", \"beta distribution\", or \"signing\".",
+   "path": "5DV-Skillz/software-engineering/mobile/touch-release",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch-release/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "touch-ui",
+   "id": "skill:software-engineering/mobile/touch-ui",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "description": "|",
+   "path": "5DV-Skillz/software-engineering/mobile/touch-ui",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/mobile/touch-ui/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "ui-page",
    "id": "skill:software-engineering/mobile/ui-page",
    "bucket": "5DV-Skillz",
@@ -62122,6 +63981,17 @@
   },
   {
    "type": "skill",
+   "name": "cortex-eval",
+   "id": "skill:software-engineering/performance/cortex-eval",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "performance",
+   "description": "Evaluate model performance — check for accuracy drops, data drift, and error patterns. Use when asked about \"model accuracy dropped\", \"evaluate the model\", \"check for drift\", or \"model performance\".",
+   "path": "5DV-Skillz/software-engineering/performance/cortex-eval",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/performance/cortex-eval/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "cpp-pro",
    "id": "skill:software-engineering/performance/cpp-pro",
    "bucket": "5DV-Skillz",
@@ -62240,6 +64110,28 @@
    "description": "|",
    "path": "5DV-Skillz/software-engineering/performance/flame-graph-generator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/performance/flame-graph-generator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "flux-query",
+   "id": "skill:software-engineering/performance/flux-query",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "performance",
+   "description": "Optimize slow database queries — analyze execution plans, add indexes, rewrite queries. Use when asked about \"slow query\", \"optimize SQL\", \"query performance\", or \"explain this query\".",
+   "path": "5DV-Skillz/software-engineering/performance/flux-query",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/performance/flux-query/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "forge-diagnose",
+   "id": "skill:software-engineering/performance/forge-diagnose",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "performance",
+   "description": "Diagnose runtime infrastructure issues — cold starts, timeouts, scaling problems, network failures. Use when asked about \"infra is slow\", \"cold starts\", \"network issues\", \"why is this timing out\", \"sc",
+   "path": "5DV-Skillz/software-engineering/performance/forge-diagnose",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/performance/forge-diagnose/SKILL.md"
   },
   {
    "type": "skill",
@@ -62749,6 +64641,17 @@
   },
   {
    "type": "skill",
+   "name": "spine-perf",
+   "id": "skill:software-engineering/performance/spine-perf",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "performance",
+   "description": "Find and fix performance bottlenecks — N+1 queries, missing indexes, sync bottlenecks, caching gaps. Use when asked \"why is this slow\", \"performance issue\", \"optimize this endpoint\", or \"N+1 queries\".",
+   "path": "5DV-Skillz/software-engineering/performance/spine-perf",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/performance/spine-perf/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "startup-metrics-framework",
    "id": "skill:software-engineering/performance/startup-metrics-framework",
    "bucket": "5DV-Skillz",
@@ -63101,6 +65004,17 @@
   },
   {
    "type": "skill",
+   "name": "atlas-recon",
+   "id": "skill:software-engineering/testing-qa/atlas-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Documentation reconnaissance for takeover — find all docs, assess accuracy, freshness, coverage, and discoverability, and identify critical knowledge gaps. Use when asked \"what docs exist\", \"documenta",
+   "path": "5DV-Skillz/software-engineering/testing-qa/atlas-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/atlas-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "awt-e2e-testing",
    "id": "skill:software-engineering/testing-qa/awt-e2e-testing",
    "bucket": "5DV-Skillz",
@@ -63219,6 +65133,28 @@
    "description": "Guide Claude through omicverse's bulk RNA-seq DEG pipeline, from gene ID mapping and DESeq2 normalization to statistical testing, visualization, and pathway enrichment. Use when a user has bulk count ",
    "path": "5DV-Skillz/software-engineering/testing-qa/bulk-deg-analysis",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/bulk-deg-analysis/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "buzz-pitch",
+   "id": "skill:software-engineering/testing-qa/buzz-pitch",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Write media pitches and press releases — journalist outreach emails, podcast pitch scripts, newsletter sponsor pitches, and press release copy. Use when asked to \"pitch journalists\", \"write a press re",
+   "path": "5DV-Skillz/software-engineering/testing-qa/buzz-pitch",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/buzz-pitch/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "buzz-recon",
+   "id": "skill:software-engineering/testing-qa/buzz-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "PR and community reconnaissance — audit current press coverage, social presence, community health, and competitor PR. Use when asked to \"audit our PR\", \"what's our community state\", \"how do we compare",
+   "path": "5DV-Skillz/software-engineering/testing-qa/buzz-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/buzz-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -63640,6 +65576,17 @@
   },
   {
    "type": "skill",
+   "name": "lens-recon",
+   "id": "skill:software-engineering/testing-qa/lens-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Analytics reconnaissance for takeover — find all analytics tools, inventory what's tracked and dashboarded, assess data freshness and metric definitions, and present a coverage map. Use when asked \"wh",
+   "path": "5DV-Skillz/software-engineering/testing-qa/lens-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/lens-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "llm-evaluation",
    "id": "skill:software-engineering/testing-qa/llm-evaluation",
    "bucket": "5DV-Skillz",
@@ -63648,6 +65595,28 @@
    "description": "Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B testing.",
    "path": "5DV-Skillz/software-engineering/testing-qa/llm-evaluation",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/llm-evaluation/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen",
+   "id": "skill:software-engineering/testing-qa/lumen",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Product analyst — metrics architecture, funnel analysis, A/B test design, retention, and growth measurement.",
+   "path": "5DV-Skillz/software-engineering/testing-qa/lumen",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/lumen/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "lumen-abtest",
+   "id": "skill:software-engineering/testing-qa/lumen-abtest",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "A/B test design — produce an experiment spec with hypothesis, primary metric, MDE, sample size, run time, and decision rule. Also determines when NOT to A/B test and what to do instead. Use when asked",
+   "path": "5DV-Skillz/software-engineering/testing-qa/lumen-abtest",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/lumen-abtest/SKILL.md"
   },
   {
    "type": "skill",
@@ -63838,6 +65807,72 @@
   },
   {
    "type": "skill",
+   "name": "proof",
+   "id": "skill:software-engineering/testing-qa/proof",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "QA and testing engineer — test strategy, E2E suites, API tests, flaky test triage, coverage.",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "proof-audit",
+   "id": "skill:software-engineering/testing-qa/proof-audit",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Audit test suite health — find flaky tests, slow tests, coverage gaps, and testing anti-patterns. Use when asked to \"audit tests\", \"fix flaky tests\", \"why are tests slow\", \"test health\", or \"improve t",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof-audit",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof-audit/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "proof-design",
+   "id": "skill:software-engineering/testing-qa/proof-design",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "|",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof-design",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof-design/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "proof-e2e",
+   "id": "skill:software-engineering/testing-qa/proof-e2e",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Build E2E test specs for critical user journeys — Playwright or Cypress, page objects, setup/teardown, CI config. Use when asked to \"write E2E tests\", \"end-to-end testing\", \"browser tests\", \"UI tests\"",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof-e2e",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof-e2e/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "proof-recon",
+   "id": "skill:software-engineering/testing-qa/proof-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Testing reconnaissance — inventory all tests, frameworks, coverage, CI integration, and assess testing maturity for project takeover. Use when asked to \"understand the tests\", \"testing assessment\", \"w",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof-recon/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "proof-strategy",
+   "id": "skill:software-engineering/testing-qa/proof-strategy",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Produce a test strategy for a project or feature — risk map, test type decisions, coverage targets, CI config. Use when asked to \"create test strategy\", \"what should we test\", \"testing plan\", or \"impr",
+   "path": "5DV-Skillz/software-engineering/testing-qa/proof-strategy",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/proof-strategy/SKILL.md"
+  },
+  {
+   "type": "skill",
    "name": "property-based-test-helper",
    "id": "skill:software-engineering/testing-qa/property-based-test-helper",
    "bucket": "5DV-Skillz",
@@ -63912,6 +65947,17 @@
    "description": "Execute a user flow step-by-step in Cursor's built-in browser while documenting each action, then emit a Playwright test that replays the same flow using stable selectors derived from the accessibilit",
    "path": "5DV-Skillz/software-engineering/testing-qa/recording-browser-flow-as-test",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/recording-browser-flow-as-test/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "relay-recon",
+   "id": "skill:software-engineering/testing-qa/relay-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Map the full CI/CD pipeline — triggers, build, test, deploy flow — with risk assessment. Use when asked \"how does this deploy\", \"map the pipeline\", or \"understand CI/CD\".",
+   "path": "5DV-Skillz/software-engineering/testing-qa/relay-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/relay-recon/SKILL.md"
   },
   {
    "type": "skill",
@@ -64088,6 +66134,17 @@
    "description": "|",
    "path": "5DV-Skillz/software-engineering/testing-qa/stub-creator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/stub-creator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "surge-experiment",
+   "id": "skill:software-engineering/testing-qa/surge-experiment",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Growth experiment design — structure a growth hypothesis, define metric, baseline, expected lift, and kill condition for a single experiment. Use when asked to \"design a growth experiment\", \"test this",
+   "path": "5DV-Skillz/software-engineering/testing-qa/surge-experiment",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/surge-experiment/SKILL.md"
   },
   {
    "type": "skill",
@@ -64506,6 +66563,28 @@
    "description": "13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX cards, error boundarie",
    "path": "5DV-Skillz/software-engineering/testing-qa/vibecode-production-qa-validator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/vibecode-production-qa-validator/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "vigil-check",
+   "id": "skill:software-engineering/testing-qa/vigil-check",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Verify observability posture — audit monitoring coverage, find blind spots, prioritize gaps. Use when asked \"is monitoring sufficient\", \"observability review\", \"are we covered\", or \"pre-launch monitor",
+   "path": "5DV-Skillz/software-engineering/testing-qa/vigil-check",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/vigil-check/SKILL.md"
+  },
+  {
+   "type": "skill",
+   "name": "vigil-recon",
+   "id": "skill:software-engineering/testing-qa/vigil-recon",
+   "bucket": "5DV-Skillz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "description": "Observability reconnaissance — inventory what monitoring exists, map coverage, highlight blind spots. Use when asked \"what monitoring exists\", \"observability assessment\", or \"what can we see\".",
+   "path": "5DV-Skillz/software-engineering/testing-qa/vigil-recon",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/software-engineering/testing-qa/vigil-recon/SKILL.md"
   },
   {
    "type": "skill",
