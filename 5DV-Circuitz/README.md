@@ -1,6 +1,10 @@
 # 5DV-Circuitz — circuit-breaker & cost-governance components
 
-**STATUS: seed bucket — currently empty, awaiting population.**
+**STATUS: 2 components as of 2026-07-12** — seeded by relocating misfiled items from Skillz
+(ai-loop, runaway-guard). Note: `circuit-breaker-setup` (software-engineering/api-integration) was
+deliberately LEFT in Skillz — it's the distributed-systems fault-tolerance pattern (API-call retry/
+trip logic), a different concept from agent-loop/cost governance despite the name coincidence. Still
+early.
 
 ## What belongs here
 Reusable GUARDS against runaway autonomous behavior — distinct from `5DV-Guardrailz` (which filters

@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Hookz",
- "total": 61,
+ "total": 59,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -464,28 +464,6 @@
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh"
-  },
-  {
-   "type": "hook",
-   "name": "secret-scanner",
-   "id": "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner.js",
-   "bucket": "5DV-Hookz",
-   "vocation": "ai-engineering",
-   "occupation": "claude-code",
-   "description": "",
-   "path": "5DV-Hookz/ai-engineering/claude-code/secret-scanner.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/secret-scanner.js"
-  },
-  {
-   "type": "hook",
-   "name": "secret-scanner--ai-engineering",
-   "id": "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js",
-   "bucket": "5DV-Hookz",
-   "vocation": "ai-engineering",
-   "occupation": "claude-code",
-   "description": "",
-   "path": "5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js"
   },
   {
    "type": "hook",

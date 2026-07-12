@@ -1,7 +1,9 @@
 # 5DV-Guardrailz — safety-filter & guardrail components
 
-**STATUS: seed bucket — currently empty, awaiting population.** This README is the spec a scouting
-AI should follow when finding and filing real components here.
+**STATUS: 9 components as of 2026-07-12** — seeded by relocating misfiled items from Skillz/Hookz/
+Commandz (3x secret-scanner variants, prompt-defense, prompt-guard, rate-limiter-config, anonymize,
+audit-pii). Still early — this README is the spec a scouting AI should follow when finding and filing
+more real components here.
 
 ## What belongs here
 Runnable filters that inspect, sanitize, or block input/output around an agent's turn — distinct from

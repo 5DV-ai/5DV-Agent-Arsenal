@@ -1,6 +1,10 @@
 # 5DV-Evalz — evaluation & test-harness components
 
-**STATUS: seed bucket — currently empty, awaiting population.**
+**STATUS: 3 components as of 2026-07-12** — seeded by relocating misfiled items from Skillz/Agentz
+(agent-evaluator, agent-eval, eval-harness). Domain-specific eval suites (e.g. healthcare-eval-harness,
+red-team-* under security-operations) were deliberately LEFT in their occupation folders — their
+occupation context is more valuable than this bucket's flat capability-type taxonomy would preserve.
+Still early.
 
 ## What belongs here
 Artifacts that MEASURE agent behavior against a spec — distinct from `5DV-Skillz` (which teaches an

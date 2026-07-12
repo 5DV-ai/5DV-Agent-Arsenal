@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Commandz",
- "total": 363,
+ "total": 361,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -1388,28 +1388,6 @@
    "description": "name: security-scan",
    "path": "5DV-Commandz/security-compliance/application-security/security-scan--from-CCT-plugins.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/security-compliance/application-security/security-scan--from-CCT-plugins.md"
-  },
-  {
-   "type": "command",
-   "name": "anonymize",
-   "id": "command:5DV-Commandz/security-compliance/compliance-privacy/anonymize.md",
-   "bucket": "5DV-Commandz",
-   "vocation": "security-compliance",
-   "occupation": "compliance-privacy",
-   "description": "Implement data anonymization and pseudonymization for PII protection.",
-   "path": "5DV-Commandz/security-compliance/compliance-privacy/anonymize.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/security-compliance/compliance-privacy/anonymize.md"
-  },
-  {
-   "type": "command",
-   "name": "audit-pii",
-   "id": "command:5DV-Commandz/security-compliance/compliance-privacy/audit-pii.md",
-   "bucket": "5DV-Commandz",
-   "vocation": "security-compliance",
-   "occupation": "compliance-privacy",
-   "description": "Scan the codebase and data stores for personally identifiable information (PII) exposure risks.",
-   "path": "5DV-Commandz/security-compliance/compliance-privacy/audit-pii.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/security-compliance/compliance-privacy/audit-pii.md"
   },
   {
    "type": "command",

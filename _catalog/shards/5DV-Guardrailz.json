@@ -1,0 +1,106 @@
+{
+ "bucket": "5DV-Guardrailz",
+ "total": 9,
+ "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
+ "components": [
+  {
+   "type": "guardrail",
+   "name": "anonymize",
+   "id": "guardrail:pii-redaction/anonymize.md",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "pii-redaction",
+   "description": "Implement data anonymization and pseudonymization for PII protection.",
+   "path": "5DV-Guardrailz/pii-redaction/anonymize.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/anonymize.md"
+  },
+  {
+   "type": "guardrail",
+   "name": "audit-pii",
+   "id": "guardrail:pii-redaction/audit-pii.md",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "pii-redaction",
+   "description": "Scan the codebase and data stores for personally identifiable information (PII) exposure risks.",
+   "path": "5DV-Guardrailz/pii-redaction/audit-pii.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/audit-pii.md"
+  },
+  {
+   "type": "guardrail",
+   "name": "prompt-defense",
+   "id": "guardrail:prompt-injection-defense/prompt-defense",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "prompt-injection-defense",
+   "description": "prompt-defense (guardrail)",
+   "path": "5DV-Guardrailz/prompt-injection-defense/prompt-defense",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-defense"
+  },
+  {
+   "type": "guardrail",
+   "name": "prompt-guard",
+   "id": "guardrail:prompt-injection-defense/prompt-guard",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "prompt-injection-defense",
+   "description": "<p align=\"center\">",
+   "path": "5DV-Guardrailz/prompt-injection-defense/prompt-guard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-guard"
+  },
+  {
+   "type": "guardrail",
+   "name": "rate-limiter-config",
+   "id": "guardrail:rate-limiting/rate-limiter-config",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "rate-limiting",
+   "description": "rate-limiter-config (guardrail)",
+   "path": "5DV-Guardrailz/rate-limiting/rate-limiter-config",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/rate-limiting/rate-limiter-config"
+  },
+  {
+   "type": "guardrail",
+   "name": "secret-scanner--hook-v1",
+   "id": "guardrail:secret-scanning/secret-scanner--hook-v1.js",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "secret-scanning",
+   "description": "",
+   "path": "5DV-Guardrailz/secret-scanning/secret-scanner--hook-v1.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v1.js"
+  },
+  {
+   "type": "guardrail",
+   "name": "secret-scanner--hook-v2",
+   "id": "guardrail:secret-scanning/secret-scanner--hook-v2.js",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "secret-scanning",
+   "description": "",
+   "path": "5DV-Guardrailz/secret-scanning/secret-scanner--hook-v2.js",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v2.js"
+  },
+  {
+   "type": "guardrail",
+   "name": "secret-scanner--npm-tool",
+   "id": "guardrail:secret-scanning/secret-scanner--npm-tool",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "secret-scanning",
+   "description": "ai-secret-scan",
+   "path": "5DV-Guardrailz/secret-scanning/secret-scanner--npm-tool",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--npm-tool"
+  },
+  {
+   "type": "guardrail",
+   "name": "secret-scanner--security-compliance-skill",
+   "id": "guardrail:secret-scanning/secret-scanner--security-compliance-skill",
+   "bucket": "5DV-Guardrailz",
+   "vocation": null,
+   "occupation": "secret-scanning",
+   "description": "secret-scanner--security-compliance-skill (guardrail)",
+   "path": "5DV-Guardrailz/secret-scanning/secret-scanner--security-compliance-skill",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--security-compliance-skill"
+  }
+ ]
+}

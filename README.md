@@ -34,20 +34,20 @@ intake. One catalog, one installer, harness-agnostic.
 
 | Bucket | Components | Supplies |
 |---|---|---|
-| `5DV-Skillz/` | 6,082 | runnable skills |
-| `5DV-Agentz/` | 608 agents + 95 teams | agent definitions |
+| `5DV-Skillz/` | 6,073 | runnable skills |
+| `5DV-Agentz/` | 607 agents + 95 teams | agent definitions |
 | `5DV-Rulez/` | 472 rules + 17 collections | rule / doctrine files |
-| `5DV-Commandz/` | 363 | slash commands |
-| `5DV-Hookz/` | 61 | lifecycle hooks |
+| `5DV-Commandz/` | 361 | slash commands |
+| `5DV-Hookz/` | 59 | lifecycle hooks |
 | `5DV-MCPz/` | 16 | MCP servers & configs |
 | `5DV-Promptz/` | 6 | prompt libraries |
 | `5DV-Toolz/` 🌱 | 0 | raw tool/function-call contracts (no server, unlike MCPz) |
 | `5DV-Workflowz/` 🌱 | 0 | saved multi-step pipeline/orchestration definitions |
-| `5DV-Guardrailz/` 🌱 | 0 | safety filters — secret-scanning, PII redaction, content-safety, injection defense |
-| `5DV-Evalz/` 🌱 | 0 | eval/test-harness artifacts — behavior rubrics, regression suites, benchmark adapters |
+| `5DV-Guardrailz/` | 9 | safety filters — secret-scanning, PII redaction, content-safety, injection defense |
+| `5DV-Evalz/` | 3 | eval/test-harness artifacts — behavior rubrics, regression suites, benchmark adapters |
 | `5DV-Memoryz/` 🌱 | 0 | memory/entity-schema templates (episodic, semantic, procedural, entity-graph) |
 | `5DV-Identityz/` 🌱 | 0 | full multi-file agent identity/soul kits (Sovereign/servitor/servo) |
-| `5DV-Circuitz/` 🌱 | 0 | circuit-breaker/cost-governance guards — iteration limits, budget caps, approval gates |
+| `5DV-Circuitz/` | 2 | circuit-breaker/cost-governance guards — iteration limits, budget caps, approval gates |
 | `5DV-Misc/` | 51 | **non-agentic catch-all** — starter apps/tutorials, packaged plugins, standalone tools/libraries. Not a source of shoppable agent components. |
 
 🌱 = seed bucket, added 2026-07-12, currently empty — see each bucket's own README for the full

@@ -27,20 +27,20 @@
 
 | Bucket | Components | Organized? | What it supplies at birth |
 |---|---|---|---|
-| `5DV-Skillz/` | 6,082 skills | ✅ standard | runnable skills |
-| `5DV-Agentz/` | 608 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
+| `5DV-Skillz/` | 6,073 skills | ✅ standard | runnable skills |
+| `5DV-Agentz/` | 607 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
 | `5DV-Rulez/` | 472 rules + 17 collections | ✅ standard | rule / doctrine files |
-| `5DV-Commandz/` | 363 | ✅ standard | slash commands |
-| `5DV-Hookz/` | 61 | ✅ standard | lifecycle hooks |
+| `5DV-Commandz/` | 361 | ✅ standard | slash commands |
+| `5DV-Hookz/` | 59 | ✅ standard | lifecycle hooks |
 | `5DV-MCPz/` | 16 | ✅ standard | MCP servers & configs (ToolPort wiring) |
 | `5DV-Promptz/` | 6 | ✅ standard | prompt libraries |
 | `5DV-Toolz/` | 0 🌱 | seed | raw tool/function-call contracts — no server, unlike MCPz |
 | `5DV-Workflowz/` | 0 🌱 | seed | saved multi-step pipeline/orchestration definitions |
-| `5DV-Guardrailz/` | 0 🌱 | seed, flat by subcategory | safety filters (secret-scanning, PII redaction, content-safety, injection defense) |
-| `5DV-Evalz/` | 0 🌱 | seed, flat by subcategory | eval/test-harness artifacts (behavior rubrics, regression suites, benchmark adapters) |
+| `5DV-Guardrailz/` | 9 | seeded, flat by subcategory | safety filters (secret-scanning, PII redaction, content-safety, injection defense) |
+| `5DV-Evalz/` | 3 | seeded, flat by subcategory | eval/test-harness artifacts (behavior rubrics, regression suites, benchmark adapters) |
 | `5DV-Memoryz/` | 0 🌱 | seed, flat by subcategory | memory/entity-schema templates (episodic, semantic, procedural, entity-graph) |
 | `5DV-Identityz/` | 0 🌱 | seed, flat by subcategory | full multi-file identity/soul kits (Sovereign/servitor/servo) |
-| `5DV-Circuitz/` | 0 🌱 | seed, flat by subcategory | circuit-breaker/cost-governance guards (iteration limits, budget caps, approval gates) |
+| `5DV-Circuitz/` | 2 | seeded, flat by subcategory | circuit-breaker/cost-governance guards (iteration limits, budget caps, approval gates) |
 | `5DV-Misc/` | 51 | flat, non-agentic *(by design)* | starter apps/tutorials (formerly Boilerplatez), packaged plugins (formerly Pluginz), and standalone tools/libraries — **not** shoppable agent components |
 
 🌱 seed buckets (added 2026-07-12) are currently empty — each has its own README defining its
@@ -117,8 +117,18 @@ catalog, not in filenames.)*
   installed via `bundle <bucket>:<vocation>/<occupation>`, which silently didn't work before).
 - ✅ Added 7 seed buckets (2026-07-12) for real component-type gaps identified while auditing coverage:
   `5DV-Toolz`, `5DV-Workflowz`, `5DV-Guardrailz`, `5DV-Evalz`, `5DV-Memoryz`, `5DV-Identityz`,
-  `5DV-Circuitz`. Each has a README defining its taxonomy and population guidance — empty for now,
-  awaiting real components via the normal intake pipeline + vetting gate.
+  `5DV-Circuitz`. Each has a README defining its taxonomy and population guidance.
+- ✅ "Moving day" pass (2026-07-12, same day): searched all populated buckets for content that fit a
+  new bucket better than its old one. Found and relocated 14 genuinely misfiled items: 9 into
+  `5DV-Guardrailz` (3 secret-scanner variants across Hookz/Skillz, prompt-defense, prompt-guard,
+  rate-limiter-config, anonymize + audit-pii commands), 3 into `5DV-Evalz` (agent-evaluator,
+  agent-eval, eval-harness), 2 into `5DV-Circuitz` (ai-loop, runaway-guard). Deliberately did NOT
+  move: domain-specific eval suites (healthcare-eval-harness, red-team-* under security-operations —
+  their occupation context outweighs the flat capability-type taxonomy), the general SWE
+  "circuit-breaker" design pattern (api-integration/circuit-breaker-setup — a different concept from
+  agent-loop governance despite the name), and methodology/how-to skills that teach a capability
+  rather than being the artifact itself (agentic-eval, eval-driven-dev). `5DV-Toolz`, `5DV-Workflowz`,
+  `5DV-Memoryz`, `5DV-Identityz` got zero moves — confirmed genuinely empty gaps, not misfiled content.
 - ☐ Vet components against the gate (batch, by occupation — highest-traffic first).
 - ☐ Curate one **master per job** (curation manifest over the warehouse — demote, never delete).
 - ☐ Wire vetted masters into the SAgent_Seed `skills/bespoke/` pull-list.

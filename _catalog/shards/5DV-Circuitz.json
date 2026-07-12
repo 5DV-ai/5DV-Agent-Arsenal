@@ -1,0 +1,29 @@
+{
+ "bucket": "5DV-Circuitz",
+ "total": 2,
+ "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
+ "components": [
+  {
+   "type": "circuit-breaker",
+   "name": "ai-loop",
+   "id": "circuit-breaker:approval-gates/ai-loop",
+   "bucket": "5DV-Circuitz",
+   "vocation": null,
+   "occupation": "approval-gates",
+   "description": "ai-loop (circuit-breaker)",
+   "path": "5DV-Circuitz/approval-gates/ai-loop",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/approval-gates/ai-loop"
+  },
+  {
+   "type": "circuit-breaker",
+   "name": "runaway-guard",
+   "id": "circuit-breaker:cost-budgets/runaway-guard",
+   "bucket": "5DV-Circuitz",
+   "vocation": null,
+   "occupation": "cost-budgets",
+   "description": "runaway-guard (circuit-breaker)",
+   "path": "5DV-Circuitz/cost-budgets/runaway-guard",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/cost-budgets/runaway-guard"
+  }
+ ]
+}

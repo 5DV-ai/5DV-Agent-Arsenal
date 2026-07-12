@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Agentz",
- "total": 703,
+ "total": 702,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -849,17 +849,6 @@
    "description": "Context window optimization, progressive loading, and strategic compaction",
    "path": "5DV-Agentz/ai-engineering/context-memory/context-manager.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/context-memory/context-manager.md"
-  },
-  {
-   "type": "agent",
-   "name": "agent-evaluator",
-   "id": "agent:ai-engineering/evals-observability/agent-evaluator",
-   "bucket": "5DV-Agentz",
-   "vocation": "ai-engineering",
-   "occupation": "evals-observability",
-   "description": "Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use after any non-trivial task when the user wants a quality assessment, or when the",
-   "path": "5DV-Agentz/ai-engineering/evals-observability/agent-evaluator.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/ai-engineering/evals-observability/agent-evaluator.md"
   },
   {
    "type": "agent",

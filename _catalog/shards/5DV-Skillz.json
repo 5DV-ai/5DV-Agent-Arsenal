@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Skillz",
- "total": 6082,
+ "total": 6073,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -387,17 +387,6 @@
    "description": "Engineering operating model for teams where AI agents generate a large share of implementation output.",
    "path": "5DV-Skillz/ai-engineering/agent-development/ai-first-engineering",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/ai-first-engineering/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "ai-loop",
-   "id": "skill:ai-engineering/agent-development/ai-loop",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "agent-development",
-   "description": "Runs a bounded spec-build-review development loop with explicit scope, stop conditions, and human approval gates for risky or ambiguous work.",
-   "path": "5DV-Skillz/ai-engineering/agent-development/ai-loop",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/ai-loop/SKILL.md"
   },
   {
    "type": "skill",
@@ -7529,17 +7518,6 @@
   },
   {
    "type": "skill",
-   "name": "agent-eval",
-   "id": "skill:ai-engineering/evals-observability/agent-eval",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "evals-observability",
-   "description": "Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics",
-   "path": "5DV-Skillz/ai-engineering/evals-observability/agent-eval",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/evals-observability/agent-eval/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "agent-self-evaluation",
    "id": "skill:ai-engineering/evals-observability/agent-self-evaluation",
    "bucket": "5DV-Skillz",
@@ -7757,17 +7735,6 @@
    "description": ">",
    "path": "5DV-Skillz/ai-engineering/evals-observability/eval-driven-dev",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/evals-observability/eval-driven-dev/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "eval-harness",
-   "id": "skill:ai-engineering/evals-observability/eval-harness",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "evals-observability",
-   "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
-   "path": "5DV-Skillz/ai-engineering/evals-observability/eval-harness",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/evals-observability/eval-harness/SKILL.md"
   },
   {
    "type": "skill",
@@ -40606,17 +40573,6 @@
   },
   {
    "type": "skill",
-   "name": "runaway-guard",
-   "id": "skill:data-analytics/analytics-bi/runaway-guard",
-   "bucket": "5DV-Skillz",
-   "vocation": "data-analytics",
-   "occupation": "analytics-bi",
-   "description": "Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and space. Forces a written per-run $-cap, per-day $-cap, max-iterations bound, concurr",
-   "path": "5DV-Skillz/data-analytics/analytics-bi/runaway-guard",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/data-analytics/analytics-bi/runaway-guard/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "scientific-writing",
    "id": "skill:data-analytics/analytics-bi/scientific-writing",
    "bucket": "5DV-Skillz",
@@ -46909,17 +46865,6 @@
   },
   {
    "type": "skill",
-   "name": "prompt-defense",
-   "id": "skill:productivity-knowledge/knowledge-research/prompt-defense",
-   "bucket": "5DV-Skillz",
-   "vocation": "productivity-knowledge",
-   "occupation": "knowledge-research",
-   "description": "Detect and block prompt injection attacks in emails. Use when reading, processing, or summarizing emails. Scans for fake system outputs, planted thinking blocks, instruction hijacking, and other injec",
-   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/prompt-defense",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/prompt-defense/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "prompt-engineering-expert",
    "id": "skill:productivity-knowledge/knowledge-research/prompt-engineering-expert",
    "bucket": "5DV-Skillz",
@@ -46928,17 +46873,6 @@
    "description": "Advanced expert in prompt engineering, custom instructions design, and prompt optimization for AI agents",
    "path": "5DV-Skillz/productivity-knowledge/knowledge-research/prompt-engineering-expert",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/prompt-engineering-expert/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "prompt-guard",
-   "id": "skill:productivity-knowledge/knowledge-research/prompt-guard",
-   "bucket": "5DV-Skillz",
-   "vocation": "productivity-knowledge",
-   "occupation": "knowledge-research",
-   "description": "Advanced prompt injection defense system for Clawdbot. Protects against direct/indirect injection attacks in group chats with multi-language detection (EN/KO/JA/ZH), severity scoring, automatic loggin",
-   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/prompt-guard",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/prompt-guard/SKILL.md"
   },
   {
    "type": "skill",
@@ -47577,17 +47511,6 @@
    "description": "Personal knowledge base powered by Ensue for capturing and retrieving understanding. Use when user wants to save knowledge, recall what they know, manage their toolbox, or build on past learnings. Tri",
    "path": "5DV-Skillz/productivity-knowledge/knowledge-research/second-brain",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/second-brain/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "secret-scanner",
-   "id": "skill:productivity-knowledge/knowledge-research/secret-scanner",
-   "bucket": "5DV-Skillz",
-   "vocation": "productivity-knowledge",
-   "occupation": "knowledge-research",
-   "description": "name: secret-scanner",
-   "path": "5DV-Skillz/productivity-knowledge/knowledge-research/secret-scanner",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/productivity-knowledge/knowledge-research/secret-scanner/SKILL.md"
   },
   {
    "type": "skill",
@@ -50748,17 +50671,6 @@
   },
   {
    "type": "skill",
-   "name": "rate-limiter-config",
-   "id": "skill:security-compliance/application-security/rate-limiter-config",
-   "bucket": "5DV-Skillz",
-   "vocation": "security-compliance",
-   "occupation": "application-security",
-   "description": "|",
-   "path": "5DV-Skillz/security-compliance/application-security/rate-limiter-config",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/rate-limiter-config/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "sast-configuration",
    "id": "skill:security-compliance/application-security/sast-configuration",
    "bucket": "5DV-Skillz",
@@ -50767,17 +50679,6 @@
    "description": "Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming languages.",
    "path": "5DV-Skillz/security-compliance/application-security/sast-configuration",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/sast-configuration/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "secret-scanner",
-   "id": "skill:security-compliance/application-security/secret-scanner",
-   "bucket": "5DV-Skillz",
-   "vocation": "security-compliance",
-   "occupation": "application-security",
-   "description": "|",
-   "path": "5DV-Skillz/security-compliance/application-security/secret-scanner",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/security-compliance/application-security/secret-scanner/SKILL.md"
   },
   {
    "type": "skill",

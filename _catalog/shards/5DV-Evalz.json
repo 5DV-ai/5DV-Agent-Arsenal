@@ -1,0 +1,40 @@
+{
+ "bucket": "5DV-Evalz",
+ "total": 3,
+ "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
+ "components": [
+  {
+   "type": "eval",
+   "name": "agent-evaluator",
+   "id": "eval:behavior-evals/agent-evaluator.md",
+   "bucket": "5DV-Evalz",
+   "vocation": null,
+   "occupation": "behavior-evals",
+   "description": "name: agent-evaluator",
+   "path": "5DV-Evalz/behavior-evals/agent-evaluator.md",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/behavior-evals/agent-evaluator.md"
+  },
+  {
+   "type": "eval",
+   "name": "agent-eval",
+   "id": "eval:benchmark-adapters/agent-eval",
+   "bucket": "5DV-Evalz",
+   "vocation": null,
+   "occupation": "benchmark-adapters",
+   "description": "agent-eval (eval)",
+   "path": "5DV-Evalz/benchmark-adapters/agent-eval",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/benchmark-adapters/agent-eval"
+  },
+  {
+   "type": "eval",
+   "name": "eval-harness",
+   "id": "eval:regression-suites/eval-harness",
+   "bucket": "5DV-Evalz",
+   "vocation": null,
+   "occupation": "regression-suites",
+   "description": "eval-harness (eval)",
+   "path": "5DV-Evalz/regression-suites/eval-harness",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/regression-suites/eval-harness"
+  }
+ ]
+}
