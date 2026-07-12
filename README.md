@@ -2,12 +2,12 @@
 
 # 🗄️ 5DV Agent Arsenal
 
-**A warehouse of 7,500+ agent components — skills, agents, rules, commands, hooks, MCP configs, prompts, and boilerplates — organized so any coding agent can shop it like a catalog.**
+**A warehouse of 7,700+ agent components — skills, agents, rules, commands, hooks, MCP configs, prompts, and boilerplates — organized so any coding agent can shop it like a catalog.**
 
 Not a curated "best-of" list. A **breadth-first warehouse**: mined from third-party awesome-lists and marketplaces, stripped of foreign packaging, and filed into one uniform taxonomy so a shopping agent (or a human) can find the right part for the job in seconds.
 
-[![Components](https://img.shields.io/badge/components-7%2C544-blue)](_catalog/catalog.json)
-[![Buckets](https://img.shields.io/badge/buckets-11-informational)](#the-buckets)
+[![Components](https://img.shields.io/badge/components-7%2C771-blue)](_catalog/catalog.json)
+[![Buckets](https://img.shields.io/badge/buckets-8-informational)](#the-buckets)
 [![Vocations](https://img.shields.io/badge/vocations-8-informational)](_5DV-ORGANIZATION-STANDARD.md)
 [![Structure](https://img.shields.io/badge/structure-3--level%20taxonomy-lightgrey)](_5DV-ORGANIZATION-STANDARD.md)
 [![PRs](https://img.shields.io/badge/PRs-intake--guard%20enforced-green)](.github/workflows/intake-guard.yml)
@@ -34,16 +34,14 @@ intake. One catalog, one installer, harness-agnostic.
 
 | Bucket | Components | Supplies |
 |---|---|---|
-| `5DV-Skillz/` | 5,896 | runnable skills |
-| `5DV-Agentz/` | 578 agents + 95 teams | agent definitions |
-| `5DV-Rulez/` | 468 rules + 15 collections | rule / doctrine files |
-| `5DV-Commandz/` | 364 | slash commands |
+| `5DV-Skillz/` | 6,082 | runnable skills |
+| `5DV-Agentz/` | 608 agents + 95 teams | agent definitions |
+| `5DV-Rulez/` | 472 rules + 17 collections | rule / doctrine files |
+| `5DV-Commandz/` | 363 | slash commands |
 | `5DV-Hookz/` | 61 | lifecycle hooks |
-| `5DV-Boilerplatez/` | 45 | runnable starter stacks / templates |
 | `5DV-MCPz/` | 16 | MCP servers & configs |
 | `5DV-Promptz/` | 6 | prompt libraries |
-| `5DV-Pluginz/` | — | packaged multi-part plugins, kept whole |
-| `5DV-Misc/` | — | anything that doesn't fit the above, flat by nature |
+| `5DV-Misc/` | 51 | **non-agentic catch-all** — starter apps/tutorials, packaged plugins, standalone tools/libraries. Not a source of shoppable agent components. |
 
 All counts are live-generated from `_catalog/catalog.json` — regenerate with `python _catalog/build_catalog.py`
 after any change to the tree.
@@ -112,9 +110,7 @@ curl -s https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/_catalog/
 ├── 5DV-Hookz/             <vocation>/<occupation>/<hook>
 ├── 5DV-MCPz/              <vocation>/<occupation>/<mcp-config>
 ├── 5DV-Promptz/           <vocation>/<occupation>/<prompt>
-├── 5DV-Boilerplatez/      flat — whole starter projects
-├── 5DV-Pluginz/           flat — whole packaged plugins
-├── 5DV-Misc/              flat — anything else
+├── 5DV-Misc/              flat — non-agentic catch-all (starter apps, packaged plugins, standalone tools)
 ├── _catalog/              catalog.json · bundles.json · install.py · build_catalog.py
 ├── _archive/              quarantined / superseded material (never hard-deleted)
 ├── _INTAKE-PUBLIC/        drop box for outside contributions (PR-only, guard-enforced)

@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Commandz",
- "total": 364,
+ "total": 363,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -3247,17 +3247,6 @@
    "description": "/search-similar - Search Similar Items",
    "path": "5DV-Commandz/software-engineering/dev-workflow/search-similar.md",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/software-engineering/dev-workflow/search-similar.md"
-  },
-  {
-   "type": "command",
-   "name": "secrets-scan",
-   "id": "command:5DV-Commandz/security-compliance/application-security/secrets-scan.md",
-   "bucket": "5DV-Commandz",
-   "vocation": null,
-   "occupation": null,
-   "description": "Scan the codebase for leaked secrets, API keys, tokens, and credentials.",
-   "path": "5DV-Commandz/security-compliance/application-security/secrets-scan.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/security-compliance/application-security/secrets-scan.md"
   },
   {
    "type": "command",

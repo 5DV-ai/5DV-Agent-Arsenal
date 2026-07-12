@@ -8,7 +8,7 @@
 > The interface is [`_catalog/`](_catalog/README.md) (catalog + installer), not scattered manifests.
 > Intake: [`_INTAKE-PRIVATE/`](_INTAKE-PRIVATE/) (local-only) → [`_INTAKE-PUBLIC/`](_INTAKE-PUBLIC/) → sort.
 > **v4 (2026-07-10, Karnia):** all 7 component buckets on the standard; tonone exploded (189 skills);
-> raw buckets sorted; foreign packaging stripped; **7,544 components** total (verified against
+> raw buckets sorted; foreign packaging stripped; **7,771 components** total (verified against
 > `_catalog/catalog.json`). Repo is going public.
 >
 > **Provenance:** mined from `Just_AGENTS\` (Karnia's local collection), pushed 2026-06-30.
@@ -27,16 +27,16 @@
 
 | Bucket | Components | Organized? | What it supplies at birth |
 |---|---|---|---|
-| `5DV-Skillz/` | 5,896 skills | ✅ standard | runnable skills |
-| `5DV-Agentz/` | 578 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
-| `5DV-Rulez/` | 468 rules + 15 collections | ✅ standard | rule / doctrine files |
-| `5DV-Commandz/` | 364 | ✅ standard | slash commands |
+| `5DV-Skillz/` | 6,082 skills | ✅ standard | runnable skills |
+| `5DV-Agentz/` | 608 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
+| `5DV-Rulez/` | 472 rules + 17 collections | ✅ standard | rule / doctrine files |
+| `5DV-Commandz/` | 363 | ✅ standard | slash commands |
 | `5DV-Hookz/` | 61 | ✅ standard | lifecycle hooks |
-| `5DV-Boilerplatez/` | 45 projects | flat *(by design)* | runnable starter stacks / templates |
 | `5DV-MCPz/` | 16 | ✅ standard | MCP servers & configs (ToolPort wiring) |
 | `5DV-Promptz/` | 6 | ✅ standard | prompt libraries |
+| `5DV-Misc/` | 51 | flat, non-agentic *(by design)* | starter apps/tutorials (formerly Boilerplatez), packaged plugins (formerly Pluginz), and standalone tools/libraries — **not** shoppable agent components |
 
-**To shop programmatically:** fetch `_catalog/catalog.json` (7,544 components) and filter by
+**To shop programmatically:** fetch `_catalog/catalog.json` (7,771 components) and filter by
 `type`/`vocation`/`occupation`. **To install:** `python _catalog/install.py add <id> --app claude-code --dest .`
 (or `bundle <bucket>:<vocation>/<occupation>`). See [`_catalog/README.md`](_catalog/README.md). The Arsenal
 is deliberately free of scattered plugin/marketplace manifests — the catalog is the single interface.
@@ -88,8 +88,12 @@ catalog, not in filenames.)*
 ## Status
 - ✅ Indexed + mapped (this file, v1 2026-06-30 KortX).
 - ✅ Skillz + Agentz reorganized to the standard; per-bucket READMEs + `_meta/` manifests + undo scripts (v2 2026-07-02 Karnia).
-- ✅ Standard applied to Rulez, Commandz, Hookz, MCPz, Promptz (2026-07-10). Boilerplatez/Pluginz/Misc
-  stay flat by design (whole units, not decomposed) — not pending reorg.
+- ✅ Standard applied to Rulez, Commandz, Hookz, MCPz, Promptz (2026-07-10). `5DV-Misc` stays flat by
+  design (whole units, not decomposed) — not pending reorg.
+- ✅ Consolidated the former standalone `5DV-Boilerplatez` and `5DV-Pluginz` buckets into `5DV-Misc`
+  (2026-07-12) — both were non-agentic content (starter apps, packaged tooling) that didn't need
+  their own top-level buckets separate from Misc's own stated purpose. `build_catalog.py` updated
+  to actually index `5DV-Misc` (it previously walked right past it — a real gap, now closed).
 - ✅ Component catalog built (`_catalog/catalog.json` + `bundles.json` + `install.py` + `build_catalog.py`,
   regenerate via `python _catalog/build_catalog.py`).
 - ☐ Vet components against the gate (batch, by occupation — highest-traffic first).

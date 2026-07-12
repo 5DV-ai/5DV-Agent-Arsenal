@@ -50,7 +50,7 @@ Example: `5DV-Skillz/software-engineering/frontend-web/react-patterns/`
 
 - `<bucket>/_meta/` — reorg manifest (`reorg-manifest.json`), undo script (`undo-reorg.js`), reference lists / awesome-lists found among components, legacy category READMEs.
 - `_review-duplicates/<bucket>-reorg/` (Arsenal root) — duplicates, near-variants, and name collisions. **Quarantine, never delete.** Collisions get a `--from-<source>` provenance suffix.
-- Whole runnable apps that aren't components → `5DV-Misc/` (or `5DV-Boilerplatez/` if they're starter stacks).
+- Whole runnable apps that aren't components, including starter-stack boilerplates → `5DV-Misc/`.
 - Every bucket root gets a `README.md`: count, taxonomy table, conventions, housekeeping locations.
 
 ## 7. The process (repeat per bucket)

@@ -31,7 +31,8 @@ a hook, an mcp config, a prompt). 8 fixed vocations, ~56 occupations — see the
 kebab-case** for folders/files (format-marker extensions like `.instructions.md`, `.mdc` are preserved).
 
 Buckets: `5DV-Skillz` `5DV-Agentz` `5DV-Rulez` `5DV-Commandz` `5DV-Hookz` `5DV-MCPz` `5DV-Promptz`
-(all on the standard) · `5DV-Boilerplatez` `5DV-Pluginz` `5DV-Misc` (flat/raw by nature) ·
+(all on the standard) · `5DV-Misc` (flat, **non-agentic catch-all** — as of 2026-07-12 this absorbed the
+former standalone `5DV-Boilerplatez` and `5DV-Pluginz` buckets) ·
 `_catalog` `_archive` `_INTAKE-PRIVATE` `_INTAKE-PUBLIC`.
 
 ## 2. THE CARDINAL RULE — no scattered manifests, the catalog is the only interface

@@ -1,6 +1,6 @@
 {
  "bucket": "5DV-Skillz",
- "total": 6085,
+ "total": 6082,
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "components": [
   {
@@ -1006,17 +1006,6 @@
   },
   {
    "type": "skill",
-   "name": "build",
-   "id": "skill:ai-engineering/agent-development/build",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "agent-development",
-   "description": "build",
-   "path": "5DV-Skillz/ai-engineering/agent-development/build",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/build/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "building-native-ui",
    "id": "skill:ai-engineering/agent-development/building-native-ui",
    "bucket": "5DV-Skillz",
@@ -1146,17 +1135,6 @@
    "description": ">",
    "path": "5DV-Skillz/ai-engineering/agent-development/clarity-gate",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/clarity-gate/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "claude_bridge",
-   "id": "skill:ai-engineering/agent-development/claude_bridge",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "agent-development",
-   "description": "🛠 Claude Bridge Skill (v2.0)",
-   "path": "5DV-Skillz/ai-engineering/agent-development/claude_bridge",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/claude_bridge/SKILL.md"
   },
   {
    "type": "skill",
@@ -35433,17 +35411,6 @@
    "description": "Local Scanpy pipeline for single-cell RNA-seq QC, clustering, marker discovery, and optional two-group differential expression from raw-count .h5ad.",
    "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/scrna-orchestrator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/scrna-orchestrator/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "secrets-management",
-   "id": "skill:cloud-infrastructure/devops-cicd/secrets-management",
-   "bucket": "5DV-Skillz",
-   "vocation": "cloud-infrastructure",
-   "occupation": "devops-cicd",
-   "description": "Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools.",
-   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/secrets-management",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/secrets-management/SKILL.md"
   },
   {
    "type": "skill",

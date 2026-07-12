@@ -3,28 +3,29 @@
  "repo": "https://github.com/5DVai/5DV_Agent_Arsenal",
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
  "schema": "5dv-catalog/1",
- "total": 7769,
+ "total": 7771,
  "by_type": {
   "agent": 608,
   "agent-team": 95,
   "boilerplate": 45,
-  "command": 364,
+  "command": 363,
   "hook": 61,
   "mcp": 16,
+  "misc": 6,
   "prompt": 6,
   "rule": 472,
   "rule-collection": 17,
-  "skill": 6085
+  "skill": 6082
  },
  "by_bucket": {
   "5DV-Agentz": 703,
-  "5DV-Boilerplatez": 45,
-  "5DV-Commandz": 364,
+  "5DV-Misc": 51,
+  "5DV-Commandz": 363,
   "5DV-Hookz": 61,
   "5DV-MCPz": 16,
   "5DV-Promptz": 6,
   "5DV-Rulez": 489,
-  "5DV-Skillz": 6085
+  "5DV-Skillz": 6082
  },
  "components": [
   {
@@ -7360,7 +7361,7 @@
    "bucket": "5DV-Agentz",
    "vocation": "creative-media",
    "occupation": "video-production",
-   "description": "🦉 Beifong: Your Junk-Free, Personalized Information and Podcasts",
+   "description": "",
    "path": "5DV-Agentz/creative-media/video-production/ai-news-and-podcast-agents",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/creative-media/video-production/ai-news-and-podcast-agents"
   },
@@ -7646,7 +7647,7 @@
    "bucket": "5DV-Agentz",
    "vocation": "productivity-knowledge",
    "occupation": "lifestyle-consumer",
-   "description": "🛫 AI Travel Agent",
+   "description": "",
    "path": "5DV-Agentz/productivity-knowledge/lifestyle-consumer/ai-travel-agent",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Agentz/productivity-knowledge/lifestyle-consumer/ai-travel-agent"
   },
@@ -7764,496 +7765,496 @@
    "type": "boilerplate",
    "name": "beauty_fashion",
    "id": "boilerplate:ai-media-gen-apps/beauty_fashion",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "beauty_fashion starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/beauty_fashion",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/beauty_fashion"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/beauty_fashion",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/beauty_fashion"
   },
   {
    "type": "boilerplate",
    "name": "ecommerce",
    "id": "boilerplate:ai-media-gen-apps/ecommerce",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "ecommerce starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/ecommerce",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/ecommerce"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/ecommerce",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/ecommerce"
   },
   {
    "type": "boilerplate",
    "name": "home_real_estate",
    "id": "boilerplate:ai-media-gen-apps/home_real_estate",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "home_real_estate starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/home_real_estate",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/home_real_estate"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/home_real_estate",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/home_real_estate"
   },
   {
    "type": "boilerplate",
    "name": "image_generation",
    "id": "boilerplate:ai-media-gen-apps/image_generation",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "image_generation starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/image_generation",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/image_generation"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/image_generation",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/image_generation"
   },
   {
    "type": "boilerplate",
    "name": "platforms",
    "id": "boilerplate:ai-media-gen-apps/platforms",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "platforms starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/platforms",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/platforms"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/platforms",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/platforms"
   },
   {
    "type": "boilerplate",
    "name": "portrait_avatar",
    "id": "boilerplate:ai-media-gen-apps/portrait_avatar",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "portrait_avatar starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/portrait_avatar",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/portrait_avatar"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/portrait_avatar",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/portrait_avatar"
   },
   {
    "type": "boilerplate",
    "name": "video_generation",
    "id": "boilerplate:ai-media-gen-apps/video_generation",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "video_generation starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/video_generation",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/video_generation"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/video_generation",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/video_generation"
   },
   {
    "type": "boilerplate",
    "name": "writing_content",
    "id": "boilerplate:ai-media-gen-apps/writing_content",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "ai-media-gen-apps",
    "description": "writing_content starter",
-   "path": "5DV-Boilerplatez/ai-media-gen-apps/writing_content",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/ai-media-gen-apps/writing_content"
+   "path": "5DV-Misc/boilerplates/ai-media-gen-apps/writing_content",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/writing_content"
   },
   {
    "type": "boilerplate",
    "name": "placeholders",
    "id": "boilerplate:landing-page-templates/placeholders",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "landing-page-templates",
    "description": "Placeholders",
-   "path": "5DV-Boilerplatez/landing-page-templates/placeholders",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/landing-page-templates/placeholders"
+   "path": "5DV-Misc/boilerplates/landing-page-templates/placeholders",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/placeholders"
   },
   {
    "type": "boilerplate",
    "name": "src",
    "id": "boilerplate:landing-page-templates/src",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "landing-page-templates",
    "description": "src starter",
-   "path": "5DV-Boilerplatez/landing-page-templates/src",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/landing-page-templates/src"
+   "path": "5DV-Misc/boilerplates/landing-page-templates/src",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/src"
   },
   {
    "type": "boilerplate",
    "name": "chat-with-tarots",
    "id": "boilerplate:llm-app-tutorials/chat-with-tarots",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "✨ The Magician IA Reader: AI-Powered NLP & Tarot Insights ✨",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/chat-with-tarots",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/chat-with-tarots"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/chat-with-tarots",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat-with-tarots"
   },
   {
    "type": "boilerplate",
    "name": "chat_with_X_tutorials",
    "id": "boilerplate:llm-app-tutorials/chat_with_X_tutorials",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "chat_with_X_tutorials starter",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/chat_with_X_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/chat_with_X_tutorials"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/chat_with_X_tutorials",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat_with_X_tutorials"
   },
   {
    "type": "boilerplate",
    "name": "cursor_ai_experiments",
    "id": "boilerplate:llm-app-tutorials/cursor_ai_experiments",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "cursor_ai_experiments starter",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/cursor_ai_experiments",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/cursor_ai_experiments"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/cursor_ai_experiments",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/cursor_ai_experiments"
   },
   {
    "type": "boilerplate",
    "name": "gpt_oss_critique_improvement_loop",
    "id": "boilerplate:llm-app-tutorials/gpt_oss_critique_improvement_loop",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "🔄 GPT-OSS Advanced Critique & Improvement Loop",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/gpt_oss_critique_improvement_loop",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/gpt_oss_critique_improvement_loop"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/gpt_oss_critique_improvement_loop",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/gpt_oss_critique_improvement_loop"
   },
   {
    "type": "boilerplate",
    "name": "llm_apps_with_memory_tutorials",
    "id": "boilerplate:llm-app-tutorials/llm_apps_with_memory_tutorials",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "llm_apps_with_memory_tutorials starter",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/llm_apps_with_memory_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/llm_apps_with_memory_tutorials"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_apps_with_memory_tutorials",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_apps_with_memory_tutorials"
   },
   {
    "type": "boilerplate",
    "name": "llm_finetuning_tutorials",
    "id": "boilerplate:llm-app-tutorials/llm_finetuning_tutorials",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "llm_finetuning_tutorials starter",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/llm_finetuning_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/llm_finetuning_tutorials"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_finetuning_tutorials",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_finetuning_tutorials"
   },
   {
    "type": "boilerplate",
    "name": "llm_optimization_tools",
    "id": "boilerplate:llm-app-tutorials/llm_optimization_tools",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "🎯 LLM Optimization Tools",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/llm_optimization_tools",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/llm_optimization_tools"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_optimization_tools",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_optimization_tools"
   },
   {
    "type": "boilerplate",
    "name": "multimodal_video_moment_finder",
    "id": "boilerplate:llm-app-tutorials/multimodal_video_moment_finder",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "🎬 Multimodal Video Moment Finder",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/multimodal_video_moment_finder",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/multimodal_video_moment_finder"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/multimodal_video_moment_finder",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/multimodal_video_moment_finder"
   },
   {
    "type": "boilerplate",
    "name": "resume_job_matcher",
    "id": "boilerplate:llm-app-tutorials/resume_job_matcher",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "📄 Resume & Job Matcher",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/resume_job_matcher",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/resume_job_matcher"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/resume_job_matcher",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/resume_job_matcher"
   },
   {
    "type": "boilerplate",
    "name": "thinkpath_chatbot_app",
    "id": "boilerplate:llm-app-tutorials/thinkpath_chatbot_app",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "llm-app-tutorials",
    "description": "ThinkPath Chatbot 🧠",
-   "path": "5DV-Boilerplatez/llm-app-tutorials/thinkpath_chatbot_app",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/llm-app-tutorials/thinkpath_chatbot_app"
+   "path": "5DV-Misc/boilerplates/llm-app-tutorials/thinkpath_chatbot_app",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/thinkpath_chatbot_app"
   },
   {
    "type": "boilerplate",
    "name": "agentic_rag_embedding_gemma",
    "id": "boilerplate:rag_tutorials/agentic_rag_embedding_gemma",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🔥 Agentic RAG with EmbeddingGemma",
-   "path": "5DV-Boilerplatez/rag_tutorials/agentic_rag_embedding_gemma",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/agentic_rag_embedding_gemma"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_embedding_gemma",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_embedding_gemma"
   },
   {
    "type": "boilerplate",
    "name": "agentic_rag_gpt5",
    "id": "boilerplate:rag_tutorials/agentic_rag_gpt5",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🧠 Agentic RAG with GPT-5",
-   "path": "5DV-Boilerplatez/rag_tutorials/agentic_rag_gpt5",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/agentic_rag_gpt5"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_gpt5",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_gpt5"
   },
   {
    "type": "boilerplate",
    "name": "agentic_rag_math_agent",
    "id": "boilerplate:rag_tutorials/agentic_rag_math_agent",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🧠 Math Tutor Agent – Agentic RAG with Feedback Loop",
-   "path": "5DV-Boilerplatez/rag_tutorials/agentic_rag_math_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/agentic_rag_math_agent"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_math_agent",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_math_agent"
   },
   {
    "type": "boilerplate",
    "name": "agentic_rag_with_reasoning",
    "id": "boilerplate:rag_tutorials/agentic_rag_with_reasoning",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🧐 Agentic RAG with Reasoning",
-   "path": "5DV-Boilerplatez/rag_tutorials/agentic_rag_with_reasoning",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/agentic_rag_with_reasoning"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_with_reasoning",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_with_reasoning"
   },
   {
    "type": "boilerplate",
    "name": "ai_blog_search",
    "id": "boilerplate:rag_tutorials/ai_blog_search",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "Agentic RAG with LangGraph: AI Blog Search",
-   "path": "5DV-Boilerplatez/rag_tutorials/ai_blog_search",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/ai_blog_search"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/ai_blog_search",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/ai_blog_search"
   },
   {
    "type": "boilerplate",
    "name": "autonomous_rag",
    "id": "boilerplate:rag_tutorials/autonomous_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🤖 AutoRAG: Autonomous RAG with GPT-4o and Vector Database",
-   "path": "5DV-Boilerplatez/rag_tutorials/autonomous_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/autonomous_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/autonomous_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/autonomous_rag"
   },
   {
    "type": "boilerplate",
    "name": "contextualai_rag_agent",
    "id": "boilerplate:rag_tutorials/contextualai_rag_agent",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "Contextual AI RAG Agent",
-   "path": "5DV-Boilerplatez/rag_tutorials/contextualai_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/contextualai_rag_agent"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/contextualai_rag_agent",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/contextualai_rag_agent"
   },
   {
    "type": "boilerplate",
    "name": "corrective_rag",
    "id": "boilerplate:rag_tutorials/corrective_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🔄 Corrective RAG Agent",
-   "path": "5DV-Boilerplatez/rag_tutorials/corrective_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/corrective_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/corrective_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/corrective_rag"
   },
   {
    "type": "boilerplate",
    "name": "deepseek_local_rag_agent",
    "id": "boilerplate:rag_tutorials/deepseek_local_rag_agent",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🐋 Deepseek Local RAG Reasoning Agent",
-   "path": "5DV-Boilerplatez/rag_tutorials/deepseek_local_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/deepseek_local_rag_agent"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/deepseek_local_rag_agent",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/deepseek_local_rag_agent"
   },
   {
    "type": "boilerplate",
    "name": "gemini_agentic_rag",
    "id": "boilerplate:rag_tutorials/gemini_agentic_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🤔 Agentic RAG with Gemini Flash Thinking",
-   "path": "5DV-Boilerplatez/rag_tutorials/gemini_agentic_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/gemini_agentic_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/gemini_agentic_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/gemini_agentic_rag"
   },
   {
    "type": "boilerplate",
    "name": "hybrid_search_rag",
    "id": "boilerplate:rag_tutorials/hybrid_search_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "👀 RAG App with Hybrid Search",
-   "path": "5DV-Boilerplatez/rag_tutorials/hybrid_search_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/hybrid_search_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/hybrid_search_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/hybrid_search_rag"
   },
   {
    "type": "boilerplate",
    "name": "knowledge_graph_rag_citations",
    "id": "boilerplate:rag_tutorials/knowledge_graph_rag_citations",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🔍 Knowledge Graph RAG with Verifiable Citations",
-   "path": "5DV-Boilerplatez/rag_tutorials/knowledge_graph_rag_citations",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/knowledge_graph_rag_citations"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/knowledge_graph_rag_citations",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/knowledge_graph_rag_citations"
   },
   {
    "type": "boilerplate",
    "name": "llama3.1_local_rag",
    "id": "boilerplate:rag_tutorials/llama3.1_local_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "💻 Local Lllama-3.1 with RAG",
-   "path": "5DV-Boilerplatez/rag_tutorials/llama3.1_local_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/llama3.1_local_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/llama3.1_local_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/llama3.1_local_rag"
   },
   {
    "type": "boilerplate",
    "name": "local_hybrid_search_rag",
    "id": "boilerplate:rag_tutorials/local_hybrid_search_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🖥️ Local RAG App with Hybrid Search",
-   "path": "5DV-Boilerplatez/rag_tutorials/local_hybrid_search_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/local_hybrid_search_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/local_hybrid_search_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_hybrid_search_rag"
   },
   {
    "type": "boilerplate",
    "name": "local_rag_agent",
    "id": "boilerplate:rag_tutorials/local_rag_agent",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🦙 Local RAG Agent with Llama 3.2",
-   "path": "5DV-Boilerplatez/rag_tutorials/local_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/local_rag_agent"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/local_rag_agent",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_rag_agent"
   },
   {
    "type": "boilerplate",
    "name": "multimodal_agentic_rag",
    "id": "boilerplate:rag_tutorials/multimodal_agentic_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "Multimodal Agentic RAG",
-   "path": "5DV-Boilerplatez/rag_tutorials/multimodal_agentic_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/multimodal_agentic_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/multimodal_agentic_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/multimodal_agentic_rag"
   },
   {
    "type": "boilerplate",
    "name": "qwen_local_rag",
    "id": "boilerplate:rag_tutorials/qwen_local_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🐋 Qwen 3 Local RAG Reasoning Agent",
-   "path": "5DV-Boilerplatez/rag_tutorials/qwen_local_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/qwen_local_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/qwen_local_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/qwen_local_rag"
   },
   {
    "type": "boilerplate",
    "name": "rag-as-a-service",
    "id": "boilerplate:rag_tutorials/rag-as-a-service",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "🖇️ RAG-as-a-Service with Claude 3.5 Sonnet",
-   "path": "5DV-Boilerplatez/rag_tutorials/rag-as-a-service",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/rag-as-a-service"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/rag-as-a-service",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag-as-a-service"
   },
   {
    "type": "boilerplate",
    "name": "rag_agent_cohere",
    "id": "boilerplate:rag_tutorials/rag_agent_cohere",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "RAG Agent with Cohere ⌘R",
-   "path": "5DV-Boilerplatez/rag_tutorials/rag_agent_cohere",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/rag_agent_cohere"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/rag_agent_cohere",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_agent_cohere"
   },
   {
    "type": "boilerplate",
    "name": "rag_chain",
    "id": "boilerplate:rag_tutorials/rag_chain",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "PharmaQuery",
-   "path": "5DV-Boilerplatez/rag_tutorials/rag_chain",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/rag_chain"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/rag_chain",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_chain"
   },
   {
    "type": "boilerplate",
    "name": "rag_database_routing",
    "id": "boilerplate:rag_tutorials/rag_database_routing",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "📠 RAG Agent with Database Routing",
-   "path": "5DV-Boilerplatez/rag_tutorials/rag_database_routing",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/rag_database_routing"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/rag_database_routing",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_database_routing"
   },
   {
    "type": "boilerplate",
    "name": "rag_failure_diagnostics_clinic",
    "id": "boilerplate:rag_tutorials/rag_failure_diagnostics_clinic",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "RAG Failure Diagnostics Clinic",
-   "path": "5DV-Boilerplatez/rag_tutorials/rag_failure_diagnostics_clinic",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/rag_failure_diagnostics_clinic"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/rag_failure_diagnostics_clinic",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_failure_diagnostics_clinic"
   },
   {
    "type": "boilerplate",
    "name": "vision_rag",
    "id": "boilerplate:rag_tutorials/vision_rag",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "rag_tutorials",
    "description": "Vision RAG with Cohere Embed-4 🖼️",
-   "path": "5DV-Boilerplatez/rag_tutorials/vision_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/rag_tutorials/vision_rag"
+   "path": "5DV-Misc/boilerplates/rag_tutorials/vision_rag",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/vision_rag"
   },
   {
    "type": "boilerplate",
    "name": "google_adk_crash_course",
    "id": "boilerplate:sdk-crash-courses/google_adk_crash_course",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "sdk-crash-courses",
    "description": "🚀 Google ADK Crash Course",
-   "path": "5DV-Boilerplatez/sdk-crash-courses/google_adk_crash_course",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/sdk-crash-courses/google_adk_crash_course"
+   "path": "5DV-Misc/boilerplates/sdk-crash-courses/google_adk_crash_course",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/google_adk_crash_course"
   },
   {
    "type": "boilerplate",
    "name": "openai_sdk_crash_course",
    "id": "boilerplate:sdk-crash-courses/openai_sdk_crash_course",
-   "bucket": "5DV-Boilerplatez",
+   "bucket": "5DV-Misc",
    "vocation": null,
    "occupation": "sdk-crash-courses",
    "description": "🚀 OpenAI Agents SDK Crash Course",
-   "path": "5DV-Boilerplatez/sdk-crash-courses/openai_sdk_crash_course",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Boilerplatez/sdk-crash-courses/openai_sdk_crash_course"
+   "path": "5DV-Misc/boilerplates/sdk-crash-courses/openai_sdk_crash_course",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/openai_sdk_crash_course"
   },
   {
    "type": "command",
@@ -11502,17 +11503,6 @@
   },
   {
    "type": "command",
-   "name": "secrets-scan",
-   "id": "command:5DV-Commandz/security-compliance/application-security/secrets-scan.md",
-   "bucket": "5DV-Commandz",
-   "vocation": null,
-   "occupation": null,
-   "description": "Scan the codebase for leaked secrets, API keys, tokens, and credentials.",
-   "path": "5DV-Commandz/security-compliance/application-security/secrets-scan.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Commandz/security-compliance/application-security/secrets-scan.md"
-  },
-  {
-   "type": "command",
    "name": "security-check",
    "id": "command:5DV-Commandz/security-compliance/application-security/security-check.md",
    "bucket": "5DV-Commandz",
@@ -13105,6 +13095,72 @@
    "description": "",
    "path": "5DV-MCPz/business-operations/workflow-automation/workflow-automation.json",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/workflow-automation/workflow-automation.json"
+  },
+  {
+   "type": "misc",
+   "name": "lib",
+   "id": "misc:lib",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "lib (misc, non-agentic)",
+   "path": "5DV-Misc/lib",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/lib"
+  },
+  {
+   "type": "misc",
+   "name": "methods",
+   "id": "misc:methods",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "methods (misc, non-agentic)",
+   "path": "5DV-Misc/methods",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/methods"
+  },
+  {
+   "type": "misc",
+   "name": "nemoclaw-presets",
+   "id": "misc:nemoclaw-presets",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "<a href=\"https://github.com/NVIDIA/NemoClaw\">",
+   "path": "5DV-Misc/nemoclaw-presets",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/nemoclaw-presets"
+  },
+  {
+   "type": "misc",
+   "name": "pluginz-skrills",
+   "id": "misc:pluginz-skrills",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "5DV-Pluginz",
+   "path": "5DV-Misc/pluginz-skrills",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/pluginz-skrills"
+  },
+  {
+   "type": "misc",
+   "name": "sbugskills",
+   "id": "misc:sbugskills",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "BugSkills",
+   "path": "5DV-Misc/sbugskills",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/sbugskills"
+  },
+  {
+   "type": "misc",
+   "name": "self-improving-agent-skills",
+   "id": "misc:self-improving-agent-skills",
+   "bucket": "5DV-Misc",
+   "vocation": null,
+   "occupation": null,
+   "description": "Self-Improving Agent Skills",
+   "path": "5DV-Misc/self-improving-agent-skills",
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/self-improving-agent-skills"
   },
   {
    "type": "prompt",
@@ -19554,17 +19610,6 @@
   },
   {
    "type": "skill",
-   "name": "build",
-   "id": "skill:ai-engineering/agent-development/build",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "agent-development",
-   "description": "build",
-   "path": "5DV-Skillz/ai-engineering/agent-development/build",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/build/SKILL.md"
-  },
-  {
-   "type": "skill",
    "name": "building-native-ui",
    "id": "skill:ai-engineering/agent-development/building-native-ui",
    "bucket": "5DV-Skillz",
@@ -19694,17 +19739,6 @@
    "description": ">",
    "path": "5DV-Skillz/ai-engineering/agent-development/clarity-gate",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/clarity-gate/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "claude_bridge",
-   "id": "skill:ai-engineering/agent-development/claude_bridge",
-   "bucket": "5DV-Skillz",
-   "vocation": "ai-engineering",
-   "occupation": "agent-development",
-   "description": "🛠 Claude Bridge Skill (v2.0)",
-   "path": "5DV-Skillz/ai-engineering/agent-development/claude_bridge",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/ai-engineering/agent-development/claude_bridge/SKILL.md"
   },
   {
    "type": "skill",
@@ -53981,17 +54015,6 @@
    "description": "Local Scanpy pipeline for single-cell RNA-seq QC, clustering, marker discovery, and optional two-group differential expression from raw-count .h5ad.",
    "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/scrna-orchestrator",
    "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/scrna-orchestrator/SKILL.md"
-  },
-  {
-   "type": "skill",
-   "name": "secrets-management",
-   "id": "skill:cloud-infrastructure/devops-cicd/secrets-management",
-   "bucket": "5DV-Skillz",
-   "vocation": "cloud-infrastructure",
-   "occupation": "devops-cicd",
-   "description": "Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools.",
-   "path": "5DV-Skillz/cloud-infrastructure/devops-cicd/secrets-management",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Skillz/cloud-infrastructure/devops-cicd/secrets-management/SKILL.md"
   },
   {
    "type": "skill",

@@ -124,7 +124,8 @@ def walk_raw():
                     path=rel(fp), raw=f"{RAW}/{rel(fp)}")
 
 def walk_boilerplate():
-    base=os.path.join(ROOT,"5DV-Boilerplatez")
+    # 2026-07-12: boilerplates folded into 5DV-Misc/boilerplates/ (non-agentic catch-all consolidation).
+    base=os.path.join(ROOT,"5DV-Misc","boilerplates")
     if not os.path.isdir(base): return
     for group in sorted(os.listdir(base)):
         gp=os.path.join(base,group)
@@ -134,11 +135,27 @@ def walk_boilerplate():
             if os.path.isdir(pp):
                 readme=next((os.path.join(pp,x) for x in ("README.md","readme.md") if os.path.isfile(os.path.join(pp,x))),"")
                 add(type="boilerplate", name=proj, id=f"boilerplate:{group}/{proj}",
-                    bucket="5DV-Boilerplatez", vocation=None, occupation=group,
+                    bucket="5DV-Misc", vocation=None, occupation=group,
                     description=clip(first_prose(readme)) if readme else f"{proj} starter",
                     path=rel(pp), raw=f"{RAW}/{rel(pp)}")
 
-for fn in (walk_skillz, walk_agentz, walk_rulez, walk_raw, walk_boilerplate):
+def walk_misc():
+    # Top-level items in 5DV-Misc that aren't the boilerplates subfolder (its own walker) or README.
+    # These are standalone runnable tools/apps/libraries — non-agentic by definition of this bucket.
+    base=os.path.join(ROOT,"5DV-Misc")
+    if not os.path.isdir(base): return
+    skip={"README.md","boilerplates"}
+    for item in sorted(os.listdir(base)):
+        if item in skip: continue
+        ip=os.path.join(base,item)
+        if not os.path.isdir(ip): continue
+        readme=next((os.path.join(ip,x) for x in ("README.md","readme.md","_ORIGIN_README.md") if os.path.isfile(os.path.join(ip,x))),"")
+        add(type="misc", name=item, id=f"misc:{item}",
+            bucket="5DV-Misc", vocation=None, occupation=None,
+            description=clip(first_prose(readme)) if readme else f"{item} (misc, non-agentic)",
+            path=rel(ip), raw=f"{RAW}/{rel(ip)}")
+
+for fn in (walk_skillz, walk_agentz, walk_rulez, walk_raw, walk_boilerplate, walk_misc):
     fn()
 
 components.sort(key=lambda c:(c["type"], c.get("vocation") or "", c.get("occupation") or "", c["name"].lower()))
