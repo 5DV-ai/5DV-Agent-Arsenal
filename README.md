@@ -11,6 +11,7 @@ Not a curated "best-of" list. A **breadth-first warehouse**: mined from third-pa
 [![Vocations](https://img.shields.io/badge/vocations-8-informational)](_5DV-ORGANIZATION-STANDARD.md)
 [![Structure](https://img.shields.io/badge/structure-3--level%20taxonomy-lightgrey)](_5DV-ORGANIZATION-STANDARD.md)
 [![PRs](https://img.shields.io/badge/PRs-intake--guard%20enforced-green)](.github/workflows/intake-guard.yml)
+[![License](https://img.shields.io/badge/license-MIT%20(5DV%20tooling%20only)-yellow)](LICENSE)
 
 </div>
 
@@ -133,9 +134,11 @@ into the tree by the maintainers. Full rules in [`CONTRIBUTING.md`](CONTRIBUTING
 
 ## License
 
-No repository-level license is set. Components mined from third-party sources remain under their
-original licenses until individually vetted and re-documented — check a component's own folder before
-reusing it outside this warehouse.
+The repo-level [`LICENSE`](LICENSE) (MIT) covers 5DV's own original material: the taxonomy, the
+`_catalog/` tooling, and the doctrine docs. It does **not** relicense the ~7,500 third-party components
+mined into the tree — each of those remains under whatever license its source repo declared, MIT or
+otherwise, until it's individually vetted and re-documented. Check a component's own folder (and its
+original source, linked via the catalog's `raw` field) before reusing it outside this warehouse.
 
 ---
 
