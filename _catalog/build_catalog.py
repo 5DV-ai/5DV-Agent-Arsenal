@@ -110,16 +110,23 @@ RAW_BUCKETS={"5DV-Commandz":("command",(".md",".toml")),
              "5DV-MCPz":("mcp",(".json",".md",".js",".ts")),
              "5DV-Promptz":("prompt",(".md",".txt"))}
 def walk_raw():
+    # Fixed 2026-07-12: this used to hardcode vocation=None/occupation=None for every item even
+    # when the bucket has real vocation/occupation subfolders on disk (Commandz/Hookz/MCPz/Promptz
+    # all do) - a declared-but-unwired gap between the docs' claim and the actual catalog data.
     for bucket,(typ,exts) in RAW_BUCKETS.items():
         base=os.path.join(ROOT,bucket)
         if not os.path.isdir(base): continue
         for dp,dn,fn in os.walk(base):
             if os.sep+"_meta" in dp: continue
+            relpath=os.path.relpath(dp,base)
+            parts=[] if relpath=="." else relpath.split(os.sep)
+            voc=parts[0] if len(parts)>=1 and parts[0] in VOCS else None
+            occ=parts[1] if len(parts)>=2 else None
             for f in sorted(fn):
                 if f=="README.md" or not f.endswith(exts): continue
                 fp=os.path.join(dp,f)
                 add(type=typ, name=re.sub(r"\.[^.]+$","",f), id=f"{typ}:{rel(fp)}",
-                    bucket=bucket, vocation=None, occupation=None,
+                    bucket=bucket, vocation=voc, occupation=occ,
                     description=clip(first_prose(fp)) if f.endswith(".md") else "",
                     path=rel(fp), raw=f"{RAW}/{rel(fp)}")
 
@@ -139,6 +146,70 @@ def walk_boilerplate():
                     description=clip(first_prose(readme)) if readme else f"{proj} starter",
                     path=rel(pp), raw=f"{RAW}/{rel(pp)}")
 
+def walk_toolz():
+    base=os.path.join(ROOT,"5DV-Toolz")
+    for voc in VOCS:
+        vp=os.path.join(base,voc)
+        if not os.path.isdir(vp): continue
+        for occ in sorted(os.listdir(vp)):
+            op=os.path.join(vp,occ)
+            if not os.path.isdir(op): continue
+            for item in sorted(os.listdir(op)):
+                ip=os.path.join(op,item)
+                if item=="README.md": continue
+                if os.path.isdir(ip):
+                    readme=next((os.path.join(ip,x) for x in ("README.md","readme.md") if os.path.isfile(os.path.join(ip,x))),"")
+                    add(type="tool-schema", name=item, id=f"tool-schema:{voc}/{occ}/{item}",
+                        bucket="5DV-Toolz", vocation=voc, occupation=occ,
+                        description=clip(first_prose(readme)) if readme else f"{item} tool contract",
+                        path=rel(ip), raw=f"{RAW}/{rel(ip)}")
+
+def walk_workflowz():
+    base=os.path.join(ROOT,"5DV-Workflowz")
+    for voc in VOCS:
+        vp=os.path.join(base,voc)
+        if not os.path.isdir(vp): continue
+        for occ in sorted(os.listdir(vp)):
+            op=os.path.join(vp,occ)
+            if not os.path.isdir(op): continue
+            for item in sorted(os.listdir(op)):
+                ip=os.path.join(op,item)
+                if item=="README.md": continue
+                if os.path.isdir(ip):
+                    readme=next((os.path.join(ip,x) for x in ("README.md","readme.md") if os.path.isfile(os.path.join(ip,x))),"")
+                    add(type="workflow", name=item, id=f"workflow:{voc}/{occ}/{item}",
+                        bucket="5DV-Workflowz", vocation=voc, occupation=occ,
+                        description=clip(first_prose(readme)) if readme else f"{item} workflow",
+                        path=rel(ip), raw=f"{RAW}/{rel(ip)}")
+
+# ---- capability-type buckets (flat-by-subcategory, NOT the vocation/occupation tree) ----
+# These 5 concepts don't map to professional vocations - they map to a capability TYPE
+# (e.g. "secret-scanning", "pii-redaction"). See each bucket's own README for the full
+# subcategory taxonomy and population guidance.
+CAPABILITY_BUCKETS={"5DV-Guardrailz":"guardrail","5DV-Evalz":"eval","5DV-Memoryz":"memory-schema",
+                     "5DV-Identityz":"identity-kit","5DV-Circuitz":"circuit-breaker"}
+def walk_capability_buckets():
+    for bucket,typ in CAPABILITY_BUCKETS.items():
+        base=os.path.join(ROOT,bucket)
+        if not os.path.isdir(base): continue
+        for subcat in sorted(os.listdir(base)):
+            sp=os.path.join(base,subcat)
+            if subcat=="README.md" or not os.path.isdir(sp): continue
+            for item in sorted(os.listdir(sp)):
+                ip=os.path.join(sp,item)
+                if item=="README.md": continue
+                if os.path.isdir(ip):
+                    readme=next((os.path.join(ip,x) for x in ("README.md","readme.md") if os.path.isfile(os.path.join(ip,x))),"")
+                    add(type=typ, name=item, id=f"{typ}:{subcat}/{item}",
+                        bucket=bucket, vocation=None, occupation=subcat,
+                        description=clip(first_prose(readme)) if readme else f"{item} ({typ})",
+                        path=rel(ip), raw=f"{RAW}/{rel(ip)}")
+                elif ip.endswith((".md",".json",".yaml",".yml",".py",".js",".ts")):
+                    add(type=typ, name=re.sub(r"\.[^.]+$","",item), id=f"{typ}:{subcat}/{item}",
+                        bucket=bucket, vocation=None, occupation=subcat,
+                        description=clip(first_prose(ip)) if ip.endswith(".md") else "",
+                        path=rel(ip), raw=f"{RAW}/{rel(ip)}")
+
 def walk_misc():
     # Top-level items in 5DV-Misc that aren't the boilerplates subfolder (its own walker) or README.
     # These are standalone runnable tools/apps/libraries — non-agentic by definition of this bucket.
@@ -155,7 +226,7 @@ def walk_misc():
             description=clip(first_prose(readme)) if readme else f"{item} (misc, non-agentic)",
             path=rel(ip), raw=f"{RAW}/{rel(ip)}")
 
-for fn in (walk_skillz, walk_agentz, walk_rulez, walk_raw, walk_boilerplate, walk_misc):
+for fn in (walk_skillz, walk_agentz, walk_rulez, walk_raw, walk_boilerplate, walk_misc, walk_toolz, walk_workflowz, walk_capability_buckets):
     fn()
 
 components.sort(key=lambda c:(c["type"], c.get("vocation") or "", c.get("occupation") or "", c["name"].lower()))

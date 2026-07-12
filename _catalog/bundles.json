@@ -1,7 +1,7 @@
 {
  "schema": "5dv-bundles/1",
  "raw_base": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main",
- "total_bundles": 155,
+ "total_bundles": 210,
  "bundles": [
   {
    "bucket": "5DV-Agentz",
@@ -1128,6 +1128,892 @@
    "ids": [
     "agent:software-engineering/web3-blockchain/blockchain-developer--voltagent",
     "agent:software-engineering/web3-blockchain/blockchain-developer"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "count": 6,
+   "ids": [
+    "command:5DV-Commandz/ai-engineering/agent-development/add-model.md",
+    "command:5DV-Commandz/ai-engineering/agent-development/add-tool.md",
+    "command:5DV-Commandz/ai-engineering/agent-development/compare-models.md",
+    "command:5DV-Commandz/ai-engineering/agent-development/compare-tools.md",
+    "command:5DV-Commandz/ai-engineering/agent-development/create-server.md",
+    "command:5DV-Commandz/ai-engineering/agent-development/evaluate-model.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "ai-engineering",
+   "occupation": "context-memory",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/ai-engineering/context-memory/memory-bank.md",
+    "command:5DV-Commandz/ai-engineering/context-memory/profile-memory.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "ai-engineering",
+   "occupation": "evals-observability",
+   "count": 7,
+   "ids": [
+    "command:5DV-Commandz/ai-engineering/evals-observability/benchmark.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/benchmark--from-CCT-plugins.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/cost-report.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/learn-eval.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/report.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/report-cost.md",
+    "command:5DV-Commandz/ai-engineering/evals-observability/track-cost.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "ai-engineering",
+   "occupation": "prompt-engineering",
+   "count": 3,
+   "ids": [
+    "command:5DV-Commandz/ai-engineering/prompt-engineering/analyze-prompt.md",
+    "command:5DV-Commandz/ai-engineering/prompt-engineering/improve-prompt.md",
+    "command:5DV-Commandz/ai-engineering/prompt-engineering/optimize-prompt.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "ai-engineering",
+   "occupation": "skill-authoring",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/ai-engineering/skill-authoring/skill-create.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "business-operations",
+   "occupation": "finance-trading",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/business-operations/finance-trading/model-route.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "business-operations",
+   "occupation": "industry-solutions",
+   "count": 4,
+   "ids": [
+    "command:5DV-Commandz/business-operations/industry-solutions/create-contract.md",
+    "command:5DV-Commandz/business-operations/industry-solutions/health-check.md",
+    "command:5DV-Commandz/business-operations/industry-solutions/skill-health.md",
+    "command:5DV-Commandz/business-operations/industry-solutions/verify-contract.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "business-operations",
+   "occupation": "marketing-content",
+   "count": 3,
+   "ids": [
+    "command:5DV-Commandz/business-operations/marketing-content/add-page.md",
+    "command:5DV-Commandz/business-operations/marketing-content/marketing-campaign.md",
+    "command:5DV-Commandz/business-operations/marketing-content/social-media.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "business-operations",
+   "occupation": "workflow-automation",
+   "count": 6,
+   "ids": [
+    "command:5DV-Commandz/business-operations/workflow-automation/create-workflow.md",
+    "command:5DV-Commandz/business-operations/workflow-automation/make-builder.md",
+    "command:5DV-Commandz/business-operations/workflow-automation/n8n-builder.md",
+    "command:5DV-Commandz/business-operations/workflow-automation/roi.md",
+    "command:5DV-Commandz/business-operations/workflow-automation/sow.md",
+    "command:5DV-Commandz/business-operations/workflow-automation/zap.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "aws",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/cloud-infrastructure/aws/configure-s3.md",
+    "command:5DV-Commandz/cloud-infrastructure/aws/setup-lambda.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "count": 21,
+   "ids": [
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/audit-infra.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/build-image.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/ci-pipeline.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/ci-pipeline--from-CCT-plugins.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/configure-blob.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/configure-gcs.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/create-cron.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/deploy.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/diff-env.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/dockerfile.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/dockerfile--from-CCT-plugins.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/env-setup.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/env-validate.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/fix-pipeline.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/optimize-dockerfile.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/setup-functions.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/setup-monitoring.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/setup-pm.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/sync-env.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/update-infra.md",
+    "command:5DV-Commandz/cloud-infrastructure/devops-cicd/validate-schedule.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "gcp",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/cloud-infrastructure/gcp/setup-cloud-run.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "observability-sre",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/cloud-infrastructure/observability-sre/monitor.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "count": 6,
+   "ids": [
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/create-module.md",
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/debug-pod.md",
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/generate-manifest.md",
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/k8s-manifest.md",
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/k8s-manifest--from-CCT-plugins.md",
+    "command:5DV-Commandz/cloud-infrastructure/platform-engineering/plan-apply.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "creative-media",
+   "occupation": "design-ux",
+   "count": 3,
+   "ids": [
+    "command:5DV-Commandz/creative-media/design-ux/design-review.md",
+    "command:5DV-Commandz/creative-media/design-ux/implement-design.md",
+    "command:5DV-Commandz/creative-media/design-ux/style.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "data-analytics",
+   "occupation": "analytics-bi",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/data-analytics/analytics-bi/create-dashboard.md",
+    "command:5DV-Commandz/data-analytics/analytics-bi/dashboard.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "data-analytics",
+   "occupation": "data-engineering",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/data-analytics/data-engineering/generate-embeddings.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "data-analytics",
+   "occupation": "database-migration",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/data-analytics/database-migration/create-migration.md",
+    "command:5DV-Commandz/data-analytics/database-migration/rollback.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "data-analytics",
+   "occupation": "databases",
+   "count": 8,
+   "ids": [
+    "command:5DV-Commandz/data-analytics/databases/code-migrate.md",
+    "command:5DV-Commandz/data-analytics/databases/create-retriever.md",
+    "command:5DV-Commandz/data-analytics/databases/db-migrate.md",
+    "command:5DV-Commandz/data-analytics/databases/design-schema.md",
+    "command:5DV-Commandz/data-analytics/databases/generate-seeds.md",
+    "command:5DV-Commandz/data-analytics/databases/migrate.md",
+    "command:5DV-Commandz/data-analytics/databases/optimize-query.md",
+    "command:5DV-Commandz/data-analytics/databases/seed-db.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "productivity-knowledge",
+   "occupation": "diagrams-visuals",
+   "count": 5,
+   "ids": [
+    "command:5DV-Commandz/productivity-knowledge/diagrams-visuals/create-chart.md",
+    "command:5DV-Commandz/productivity-knowledge/diagrams-visuals/diagram.md",
+    "command:5DV-Commandz/productivity-knowledge/diagrams-visuals/diagram--from-CCT-plugins.md",
+    "command:5DV-Commandz/productivity-knowledge/diagrams-visuals/generate-erd.md",
+    "command:5DV-Commandz/productivity-knowledge/diagrams-visuals/upgrade-chart.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "productivity-knowledge",
+   "occupation": "documentation",
+   "count": 28,
+   "ids": [
+    "command:5DV-Commandz/productivity-knowledge/documentation/adr.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/annotate.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/api-docs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/api-docs--from-CCT-plugins.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/changelog.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/changelog--from-CCT-plugins.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/create-guide.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/doc-gen.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/document-all.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/ecc-guide.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/fetch-docs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-api-ref.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-changelog.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-docs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-notice.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-readme.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/generate-spec.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/index-docs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/list-adrs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/update-codemap.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/update-codemaps.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/update-docs.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/update-readme.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/validate-spec.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/write-adr.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/write-changelog.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/write-post.md",
+    "command:5DV-Commandz/productivity-knowledge/documentation/write-proposal.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/productivity-knowledge/knowledge-research/multi-workflow.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "productivity-knowledge",
+   "occupation": "personal-productivity",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/productivity-knowledge/personal-productivity/evaluate.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "productivity-knowledge",
+   "occupation": "project-management",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/productivity-knowledge/project-management/plan-sprint.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "security-compliance",
+   "occupation": "application-security",
+   "count": 10,
+   "ids": [
+    "command:5DV-Commandz/security-compliance/application-security/audit-deps.md",
+    "command:5DV-Commandz/security-compliance/application-security/check-licenses.md",
+    "command:5DV-Commandz/security-compliance/application-security/csp.md",
+    "command:5DV-Commandz/security-compliance/application-security/dependency-audit.md",
+    "command:5DV-Commandz/security-compliance/application-security/find-leaks.md",
+    "command:5DV-Commandz/security-compliance/application-security/fix-vulnerability.md",
+    "command:5DV-Commandz/security-compliance/application-security/hardening.md",
+    "command:5DV-Commandz/security-compliance/application-security/security-check.md",
+    "command:5DV-Commandz/security-compliance/application-security/security-scan.md",
+    "command:5DV-Commandz/security-compliance/application-security/security-scan--from-CCT-plugins.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "security-compliance",
+   "occupation": "compliance-privacy",
+   "count": 4,
+   "ids": [
+    "command:5DV-Commandz/security-compliance/compliance-privacy/anonymize.md",
+    "command:5DV-Commandz/security-compliance/compliance-privacy/audit-pii.md",
+    "command:5DV-Commandz/security-compliance/compliance-privacy/check-gdpr.md",
+    "command:5DV-Commandz/security-compliance/compliance-privacy/check-soc2.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "api-development",
+   "count": 4,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/api-development/add-endpoint.md",
+    "command:5DV-Commandz/software-engineering/api-development/fastapi-review.md",
+    "command:5DV-Commandz/software-engineering/api-development/generate-openapi.md",
+    "command:5DV-Commandz/software-engineering/api-development/jira.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "api-integration",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/api-integration/epic-sync.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "architecture-design",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/architecture-design/architect.md",
+    "command:5DV-Commandz/software-engineering/architecture-design/design-api.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "backend-api",
+   "count": 2,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/backend-api/design-service.md",
+    "command:5DV-Commandz/software-engineering/backend-api/multi-backend.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "code-quality",
+   "count": 15,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/code-quality/analyze-complexity.md",
+    "command:5DV-Commandz/software-engineering/code-quality/code-review.md",
+    "command:5DV-Commandz/software-engineering/code-quality/cpp-review.md",
+    "command:5DV-Commandz/software-engineering/code-quality/dead-code.md",
+    "command:5DV-Commandz/software-engineering/code-quality/extract-fn.md",
+    "command:5DV-Commandz/software-engineering/code-quality/find-dead-code.md",
+    "command:5DV-Commandz/software-engineering/code-quality/mutate.md",
+    "command:5DV-Commandz/software-engineering/code-quality/refactor.md",
+    "command:5DV-Commandz/software-engineering/code-quality/refactor-clean.md",
+    "command:5DV-Commandz/software-engineering/code-quality/remove-dead-code.md",
+    "command:5DV-Commandz/software-engineering/code-quality/review.md",
+    "command:5DV-Commandz/software-engineering/code-quality/simplify.md",
+    "command:5DV-Commandz/software-engineering/code-quality/simplify--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/code-quality/simplify-fn.md",
+    "command:5DV-Commandz/software-engineering/code-quality/suggest-improvements.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "desktop-tooling",
+   "count": 1,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/desktop-tooling/scaffold-desktop.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "dev-workflow",
+   "count": 126,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/dev-workflow/add-feature.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/add-types.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/affected.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/amend.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/analyze-screenshot.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/analyze-workflow.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/approve-pr.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/aside.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/audit.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/auto-update.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/automate.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/bisect.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/build-fix.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/bump-version.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/checkpoint.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/checkpoint--from-CCT-10.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/cleanup.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/commit.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/commit--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/commit-push.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/compare.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/compare--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/complete.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/create-demo.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/create-issue.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/create-thread.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/create-ticket.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/debug.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/discovery.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/discuss.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-claim.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-decompose.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-publish.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-review.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-unblock.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/epic-validate.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/estimate.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/evolve.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/explain.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/explain-plan.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/explore.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/extract.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/extract-text.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/feature-dev.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/fix-comments.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/fix-issue.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/fix-issue--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/fix-issues.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/flow-release.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/flow-start.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/gan-build.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/generate-report.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/harness-audit.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/hookify.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/hookify-configure.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/hookify-help.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/hookify-list.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/implement.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/instinct-export.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/instinct-import.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/instinct-status.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/launch-checklist.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/learn.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/loop-start.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/loop-status.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/map.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/multi-execute.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/multi-plan.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/onboard.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/orch-change-feature.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/orch-refine-code.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/orchestrate.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/organize.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/plan.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/plan--from-CCT-10.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/plan--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/plan-prd.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/pr.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/pr-create.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/pr-review.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prioritize.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/project-init.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/projects.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/promote.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prototype.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prp-commit.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prp-implement.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prp-plan.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prp-pr.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prp-prd.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/prune.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/quality-gate.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/rebase.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/release.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/release--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/rename.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/report.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/resume-session.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/review.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/review-pr.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/review-pr--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/run-audit.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/run-audit--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/santa-loop.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/save-session.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/scaffold.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/search-similar.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/send-update.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/sessions.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/ship.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/shipwright-build.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/shipwright-enhance.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/shipwright-projects.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/shipwright-stacks.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/sync-versions.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/think.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/trace.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/track.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/triage-issues.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/update-deps.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/update-status.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/verify.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/worktree.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/worktree-clean.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/worktree-create.md",
+    "command:5DV-Commandz/software-engineering/dev-workflow/wrap-up.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "count": 23,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/frontend-web/a11y-scan.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/add-breakpoints.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/add-viewmodel.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/aria-fix.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/check-contrast.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/consolidate.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/create-component.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/create-screen.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/create-view.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/create-widget.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/find-unused-css.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/fix-aria.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/gan-design.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/mockup.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/multi-frontend.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/platform-channel.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/pm2.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/react-build.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/react-review.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/react-test.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/scaffold-app.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/suggest-colors.md",
+    "command:5DV-Commandz/software-engineering/frontend-web/vue-review.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "languages",
+   "count": 11,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/languages/build-regex.md",
+    "command:5DV-Commandz/software-engineering/languages/cpp-build.md",
+    "command:5DV-Commandz/software-engineering/languages/go-build.md",
+    "command:5DV-Commandz/software-engineering/languages/go-review.md",
+    "command:5DV-Commandz/software-engineering/languages/migrate-file.md",
+    "command:5DV-Commandz/software-engineering/languages/native-module.md",
+    "command:5DV-Commandz/software-engineering/languages/python-review.md",
+    "command:5DV-Commandz/software-engineering/languages/refactor-py.md",
+    "command:5DV-Commandz/software-engineering/languages/rust-build.md",
+    "command:5DV-Commandz/software-engineering/languages/rust-review.md",
+    "command:5DV-Commandz/software-engineering/languages/type-hints.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "count": 8,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/mobile/create-activity.md",
+    "command:5DV-Commandz/software-engineering/mobile/flutter-build.md",
+    "command:5DV-Commandz/software-engineering/mobile/flutter-review.md",
+    "command:5DV-Commandz/software-engineering/mobile/flutter-test.md",
+    "command:5DV-Commandz/software-engineering/mobile/gradle-build.md",
+    "command:5DV-Commandz/software-engineering/mobile/kotlin-build.md",
+    "command:5DV-Commandz/software-engineering/mobile/kotlin-review.md",
+    "command:5DV-Commandz/software-engineering/mobile/kotlin-test.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "performance",
+   "count": 9,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/performance/add-index.md",
+    "command:5DV-Commandz/software-engineering/performance/analyze-bundle.md",
+    "command:5DV-Commandz/software-engineering/performance/analyze-query.md",
+    "command:5DV-Commandz/software-engineering/performance/optimize.md",
+    "command:5DV-Commandz/software-engineering/performance/optimize-perf.md",
+    "command:5DV-Commandz/software-engineering/performance/optimize-size.md",
+    "command:5DV-Commandz/software-engineering/performance/profile.md",
+    "command:5DV-Commandz/software-engineering/performance/profile-api.md",
+    "command:5DV-Commandz/software-engineering/performance/tree-shake.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Commandz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "count": 31,
+   "ids": [
+    "command:5DV-Commandz/software-engineering/testing-qa/analyze-ci-failure.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/analyze-failures.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/capture-baseline.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/cpp-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/debug.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/e2e.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/generate-data.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/generate-report.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/generate-tests.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/go-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/integration-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/integration-test--from-CCT-plugins.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/load-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/orch-add-feature.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/orch-build-mvp.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/orch-fix-defect.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/record-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/run-e2e.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/run-load-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/rust-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/snapshot-test.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/tdd.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-coverage.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-coverage--from-CCT-10.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-endpoint.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-fix.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-prompt.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-regex.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-responsive.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/test-sr.md",
+    "command:5DV-Commandz/software-engineering/testing-qa/unit-test.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Hookz",
+   "vocation": "ai-engineering",
+   "occupation": "agent-development",
+   "count": 2,
+   "ids": [
+    "hook:5DV-Hookz/ai-engineering/agent-development/subagent-start.js",
+    "hook:5DV-Hookz/ai-engineering/agent-development/subagent-stop.js"
+   ]
+  },
+  {
+   "bucket": "5DV-Hookz",
+   "vocation": "ai-engineering",
+   "occupation": "claude-code",
+   "count": 53,
+   "ids": [
+    "hook:5DV-Hookz/ai-engineering/claude-code/adapter.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/after-file-edit.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/before-read-file.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/block-dev-server.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/block-md-creation.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/bundle-check.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/commit-guard.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/context-loader.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/eco.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/honey-session.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/honey-state.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/learning-log.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/lint-fix.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/logcompress.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/notification-log.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/post-edit-check.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/pre-compact.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/pre-push-check.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/precompress.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/prompt-check.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
+    "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/secret-scanner--ai-engineering.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/session-end.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/session-start.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/smart-approve.py",
+    "hook:5DV-Hookz/ai-engineering/claude-code/statusline.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/stop.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/stop-check.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/suggest-compact.js",
+    "hook:5DV-Hookz/ai-engineering/claude-code/type-check.js"
+   ]
+  },
+  {
+   "bucket": "5DV-Hookz",
+   "vocation": "ai-engineering",
+   "occupation": "mcp-development",
+   "count": 2,
+   "ids": [
+    "hook:5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js",
+    "hook:5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js"
+   ]
+  },
+  {
+   "bucket": "5DV-Hookz",
+   "vocation": "software-engineering",
+   "occupation": "desktop-tooling",
+   "count": 1,
+   "ids": [
+    "hook:5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js"
+   ]
+  },
+  {
+   "bucket": "5DV-Hookz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "count": 3,
+   "ids": [
+    "hook:5DV-Hookz/software-engineering/testing-qa/auto-test.js",
+    "hook:5DV-Hookz/software-engineering/testing-qa/logcompress.test.js",
+    "hook:5DV-Hookz/software-engineering/testing-qa/precompress.test.js"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "ai-engineering",
+   "occupation": "mcp-development",
+   "count": 7,
+   "ids": [
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/data-science.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/design.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/ecommerce.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/fullstack.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/llm-cost.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/recommended.json",
+    "mcp:5DV-MCPz/ai-engineering/mcp-development/security.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "business-operations",
+   "occupation": "finance-trading",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/business-operations/finance-trading/finance.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "business-operations",
+   "occupation": "workflow-automation",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/business-operations/workflow-automation/workflow-automation.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "devops-cicd",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "observability-sre",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/cloud-infrastructure/observability-sre/observability.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "cloud-infrastructure",
+   "occupation": "platform-engineering",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "productivity-knowledge",
+   "occupation": "knowledge-research",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/productivity-knowledge/knowledge-research/research.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "software-engineering",
+   "occupation": "frontend-web",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/software-engineering/frontend-web/frontend.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "software-engineering",
+   "occupation": "mobile",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/software-engineering/mobile/mobile.json"
+   ]
+  },
+  {
+   "bucket": "5DV-MCPz",
+   "vocation": "software-engineering",
+   "occupation": "web3-blockchain",
+   "count": 1,
+   "ids": [
+    "mcp:5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json"
+   ]
+  },
+  {
+   "bucket": "5DV-Promptz",
+   "vocation": "ai-engineering",
+   "occupation": "prompt-engineering",
+   "count": 5,
+   "ids": [
+    "prompt:5DV-Promptz/ai-engineering/prompt-engineering/build-fix.prompt.md",
+    "prompt:5DV-Promptz/ai-engineering/prompt-engineering/magicpath-landing-pages-task-prompt.md",
+    "prompt:5DV-Promptz/ai-engineering/prompt-engineering/plan.prompt.md",
+    "prompt:5DV-Promptz/ai-engineering/prompt-engineering/refactor.prompt.md",
+    "prompt:5DV-Promptz/ai-engineering/prompt-engineering/security-review.prompt.md"
+   ]
+  },
+  {
+   "bucket": "5DV-Promptz",
+   "vocation": "software-engineering",
+   "occupation": "testing-qa",
+   "count": 1,
+   "ids": [
+    "prompt:5DV-Promptz/software-engineering/testing-qa/tdd.prompt.md"
    ]
   },
   {

@@ -7,7 +7,7 @@
 Not a curated "best-of" list. A **breadth-first warehouse**: mined from third-party awesome-lists and marketplaces, stripped of foreign packaging, and filed into one uniform taxonomy so a shopping agent (or a human) can find the right part for the job in seconds.
 
 [![Components](https://img.shields.io/badge/components-7%2C771-blue)](_catalog/catalog.json)
-[![Buckets](https://img.shields.io/badge/buckets-8-informational)](#the-buckets)
+[![Buckets](https://img.shields.io/badge/buckets-15-informational)](#the-buckets)
 [![Vocations](https://img.shields.io/badge/vocations-8-informational)](_5DV-ORGANIZATION-STANDARD.md)
 [![Structure](https://img.shields.io/badge/structure-3--level%20taxonomy-lightgrey)](_5DV-ORGANIZATION-STANDARD.md)
 [![PRs](https://img.shields.io/badge/PRs-intake--guard%20enforced-green)](.github/workflows/intake-guard.yml)
@@ -41,7 +41,17 @@ intake. One catalog, one installer, harness-agnostic.
 | `5DV-Hookz/` | 61 | lifecycle hooks |
 | `5DV-MCPz/` | 16 | MCP servers & configs |
 | `5DV-Promptz/` | 6 | prompt libraries |
+| `5DV-Toolz/` 🌱 | 0 | raw tool/function-call contracts (no server, unlike MCPz) |
+| `5DV-Workflowz/` 🌱 | 0 | saved multi-step pipeline/orchestration definitions |
+| `5DV-Guardrailz/` 🌱 | 0 | safety filters — secret-scanning, PII redaction, content-safety, injection defense |
+| `5DV-Evalz/` 🌱 | 0 | eval/test-harness artifacts — behavior rubrics, regression suites, benchmark adapters |
+| `5DV-Memoryz/` 🌱 | 0 | memory/entity-schema templates (episodic, semantic, procedural, entity-graph) |
+| `5DV-Identityz/` 🌱 | 0 | full multi-file agent identity/soul kits (Sovereign/servitor/servo) |
+| `5DV-Circuitz/` 🌱 | 0 | circuit-breaker/cost-governance guards — iteration limits, budget caps, approval gates |
 | `5DV-Misc/` | 51 | **non-agentic catch-all** — starter apps/tutorials, packaged plugins, standalone tools/libraries. Not a source of shoppable agent components. |
+
+🌱 = seed bucket, added 2026-07-12, currently empty — see each bucket's own README for the full
+population taxonomy and guidance for scouting agents.
 
 All counts are live-generated from `_catalog/catalog.json` — regenerate with `python _catalog/build_catalog.py`
 after any change to the tree.
@@ -110,6 +120,13 @@ curl -s https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/_catalog/
 ├── 5DV-Hookz/             <vocation>/<occupation>/<hook>
 ├── 5DV-MCPz/              <vocation>/<occupation>/<mcp-config>
 ├── 5DV-Promptz/           <vocation>/<occupation>/<prompt>
+├── 5DV-Toolz/             <vocation>/<occupation>/<tool-schema>          🌱 seed
+├── 5DV-Workflowz/         <vocation>/<occupation>/<workflow>             🌱 seed
+├── 5DV-Guardrailz/        <subcategory>/<filter>                        🌱 seed
+├── 5DV-Evalz/             <subcategory>/<eval>                          🌱 seed
+├── 5DV-Memoryz/           <subcategory>/<schema>                        🌱 seed
+├── 5DV-Identityz/         <subcategory>/<kit>                           🌱 seed
+├── 5DV-Circuitz/          <subcategory>/<breaker>                       🌱 seed
 ├── 5DV-Misc/              flat — non-agentic catch-all (starter apps, packaged plugins, standalone tools)
 ├── _catalog/              catalog.json · bundles.json · install.py · build_catalog.py
 ├── _archive/              quarantined / superseded material (never hard-deleted)

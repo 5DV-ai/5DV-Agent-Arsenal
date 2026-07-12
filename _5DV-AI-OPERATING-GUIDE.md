@@ -31,9 +31,19 @@ a hook, an mcp config, a prompt). 8 fixed vocations, ~56 occupations — see the
 kebab-case** for folders/files (format-marker extensions like `.instructions.md`, `.mdc` are preserved).
 
 Buckets: `5DV-Skillz` `5DV-Agentz` `5DV-Rulez` `5DV-Commandz` `5DV-Hookz` `5DV-MCPz` `5DV-Promptz`
-(all on the standard) · `5DV-Misc` (flat, **non-agentic catch-all** — as of 2026-07-12 this absorbed the
-former standalone `5DV-Boilerplatez` and `5DV-Pluginz` buckets) ·
-`_catalog` `_archive` `_INTAKE-PRIVATE` `_INTAKE-PUBLIC`.
+`5DV-Toolz` `5DV-Workflowz` (all on the standard, vocation/occupation/job) · `5DV-Guardrailz` `5DV-Evalz`
+`5DV-Memoryz` `5DV-Identityz` `5DV-Circuitz` (flat, capability-type taxonomy instead — see §2b) ·
+`5DV-Misc` (flat, **non-agentic catch-all** — as of 2026-07-12 this absorbed the former standalone
+`5DV-Boilerplatez` and `5DV-Pluginz` buckets) · `_catalog` `_archive` `_INTAKE-PRIVATE` `_INTAKE-PUBLIC`.
+
+**2b. Two valid taxonomy shapes.** Most buckets sit on the vocation/occupation/job tree (§2). Five
+buckets added 2026-07-12 (`5DV-Guardrailz`, `5DV-Evalz`, `5DV-Memoryz`, `5DV-Identityz`, `5DV-Circuitz`)
+use a flat **capability-type** taxonomy instead — their natural subcategories are threat/measurement/
+architecture types (e.g. `secret-scanning/`, `regression-suites/`, `sovereign-kits/`), not professions,
+so forcing them onto the 8-vocation tree would scatter one concept across all of them for no benefit.
+Read each bucket's own README before filing anything into it — that's where the specific subcategory
+list and format conventions live. Any future new bucket should pick ONE of these two documented shapes,
+not invent a third ad hoc structure.
 
 ## 2. THE CARDINAL RULE — no scattered manifests, the catalog is the only interface
 

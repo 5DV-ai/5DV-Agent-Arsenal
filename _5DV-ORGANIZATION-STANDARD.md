@@ -1,5 +1,7 @@
 # 5DV Organization Standard — Vocation → Occupation → Job
-*Ratified by Al 2026-07-02 after the 5DV-Skillz reorg ("what you did was perfection — create that as the standard"). Maintained by Karnia. This governs how every component bucket in the Arsenal (`5DV-Skillz`, `5DV-Agentz`, `5DV-Commandz`, `5DV-Hookz`, …) is structured.*
+*Ratified by Al 2026-07-02 after the 5DV-Skillz reorg ("what you did was perfection — create that as the standard"). Maintained by Karnia. This governs most component buckets in the Arsenal (`5DV-Skillz`, `5DV-Agentz`, `5DV-Commandz`, `5DV-Hookz`, `5DV-Toolz`, `5DV-Workflowz`, …).*
+
+*Exception, added 2026-07-12: `5DV-Guardrailz`, `5DV-Evalz`, `5DV-Memoryz`, `5DV-Identityz`, `5DV-Circuitz` use a flat capability-type taxonomy instead of this vocation tree — see `_5DV-AI-OPERATING-GUIDE.md` §2b for why, and each bucket's own README for its subcategory list.*
 
 ## 1. The shape: exactly 3 levels deep
 

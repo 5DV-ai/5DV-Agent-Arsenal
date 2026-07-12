@@ -34,7 +34,21 @@
 | `5DV-Hookz/` | 61 | ✅ standard | lifecycle hooks |
 | `5DV-MCPz/` | 16 | ✅ standard | MCP servers & configs (ToolPort wiring) |
 | `5DV-Promptz/` | 6 | ✅ standard | prompt libraries |
+| `5DV-Toolz/` | 0 🌱 | seed | raw tool/function-call contracts — no server, unlike MCPz |
+| `5DV-Workflowz/` | 0 🌱 | seed | saved multi-step pipeline/orchestration definitions |
+| `5DV-Guardrailz/` | 0 🌱 | seed, flat by subcategory | safety filters (secret-scanning, PII redaction, content-safety, injection defense) |
+| `5DV-Evalz/` | 0 🌱 | seed, flat by subcategory | eval/test-harness artifacts (behavior rubrics, regression suites, benchmark adapters) |
+| `5DV-Memoryz/` | 0 🌱 | seed, flat by subcategory | memory/entity-schema templates (episodic, semantic, procedural, entity-graph) |
+| `5DV-Identityz/` | 0 🌱 | seed, flat by subcategory | full multi-file identity/soul kits (Sovereign/servitor/servo) |
+| `5DV-Circuitz/` | 0 🌱 | seed, flat by subcategory | circuit-breaker/cost-governance guards (iteration limits, budget caps, approval gates) |
 | `5DV-Misc/` | 51 | flat, non-agentic *(by design)* | starter apps/tutorials (formerly Boilerplatez), packaged plugins (formerly Pluginz), and standalone tools/libraries — **not** shoppable agent components |
+
+🌱 seed buckets (added 2026-07-12) are currently empty — each has its own README defining its
+subcategory taxonomy, file-format conventions, and vetting notes for scouting AIs to follow when
+populating them. `5DV-Toolz`/`5DV-Workflowz` follow the standard vocation/occupation/job tree;
+`5DV-Guardrailz`/`5DV-Evalz`/`5DV-Memoryz`/`5DV-Identityz`/`5DV-Circuitz` use a flat capability-type
+taxonomy instead (their subcategories are threat/measurement/architecture types, not professions —
+forcing them onto the 8-vocation tree would scatter one concept across all of them for no benefit).
 
 **To shop programmatically:** fetch `_catalog/catalog.json` (7,771 components) and filter by
 `type`/`vocation`/`occupation`. **To install:** `python _catalog/install.py add <id> --app claude-code --dest .`
@@ -96,6 +110,15 @@ catalog, not in filenames.)*
   to actually index `5DV-Misc` (it previously walked right past it — a real gap, now closed).
 - ✅ Component catalog built (`_catalog/catalog.json` + `bundles.json` + `install.py` + `build_catalog.py`,
   regenerate via `python _catalog/build_catalog.py`).
+- ✅ Fixed a real bug in `walk_raw()` (2026-07-12): it hardcoded `vocation=None`/`occupation=None` for
+  every Commandz/Hookz/MCPz/Promptz item even though those buckets have real vocation/occupation
+  folders on disk — a declared-but-unwired gap between the docs' claim and the actual catalog data.
+  Fixed; bundle groupings jumped from 155 to 210 as a direct result (those items can now actually be
+  installed via `bundle <bucket>:<vocation>/<occupation>`, which silently didn't work before).
+- ✅ Added 7 seed buckets (2026-07-12) for real component-type gaps identified while auditing coverage:
+  `5DV-Toolz`, `5DV-Workflowz`, `5DV-Guardrailz`, `5DV-Evalz`, `5DV-Memoryz`, `5DV-Identityz`,
+  `5DV-Circuitz`. Each has a README defining its taxonomy and population guidance — empty for now,
+  awaiting real components via the normal intake pipeline + vetting gate.
 - ☐ Vet components against the gate (batch, by occupation — highest-traffic first).
 - ☐ Curate one **master per job** (curation manifest over the warehouse — demote, never delete).
 - ☐ Wire vetted masters into the SAgent_Seed `skills/bespoke/` pull-list.
