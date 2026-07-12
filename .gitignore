@@ -27,3 +27,8 @@ __pycache__/
 **/venv/
 **/__pycache__/
 *_training_data.zip
+
+# Local-only quarantine for content that fails the ever-changing compliance rules.
+# Never uploaded. Files here use the _NONCOMPLIANT_ prefix so they stand out and are
+# not deleted by accident. Dump any non-compliant material here instead of removing it.
+_QUARANTINE-NONCOMPLIANT-DO-NOT-DELETE/
