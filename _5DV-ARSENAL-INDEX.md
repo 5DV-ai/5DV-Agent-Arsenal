@@ -8,7 +8,7 @@
 > The interface is [`_catalog/`](_catalog/README.md) (catalog + installer), not scattered manifests.
 > Intake: [`_INTAKE-PRIVATE/`](_INTAKE-PRIVATE/) (local-only) → [`_INTAKE-PUBLIC/`](_INTAKE-PUBLIC/) → sort.
 > **v4 (2026-07-10, Karnia):** all 7 component buckets on the standard; tonone exploded (189 skills);
-> raw buckets sorted; foreign packaging stripped; **7,771 components** total (verified against
+> raw buckets sorted; foreign packaging stripped; **7,773 components** total (verified against
 > `_catalog/catalog.json`). Repo is going public.
 >
 > **Provenance:** mined from `Just_AGENTS\` (Karnia's local collection), pushed 2026-06-30.
@@ -27,7 +27,7 @@
 
 | Bucket | Components | Organized? | What it supplies at birth |
 |---|---|---|---|
-| `5DV-Skillz/` | 6,073 skills | ✅ standard | runnable skills |
+| `5DV-Skillz/` | 6,075 skills | ✅ standard | runnable skills |
 | `5DV-Agentz/` | 607 agents + 95 teams | ✅ standard | agent definitions — the bespoke *specialists* an occupation equips |
 | `5DV-Rulez/` | 472 rules + 17 collections | ✅ standard | rule / doctrine files |
 | `5DV-Commandz/` | 361 | ✅ standard | slash commands |
@@ -50,7 +50,7 @@ populating them. `5DV-Toolz`/`5DV-Workflowz` follow the standard vocation/occupa
 taxonomy instead (their subcategories are threat/measurement/architecture types, not professions —
 forcing them onto the 8-vocation tree would scatter one concept across all of them for no benefit).
 
-**To shop programmatically:** fetch `_catalog/catalog.json` (7,771 components) and filter by
+**To shop programmatically:** fetch `_catalog/catalog.json` (7,773 components) and filter by
 `type`/`vocation`/`occupation`. **To install:** `python _catalog/install.py add <id> --app claude-code --dest .`
 (or `bundle <bucket>:<vocation>/<occupation>`). See [`_catalog/README.md`](_catalog/README.md). The Arsenal
 is deliberately free of scattered plugin/marketplace manifests — the catalog is the single interface.

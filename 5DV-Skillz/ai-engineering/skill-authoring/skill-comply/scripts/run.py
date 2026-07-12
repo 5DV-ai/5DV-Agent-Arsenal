@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import logging
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
@@ -43,7 +44,7 @@ def main() -> None:
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Generate spec and scenarios without executing",
+        help="Generate spec and scenarios without executing them (still calls Claude)",
     )
     parser.add_argument(
         "--output",
@@ -51,12 +52,26 @@ def main() -> None:
         default=None,
         help="Output report path (default: results/<skill-name>.md)",
     )
+    parser.add_argument(
+        "--allow-setup-commands",
+        action="store_true",
+        help=(
+            "Apply the generated mkdir/touch setup operations. Disabled by default; "
+            "use only with trusted target content."
+        ),
+    )
 
     args = parser.parse_args()
 
     if not args.skill.is_file():
         logger.error("Error: Skill file not found: %s", args.skill)
         sys.exit(1)
+    if shutil.which("claude") is None:
+        logger.error(
+            "Error: Claude CLI executable not found. Install and authenticate `claude` "
+            "before generation, dry-run, or scenario execution."
+        )
+        sys.exit(2)
 
     results_dir = Path(__file__).parent.parent / "results"
     results_dir.mkdir(exist_ok=True)
@@ -94,7 +109,11 @@ def main() -> None:
 
     for scenario in scenarios:
         logger.info("       Running %s...", scenario.level_name)
-        run = run_scenario(scenario, model=args.model)
+        run = run_scenario(
+            scenario,
+            model=args.model,
+            allow_setup_commands=args.allow_setup_commands,
+        )
         result = grade(spec, list(run.observations))
         graded_results.append((scenario.level_name, result, list(run.observations)))
         logger.info("       %s: %.0f%%", scenario.level_name, result.compliance_rate * 100)

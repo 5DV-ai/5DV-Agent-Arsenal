@@ -5,13 +5,12 @@
 Walks the Arsenal tree once and emits:
   _catalog/catalog.json                 universal machine-readable menu (every component)
   _catalog/shards/<bucket>.json         per-bucket slices (smaller fetches)
-  .claude-plugin/marketplace.json       native Claude Code plugin marketplace (occupation bundles)
-  <bucket>/<voc>/<occ>/.claude-plugin/plugin.json   makes each occupation an installable plugin
+  _catalog/bundles.json                 occupation groupings for the installer
 
 Re-run after any change to the tree:  python _catalog/build_catalog.py
 Deterministic (no timestamps/random) so re-runs produce stable diffs.
 """
-import os, re, json
+import os, re, json, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = "https://github.com/5DVai/5DV_Agent_Arsenal"
@@ -21,6 +20,30 @@ VOCS = ["ai-engineering","software-engineering","cloud-infrastructure","security
 
 def rel(p): return os.path.relpath(p, ROOT).replace("\\","/")
 def clip(s, n=200): s=" ".join((s or "").split()); return s[:n]
+
+def git_visible_paths():
+    """Return tracked and non-ignored untracked files plus their parent directories."""
+    try:
+        result=subprocess.run(
+            ["git","-C",ROOT,"ls-files","--cached","--others","--exclude-standard","-z"],
+            check=True, capture_output=True
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None, None
+    files={p.decode("utf-8",errors="surrogateescape").replace("\\","/")
+           for p in result.stdout.split(b"\0") if p}
+    dirs=set()
+    for path in files:
+        parts=path.split("/")[:-1]
+        for i in range(1,len(parts)+1): dirs.add("/".join(parts[:i]))
+    return files,dirs
+
+VISIBLE_FILES,VISIBLE_DIRS=git_visible_paths()
+
+def catalog_visible(path):
+    if VISIBLE_FILES is None: return True
+    normalized=path.replace("\\","/").rstrip("/")
+    return normalized in VISIBLE_FILES or normalized in VISIBLE_DIRS
 
 def frontmatter(path):
     try: t=open(path, encoding="utf-8", errors="ignore").read()
@@ -229,7 +252,16 @@ def walk_misc():
 for fn in (walk_skillz, walk_agentz, walk_rulez, walk_raw, walk_boilerplate, walk_misc, walk_toolz, walk_workflowz, walk_capability_buckets):
     fn()
 
+components[:]=[component for component in components if catalog_visible(component["path"])]
 components.sort(key=lambda c:(c["type"], c.get("vocation") or "", c.get("occupation") or "", c["name"].lower()))
+
+# ---- quality grades (produced by _catalog/grade_components.py; stamped onto entries) ----
+grades_path=os.path.join(ROOT,"_catalog","grades.json")
+if os.path.isfile(grades_path):
+    grade_map=json.load(open(grades_path,encoding="utf-8")).get("grades",{})
+    for c in components:
+        g=grade_map.get(c["id"])
+        if g: c["grade"]={"letter":g["letter"],"score":g["score"],"band":g["band"]}
 
 # ---- counts ----
 from collections import Counter

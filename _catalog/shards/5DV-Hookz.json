@@ -12,7 +12,12 @@
    "occupation": "agent-development",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/agent-development/subagent-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-start.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-start.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -23,7 +28,12 @@
    "occupation": "agent-development",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/agent-development/subagent-stop.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-stop.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/agent-development/subagent-stop.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -34,7 +44,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/adapter.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/adapter.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/adapter.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -45,7 +60,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-edit-lint.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -56,7 +76,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/after-file-edit.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-file-edit.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-file-edit.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -67,7 +92,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-shell-execution.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -78,7 +108,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/after-tab-file-edit.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -89,7 +124,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-prompt.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -100,7 +140,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-end.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -111,7 +156,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-governance-audit/audit-session-start.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -122,7 +172,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-auto-commit/auto-commit.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -133,7 +188,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/before-read-file.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-read-file.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-read-file.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -144,7 +204,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -155,7 +220,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-shell-execution-block-no-verify.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -166,7 +236,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-submit-prompt.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -177,7 +252,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/before-tab-file-read.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -188,7 +268,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/block-dev-server.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-dev-server.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-dev-server.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -199,7 +284,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/block-md-creation.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-md-creation.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/block-md-creation.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -210,7 +300,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/bundle-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/bundle-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/bundle-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -221,7 +316,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-dependency-license-checker/check-licenses.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -232,7 +332,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/commit-guard.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/commit-guard.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/commit-guard.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -243,7 +348,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/context-loader.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/context-loader.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/context-loader.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -254,7 +364,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/eco.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/eco.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/eco.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -265,7 +380,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-tool-guardian/guard-tool.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -276,7 +396,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/honey-session.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-session.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-session.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -287,7 +412,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/honey-state.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-state.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/honey-state.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -298,7 +428,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/learning-log.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/learning-log.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/learning-log.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -309,7 +444,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-fix-broken-links/link-fix.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -320,7 +460,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/lint-fix.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/lint-fix.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/lint-fix.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -331,7 +476,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-prompt.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -342,7 +492,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-end.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -353,7 +508,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-session-logger/log-session-start.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -364,7 +524,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/logcompress.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -375,7 +540,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/logcompress-hook.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -386,7 +556,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/notification-log.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/notification-log.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/notification-log.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -397,7 +572,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/post-edit-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/post-edit-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/post-edit-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -408,7 +588,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/pre-compact.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -419,7 +604,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-compact--from-02.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -430,7 +620,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/pre-push-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-push-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/pre-push-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -441,7 +636,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/precompress.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/precompress.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/precompress.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -452,7 +652,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/prompt-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/prompt-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/prompt-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -463,7 +668,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/copilot-secrets-scanner/scan-secrets.sh",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -474,7 +684,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/session-end.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -485,7 +700,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-end--from-02.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -496,7 +716,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/session-start.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -507,7 +732,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--ai-engineering.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -518,7 +748,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/session-start--from-02.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -529,7 +764,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/smart-approve.py",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/smart-approve.py"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/smart-approve.py",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -540,7 +780,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/statusline.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/statusline.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/statusline.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -551,7 +796,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/stop.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -562,7 +812,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/stop-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/stop-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -573,7 +828,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/suggest-compact.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/suggest-compact.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/suggest-compact.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -584,7 +844,12 @@
    "occupation": "claude-code",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/claude-code/type-check.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/type-check.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/claude-code/type-check.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -595,7 +860,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/after-mcp-execution.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -606,7 +876,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/ai-engineering/mcp-development/before-mcp-execution.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -617,7 +892,12 @@
    "occupation": "desktop-tooling",
    "description": "",
    "path": "5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/desktop-tooling/precompress-cli.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -628,7 +908,12 @@
    "occupation": "testing-qa",
    "description": "",
    "path": "5DV-Hookz/software-engineering/testing-qa/auto-test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/auto-test.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/auto-test.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -639,7 +924,12 @@
    "occupation": "testing-qa",
    "description": "",
    "path": "5DV-Hookz/software-engineering/testing-qa/logcompress.test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/logcompress.test.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/logcompress.test.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "hook",
@@ -650,7 +940,12 @@
    "occupation": "testing-qa",
    "description": "",
    "path": "5DV-Hookz/software-engineering/testing-qa/precompress.test.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/precompress.test.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Hookz/software-engineering/testing-qa/precompress.test.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   }
  ]
 }

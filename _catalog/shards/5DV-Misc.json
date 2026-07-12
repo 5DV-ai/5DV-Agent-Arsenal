@@ -12,7 +12,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "beauty_fashion starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/beauty_fashion",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/beauty_fashion"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/beauty_fashion",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -23,7 +28,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "ecommerce starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/ecommerce",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/ecommerce"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/ecommerce",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -34,7 +44,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "home_real_estate starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/home_real_estate",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/home_real_estate"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/home_real_estate",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -45,7 +60,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "image_generation starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/image_generation",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/image_generation"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/image_generation",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -56,7 +76,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "platforms starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/platforms",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/platforms"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/platforms",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -67,7 +92,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "portrait_avatar starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/portrait_avatar",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/portrait_avatar"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/portrait_avatar",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -78,7 +108,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "video_generation starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/video_generation",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/video_generation"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/video_generation",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -89,7 +124,12 @@
    "occupation": "ai-media-gen-apps",
    "description": "writing_content starter",
    "path": "5DV-Misc/boilerplates/ai-media-gen-apps/writing_content",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/writing_content"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/ai-media-gen-apps/writing_content",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -100,7 +140,12 @@
    "occupation": "landing-page-templates",
    "description": "Placeholders",
    "path": "5DV-Misc/boilerplates/landing-page-templates/placeholders",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/placeholders"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/placeholders",
+   "grade": {
+    "letter": "F",
+    "score": 20,
+    "band": "unsafe-or-broken-candidate"
+   }
   },
   {
    "type": "boilerplate",
@@ -111,7 +156,12 @@
    "occupation": "landing-page-templates",
    "description": "src starter",
    "path": "5DV-Misc/boilerplates/landing-page-templates/src",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/src"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/landing-page-templates/src",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -122,7 +172,12 @@
    "occupation": "llm-app-tutorials",
    "description": "✨ The Magician IA Reader: AI-Powered NLP & Tarot Insights ✨",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/chat-with-tarots",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat-with-tarots"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat-with-tarots",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -133,7 +188,12 @@
    "occupation": "llm-app-tutorials",
    "description": "chat_with_X_tutorials starter",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/chat_with_X_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat_with_X_tutorials"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/chat_with_X_tutorials",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -144,7 +204,12 @@
    "occupation": "llm-app-tutorials",
    "description": "cursor_ai_experiments starter",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/cursor_ai_experiments",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/cursor_ai_experiments"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/cursor_ai_experiments",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -155,7 +220,12 @@
    "occupation": "llm-app-tutorials",
    "description": "🔄 GPT-OSS Advanced Critique & Improvement Loop",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/gpt_oss_critique_improvement_loop",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/gpt_oss_critique_improvement_loop"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/gpt_oss_critique_improvement_loop",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -166,7 +236,12 @@
    "occupation": "llm-app-tutorials",
    "description": "llm_apps_with_memory_tutorials starter",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_apps_with_memory_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_apps_with_memory_tutorials"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_apps_with_memory_tutorials",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -177,7 +252,12 @@
    "occupation": "llm-app-tutorials",
    "description": "llm_finetuning_tutorials starter",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_finetuning_tutorials",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_finetuning_tutorials"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_finetuning_tutorials",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "boilerplate",
@@ -188,7 +268,12 @@
    "occupation": "llm-app-tutorials",
    "description": "🎯 LLM Optimization Tools",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/llm_optimization_tools",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_optimization_tools"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/llm_optimization_tools",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -199,7 +284,12 @@
    "occupation": "llm-app-tutorials",
    "description": "🎬 Multimodal Video Moment Finder",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/multimodal_video_moment_finder",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/multimodal_video_moment_finder"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/multimodal_video_moment_finder",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -210,7 +300,12 @@
    "occupation": "llm-app-tutorials",
    "description": "📄 Resume & Job Matcher",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/resume_job_matcher",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/resume_job_matcher"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/resume_job_matcher",
+   "grade": {
+    "letter": "D",
+    "score": 40,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -221,7 +316,12 @@
    "occupation": "llm-app-tutorials",
    "description": "ThinkPath Chatbot 🧠",
    "path": "5DV-Misc/boilerplates/llm-app-tutorials/thinkpath_chatbot_app",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/thinkpath_chatbot_app"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/llm-app-tutorials/thinkpath_chatbot_app",
+   "grade": {
+    "letter": "B",
+    "score": 80,
+    "band": "solid"
+   }
   },
   {
    "type": "boilerplate",
@@ -232,7 +332,12 @@
    "occupation": "rag_tutorials",
    "description": "🔥 Agentic RAG with EmbeddingGemma",
    "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_embedding_gemma",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_embedding_gemma"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_embedding_gemma",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -243,7 +348,12 @@
    "occupation": "rag_tutorials",
    "description": "🧠 Agentic RAG with GPT-5",
    "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_gpt5",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_gpt5"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_gpt5",
+   "grade": {
+    "letter": "D",
+    "score": 40,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -254,7 +364,12 @@
    "occupation": "rag_tutorials",
    "description": "🧠 Math Tutor Agent – Agentic RAG with Feedback Loop",
    "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_math_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_math_agent"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_math_agent",
+   "grade": {
+    "letter": "D",
+    "score": 45,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -265,7 +380,12 @@
    "occupation": "rag_tutorials",
    "description": "🧐 Agentic RAG with Reasoning",
    "path": "5DV-Misc/boilerplates/rag_tutorials/agentic_rag_with_reasoning",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_with_reasoning"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/agentic_rag_with_reasoning",
+   "grade": {
+    "letter": "C",
+    "score": 65,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -276,7 +396,12 @@
    "occupation": "rag_tutorials",
    "description": "Agentic RAG with LangGraph: AI Blog Search",
    "path": "5DV-Misc/boilerplates/rag_tutorials/ai_blog_search",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/ai_blog_search"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/ai_blog_search",
+   "grade": {
+    "letter": "D",
+    "score": 40,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -287,7 +412,12 @@
    "occupation": "rag_tutorials",
    "description": "🤖 AutoRAG: Autonomous RAG with GPT-4o and Vector Database",
    "path": "5DV-Misc/boilerplates/rag_tutorials/autonomous_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/autonomous_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/autonomous_rag",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -298,7 +428,12 @@
    "occupation": "rag_tutorials",
    "description": "Contextual AI RAG Agent",
    "path": "5DV-Misc/boilerplates/rag_tutorials/contextualai_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/contextualai_rag_agent"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/contextualai_rag_agent",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -309,7 +444,12 @@
    "occupation": "rag_tutorials",
    "description": "🔄 Corrective RAG Agent",
    "path": "5DV-Misc/boilerplates/rag_tutorials/corrective_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/corrective_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/corrective_rag",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -320,7 +460,12 @@
    "occupation": "rag_tutorials",
    "description": "🐋 Deepseek Local RAG Reasoning Agent",
    "path": "5DV-Misc/boilerplates/rag_tutorials/deepseek_local_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/deepseek_local_rag_agent"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/deepseek_local_rag_agent",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -331,7 +476,12 @@
    "occupation": "rag_tutorials",
    "description": "🤔 Agentic RAG with Gemini Flash Thinking",
    "path": "5DV-Misc/boilerplates/rag_tutorials/gemini_agentic_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/gemini_agentic_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/gemini_agentic_rag",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -342,7 +492,12 @@
    "occupation": "rag_tutorials",
    "description": "👀 RAG App with Hybrid Search",
    "path": "5DV-Misc/boilerplates/rag_tutorials/hybrid_search_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/hybrid_search_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/hybrid_search_rag",
+   "grade": {
+    "letter": "C",
+    "score": 65,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -353,7 +508,12 @@
    "occupation": "rag_tutorials",
    "description": "🔍 Knowledge Graph RAG with Verifiable Citations",
    "path": "5DV-Misc/boilerplates/rag_tutorials/knowledge_graph_rag_citations",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/knowledge_graph_rag_citations"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/knowledge_graph_rag_citations",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -364,7 +524,12 @@
    "occupation": "rag_tutorials",
    "description": "💻 Local Lllama-3.1 with RAG",
    "path": "5DV-Misc/boilerplates/rag_tutorials/llama3.1_local_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/llama3.1_local_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/llama3.1_local_rag",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -375,7 +540,12 @@
    "occupation": "rag_tutorials",
    "description": "🖥️ Local RAG App with Hybrid Search",
    "path": "5DV-Misc/boilerplates/rag_tutorials/local_hybrid_search_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_hybrid_search_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_hybrid_search_rag",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -386,7 +556,12 @@
    "occupation": "rag_tutorials",
    "description": "🦙 Local RAG Agent with Llama 3.2",
    "path": "5DV-Misc/boilerplates/rag_tutorials/local_rag_agent",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_rag_agent"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/local_rag_agent",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -397,7 +572,12 @@
    "occupation": "rag_tutorials",
    "description": "Multimodal Agentic RAG",
    "path": "5DV-Misc/boilerplates/rag_tutorials/multimodal_agentic_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/multimodal_agentic_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/multimodal_agentic_rag",
+   "grade": {
+    "letter": "C",
+    "score": 65,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -408,7 +588,12 @@
    "occupation": "rag_tutorials",
    "description": "🐋 Qwen 3 Local RAG Reasoning Agent",
    "path": "5DV-Misc/boilerplates/rag_tutorials/qwen_local_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/qwen_local_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/qwen_local_rag",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -419,7 +604,12 @@
    "occupation": "rag_tutorials",
    "description": "🖇️ RAG-as-a-Service with Claude 3.5 Sonnet",
    "path": "5DV-Misc/boilerplates/rag_tutorials/rag-as-a-service",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag-as-a-service"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag-as-a-service",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -430,7 +620,12 @@
    "occupation": "rag_tutorials",
    "description": "RAG Agent with Cohere ⌘R",
    "path": "5DV-Misc/boilerplates/rag_tutorials/rag_agent_cohere",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_agent_cohere"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_agent_cohere",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -441,7 +636,12 @@
    "occupation": "rag_tutorials",
    "description": "PharmaQuery",
    "path": "5DV-Misc/boilerplates/rag_tutorials/rag_chain",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_chain"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_chain",
+   "grade": {
+    "letter": "D",
+    "score": 40,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -452,7 +652,12 @@
    "occupation": "rag_tutorials",
    "description": "📠 RAG Agent with Database Routing",
    "path": "5DV-Misc/boilerplates/rag_tutorials/rag_database_routing",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_database_routing"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_database_routing",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -463,7 +668,12 @@
    "occupation": "rag_tutorials",
    "description": "RAG Failure Diagnostics Clinic",
    "path": "5DV-Misc/boilerplates/rag_tutorials/rag_failure_diagnostics_clinic",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_failure_diagnostics_clinic"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/rag_failure_diagnostics_clinic",
+   "grade": {
+    "letter": "B",
+    "score": 80,
+    "band": "solid"
+   }
   },
   {
    "type": "boilerplate",
@@ -474,7 +684,12 @@
    "occupation": "rag_tutorials",
    "description": "Vision RAG with Cohere Embed-4 🖼️",
    "path": "5DV-Misc/boilerplates/rag_tutorials/vision_rag",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/vision_rag"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/rag_tutorials/vision_rag",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "boilerplate",
@@ -485,7 +700,12 @@
    "occupation": "sdk-crash-courses",
    "description": "🚀 Google ADK Crash Course",
    "path": "5DV-Misc/boilerplates/sdk-crash-courses/google_adk_crash_course",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/google_adk_crash_course"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/google_adk_crash_course",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   },
   {
    "type": "boilerplate",
@@ -496,7 +716,12 @@
    "occupation": "sdk-crash-courses",
    "description": "🚀 OpenAI Agents SDK Crash Course",
    "path": "5DV-Misc/boilerplates/sdk-crash-courses/openai_sdk_crash_course",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/openai_sdk_crash_course"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/boilerplates/sdk-crash-courses/openai_sdk_crash_course",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "misc",
@@ -507,7 +732,12 @@
    "occupation": null,
    "description": "lib (misc, non-agentic)",
    "path": "5DV-Misc/lib",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/lib"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/lib",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "misc",
@@ -518,7 +748,12 @@
    "occupation": null,
    "description": "methods (misc, non-agentic)",
    "path": "5DV-Misc/methods",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/methods"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/methods",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "misc",
@@ -529,7 +764,12 @@
    "occupation": null,
    "description": "<a href=\"https://github.com/NVIDIA/NemoClaw\">",
    "path": "5DV-Misc/nemoclaw-presets",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/nemoclaw-presets"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/nemoclaw-presets",
+   "grade": {
+    "letter": "C",
+    "score": 55,
+    "band": "average"
+   }
   },
   {
    "type": "misc",
@@ -540,7 +780,12 @@
    "occupation": null,
    "description": "5DV-Pluginz",
    "path": "5DV-Misc/pluginz-skrills",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/pluginz-skrills"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/pluginz-skrills",
+   "grade": {
+    "letter": "D",
+    "score": 40,
+    "band": "weak"
+   }
   },
   {
    "type": "misc",
@@ -551,7 +796,12 @@
    "occupation": null,
    "description": "BugSkills",
    "path": "5DV-Misc/sbugskills",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/sbugskills"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/sbugskills",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "misc",
@@ -562,7 +812,12 @@
    "occupation": null,
    "description": "Self-Improving Agent Skills",
    "path": "5DV-Misc/self-improving-agent-skills",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/self-improving-agent-skills"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Misc/self-improving-agent-skills",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   }
  ]
 }

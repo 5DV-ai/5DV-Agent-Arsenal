@@ -12,7 +12,12 @@
    "occupation": "approval-gates",
    "description": "ai-loop (circuit-breaker)",
    "path": "5DV-Circuitz/approval-gates/ai-loop",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/approval-gates/ai-loop"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/approval-gates/ai-loop",
+   "grade": {
+    "letter": "B",
+    "score": 77,
+    "band": "solid"
+   }
   },
   {
    "type": "circuit-breaker",
@@ -23,7 +28,12 @@
    "occupation": "cost-budgets",
    "description": "runaway-guard (circuit-breaker)",
    "path": "5DV-Circuitz/cost-budgets/runaway-guard",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/cost-budgets/runaway-guard"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Circuitz/cost-budgets/runaway-guard",
+   "grade": {
+    "letter": "B",
+    "score": 86,
+    "band": "solid"
+   }
   }
  ]
 }

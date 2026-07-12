@@ -12,7 +12,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/data-science.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/data-science.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/data-science.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -23,7 +28,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/design.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/design.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/design.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -34,7 +44,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/ecommerce.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/ecommerce.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/ecommerce.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -45,7 +60,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/fullstack.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/fullstack.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/fullstack.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -56,7 +76,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/llm-cost.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/llm-cost.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/llm-cost.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -67,7 +92,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/recommended.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/recommended.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/recommended.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -78,7 +108,12 @@
    "occupation": "mcp-development",
    "description": "",
    "path": "5DV-MCPz/ai-engineering/mcp-development/security.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/security.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/ai-engineering/mcp-development/security.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -89,7 +124,12 @@
    "occupation": "finance-trading",
    "description": "",
    "path": "5DV-MCPz/business-operations/finance-trading/finance.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/finance-trading/finance.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/finance-trading/finance.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -100,7 +140,12 @@
    "occupation": "workflow-automation",
    "description": "",
    "path": "5DV-MCPz/business-operations/workflow-automation/workflow-automation.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/workflow-automation/workflow-automation.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/business-operations/workflow-automation/workflow-automation.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -111,7 +156,12 @@
    "occupation": "devops-cicd",
    "description": "",
    "path": "5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/devops-cicd/devops.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -122,7 +172,12 @@
    "occupation": "observability-sre",
    "description": "",
    "path": "5DV-MCPz/cloud-infrastructure/observability-sre/observability.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/observability-sre/observability.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/observability-sre/observability.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -133,7 +188,12 @@
    "occupation": "platform-engineering",
    "description": "",
    "path": "5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/cloud-infrastructure/platform-engineering/kubernetes.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -144,7 +204,12 @@
    "occupation": "knowledge-research",
    "description": "",
    "path": "5DV-MCPz/productivity-knowledge/knowledge-research/research.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/productivity-knowledge/knowledge-research/research.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/productivity-knowledge/knowledge-research/research.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -155,7 +220,12 @@
    "occupation": "frontend-web",
    "description": "",
    "path": "5DV-MCPz/software-engineering/frontend-web/frontend.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/frontend-web/frontend.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/frontend-web/frontend.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -166,7 +236,12 @@
    "occupation": "mobile",
    "description": "",
    "path": "5DV-MCPz/software-engineering/mobile/mobile.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/mobile/mobile.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/mobile/mobile.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "mcp",
@@ -177,7 +252,12 @@
    "occupation": "web3-blockchain",
    "description": "",
    "path": "5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-MCPz/software-engineering/web3-blockchain/crypto-defi.json",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   }
  ]
 }

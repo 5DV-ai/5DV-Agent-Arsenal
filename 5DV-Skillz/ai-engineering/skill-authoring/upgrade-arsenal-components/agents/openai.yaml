@@ -1,0 +1,4 @@
+interface:
+  display_name: "Upgrade Arsenal Components"
+  short_description: "Score and improve Arsenal components safely"
+  default_prompt: "Use $upgrade-arsenal-components to assess and upgrade the next bounded batch of Arsenal components."

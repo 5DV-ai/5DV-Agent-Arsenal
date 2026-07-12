@@ -6,7 +6,7 @@
 
 Not a curated "best-of" list. A **breadth-first warehouse**: mined from third-party awesome-lists and marketplaces, stripped of foreign packaging, and filed into one uniform taxonomy so a shopping agent (or a human) can find the right part for the job in seconds.
 
-[![Components](https://img.shields.io/badge/components-7%2C771-blue)](_catalog/catalog.json)
+[![Components](https://img.shields.io/badge/components-7%2C773-blue)](_catalog/catalog.json)
 [![Buckets](https://img.shields.io/badge/buckets-15-informational)](#the-buckets)
 [![Vocations](https://img.shields.io/badge/vocations-8-informational)](_5DV-ORGANIZATION-STANDARD.md)
 [![Structure](https://img.shields.io/badge/structure-3--level%20taxonomy-lightgrey)](_5DV-ORGANIZATION-STANDARD.md)
@@ -34,7 +34,7 @@ intake. One catalog, one installer, harness-agnostic.
 
 | Bucket | Components | Supplies |
 |---|---|---|
-| `5DV-Skillz/` | 6,073 | runnable skills |
+| `5DV-Skillz/` | 6,075 | runnable skills |
 | `5DV-Agentz/` | 607 agents + 95 teams | agent definitions |
 | `5DV-Rulez/` | 472 rules + 17 collections | rule / doctrine files |
 | `5DV-Commandz/` | 361 | slash commands |

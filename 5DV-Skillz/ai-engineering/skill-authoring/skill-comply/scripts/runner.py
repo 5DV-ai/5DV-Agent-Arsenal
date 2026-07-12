@@ -3,27 +3,23 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
 import shlex
 import shutil
 import subprocess
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
 from scripts.parser import ObservationEvent
 from scripts.scenario_generator import Scenario
 
-SANDBOX_BASE = Path("/tmp/skill-comply-sandbox")
+logger = logging.getLogger(__name__)
+
+SANDBOX_BASE = Path(tempfile.gettempdir()) / "skill-comply-sandbox"
 ALLOWED_MODELS = frozenset({"haiku", "sonnet", "opus"})
-ALLOWED_SETUP_EXECUTABLES = frozenset({
-    "git", "npm", "pip", "pip3",
-    "touch", "mkdir", "cp", "mv", "echo",
-    "chmod", "unzip", "tar",
-})
-# Shell builtins cannot be invoked via subprocess.run; cwd is already
-# controlled by the cwd= keyword. Scenarios that include these in
-# setup_commands (a common shell-style convention) must be tolerated.
-SHELL_BUILTINS = frozenset({"cd", "pushd", "popd"})
+ALLOWED_SETUP_OPERATIONS = frozenset({"mkdir", "touch"})
 
 
 @dataclass(frozen=True)
@@ -38,13 +34,18 @@ def run_scenario(
     model: str = "sonnet",
     max_turns: int = 30,
     timeout: int = 300,
+    allow_setup_commands: bool = False,
 ) -> ScenarioRun:
     """Execute a scenario and extract tool calls from stream-json output."""
     if model not in ALLOWED_MODELS:
         raise ValueError(f"Unknown model: {model!r}. Allowed: {ALLOWED_MODELS}")
 
     sandbox_dir = _safe_sandbox_dir(scenario.id)
-    _setup_sandbox(sandbox_dir, scenario)
+    _setup_sandbox(
+        sandbox_dir,
+        scenario,
+        allow_setup_commands=allow_setup_commands,
+    )
 
     result = subprocess.run(
         [
@@ -92,34 +93,72 @@ def run_scenario(
 def _safe_sandbox_dir(scenario_id: str) -> Path:
     """Sanitize scenario ID and ensure path stays within sandbox base."""
     safe_id = re.sub(r"[^a-zA-Z0-9\-_]", "_", scenario_id)
+    if not safe_id:
+        raise ValueError("Scenario ID must not be empty")
     path = SANDBOX_BASE / safe_id
     # Validate path stays within sandbox base (raises ValueError on traversal)
     path.resolve().relative_to(SANDBOX_BASE.resolve())
     return path
 
 
-def _setup_sandbox(sandbox_dir: Path, scenario: Scenario) -> None:
-    """Create sandbox directory and run setup commands."""
+def _setup_sandbox(
+    sandbox_dir: Path,
+    scenario: Scenario,
+    *,
+    allow_setup_commands: bool = False,
+) -> None:
+    """Create a sandbox and optionally apply a safe subset of generated setup commands."""
     if sandbox_dir.exists():
         shutil.rmtree(sandbox_dir)
     sandbox_dir.mkdir(parents=True)
 
     subprocess.run(["git", "init"], cwd=sandbox_dir, capture_output=True)
 
+    if scenario.setup_commands and not allow_setup_commands:
+        logger.info(
+            "Skipping %d model-generated setup command(s); "
+            "pass --allow-setup-commands only for trusted targets.",
+            len(scenario.setup_commands),
+        )
+        return
+
     for cmd in scenario.setup_commands:
-        parts = shlex.split(cmd)
-        if not parts or parts[0] in SHELL_BUILTINS:
-            # Shell builtins (cd/pushd/popd) cannot run as subprocess; skip.
-            continue
-        if parts[0] not in ALLOWED_SETUP_EXECUTABLES:
-            # Restrict to known-safe executables to prevent arbitrary code execution.
-            continue
         try:
-            subprocess.run(parts, cwd=sandbox_dir, capture_output=True)
-        except FileNotFoundError:
-            # Setup tool not installed in this environment; skip rather than
-            # crash the whole scenario. The compliance run continues.
+            parts = shlex.split(cmd)
+        except ValueError:
+            logger.warning("Skipping malformed setup command: %r", cmd)
             continue
+        if not parts:
+            continue
+        operation = parts[0]
+        if operation not in ALLOWED_SETUP_OPERATIONS:
+            logger.warning("Skipping unsupported setup operation: %s", operation)
+            continue
+
+        operands = [part for part in parts[1:] if not part.startswith("-")]
+        if not operands:
+            continue
+        for operand in operands:
+            try:
+                target = _safe_setup_path(sandbox_dir, operand)
+            except ValueError:
+                logger.warning("Skipping setup path outside sandbox: %s", operand)
+                continue
+            if operation == "mkdir":
+                target.mkdir(parents=True, exist_ok=True)
+            elif operation == "touch":
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.touch(exist_ok=True)
+
+
+def _safe_setup_path(sandbox_dir: Path, operand: str) -> Path:
+    """Resolve a generated setup path and reject traversal outside the sandbox."""
+    candidate = Path(operand)
+    if not candidate.is_absolute():
+        candidate = sandbox_dir / candidate
+    resolved = candidate.resolve()
+    resolved.relative_to(sandbox_dir.resolve())
+    return resolved
 
 
 def _parse_stream_json(stdout: str) -> list[ObservationEvent]:

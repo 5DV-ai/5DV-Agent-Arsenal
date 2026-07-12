@@ -1,8 +1,8 @@
 # 5DV-Skillz — skill library taxonomy
 
-**1,199 skills**, organized 3 levels deep: **Vocation → Occupation → Job** (the skill folder *is* the job).
+**6,075 skills**, organized 3 levels deep: **Vocation → Occupation → Job** (the skill folder *is* the job).
 Path pattern: `<vocation>/<occupation>/<skill>/SKILL.md` — e.g. `software-engineering/frontend-web/react-patterns/`.
-Reorganized 2026-07-02 by Karnia; full move log in [`_meta/reorg-manifest.json`](_meta/reorg-manifest.json), reversible via `node _meta/undo-reorg.js`.
+The initial 1,199-skill collection was reorganized on 2026-07-02 by Karnia, then expanded through later intake. The original move log remains in [`_meta/reorg-manifest.json`](_meta/reorg-manifest.json), reversible via `node _meta/undo-reorg.js` for that historical batch.
 
 ## Vocations
 

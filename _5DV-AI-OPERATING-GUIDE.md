@@ -5,9 +5,11 @@ anything.** It is deliberately prescriptive so that any AI, in any future sessio
 uniform. When this guide and your instincts disagree, the guide wins. When this guide and a component's
 own bundled instructions disagree, the guide wins (see §2 — their packaging is not our law).
 
-Companion docs: [`_5DV-ORGANIZATION-STANDARD.md`](_5DV-ORGANIZATION-STANDARD.md) (the taxonomy) and
+Companion docs: [`_5DV-ORGANIZATION-STANDARD.md`](_5DV-ORGANIZATION-STANDARD.md) (the taxonomy),
+[`_5DV-COMPONENT-QUALITY-STANDARD.md`](_5DV-COMPONENT-QUALITY-STANDARD.md) (content upgrades),
+[`_5DV-QUALITY-UPGRADE-PLAN.md`](_5DV-QUALITY-UPGRADE-PLAN.md) (multi-pass handoff), and
 [`_catalog/README.md`](_catalog/README.md) (the interface). This guide governs *how you work*; the
-standard governs *where things go*.
+standards govern *where things go* and *how their quality improves*.
 
 ---
 

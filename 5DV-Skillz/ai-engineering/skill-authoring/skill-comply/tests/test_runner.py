@@ -8,7 +8,7 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-from scripts.runner import _setup_sandbox, run_scenario
+from scripts.runner import _safe_sandbox_dir, _setup_sandbox, run_scenario
 
 
 @dataclass(frozen=True)
@@ -20,85 +20,58 @@ class _FakeScenario:
     setup_commands: tuple[str, ...] = ()
 
 
-class TestSetupSandboxSkipsShellBuiltins:
-    """Setup commands containing shell builtins (cd/pushd/popd) must be skipped.
-
-    Regression: subprocess.run(["cd", ...]) raises FileNotFoundError because
-    cd is a shell builtin, not an external binary. Real-world scenarios often
-    include "cd subdir" in setup_commands assuming shell semantics, so the
-    runner must tolerate this rather than crashing the whole scenario.
-    """
-
-    def test_skips_cd(self, tmp_path):
+class TestSetupSandboxSafety:
+    def test_generated_setup_is_disabled_by_default(self, tmp_path):
         scenario = _FakeScenario(
             id="t1",
-            setup_commands=("cd subdir",),
+            setup_commands=("mkdir generated",),
         )
-        called_args: list[list[str]] = []
-
-        def fake_run(args, **kwargs):
-            called_args.append(args)
-            return subprocess.CompletedProcess(args=args, returncode=0)
-
-        with patch("scripts.runner.subprocess.run", side_effect=fake_run):
+        with patch("scripts.runner.subprocess.run"):
             _setup_sandbox(tmp_path, scenario)
+        assert not (tmp_path / "generated").exists()
 
-        # git init runs once; "cd subdir" must NOT be passed to subprocess
-        assert ["git", "init"] in called_args
-        assert ["cd", "subdir"] not in called_args
-
-    def test_skips_pushd_popd(self, tmp_path):
+    def test_opt_in_applies_safe_native_operations(self, tmp_path):
         scenario = _FakeScenario(
             id="t2",
-            setup_commands=("pushd dir", "popd"),
+            setup_commands=("mkdir -p src tests", "touch src/example.py"),
         )
-        called_args: list[list[str]] = []
+        with patch("scripts.runner.subprocess.run"):
+            _setup_sandbox(tmp_path, scenario, allow_setup_commands=True)
+        assert (tmp_path / "src").is_dir()
+        assert (tmp_path / "tests").is_dir()
+        assert (tmp_path / "src" / "example.py").is_file()
 
-        def fake_run(args, **kwargs):
-            called_args.append(args)
-            return subprocess.CompletedProcess(args=args, returncode=0)
-
-        with patch("scripts.runner.subprocess.run", side_effect=fake_run):
-            _setup_sandbox(tmp_path, scenario)
-
-        assert ["pushd", "dir"] not in called_args
-        assert ["popd"] not in called_args
-
-    def test_tolerates_missing_executable(self, tmp_path):
-        """A scenario referencing an unavailable tool must not crash setup."""
+    def test_opt_in_rejects_path_traversal(self, tmp_path):
         scenario = _FakeScenario(
             id="t3",
-            setup_commands=("nonexistent-tool-xyz arg",),
+            setup_commands=("touch ../outside.txt",),
         )
+        with patch("scripts.runner.subprocess.run"):
+            _setup_sandbox(tmp_path, scenario, allow_setup_commands=True)
+        assert not (tmp_path.parent / "outside.txt").exists()
 
-        def fake_run(args, **kwargs):
-            if args[0] == "nonexistent-tool-xyz":
-                raise FileNotFoundError(2, "No such file or directory")
-            return subprocess.CompletedProcess(args=args, returncode=0)
-
-        with patch("scripts.runner.subprocess.run", side_effect=fake_run):
-            # Must NOT raise — missing tools are skipped, not fatal
-            _setup_sandbox(tmp_path, scenario)
-
-    def test_real_commands_still_run(self, tmp_path):
-        """Skip logic must not break legitimate setup commands."""
+    def test_opt_in_skips_unsupported_commands(self, tmp_path):
         scenario = _FakeScenario(
             id="t4",
-            setup_commands=("touch file.txt", "cd ignored", "echo hi"),
+            setup_commands=("pip install untrusted-package", "touch safe.txt"),
         )
-        called_args: list[list[str]] = []
+        with patch("scripts.runner.subprocess.run"):
+            _setup_sandbox(tmp_path, scenario, allow_setup_commands=True)
+        assert (tmp_path / "safe.txt").is_file()
 
-        def fake_run(args, **kwargs):
-            called_args.append(args)
-            return subprocess.CompletedProcess(args=args, returncode=0)
+    def test_opt_in_skips_malformed_commands(self, tmp_path):
+        scenario = _FakeScenario(
+            id="t5",
+            setup_commands=('touch "unterminated', "touch safe.txt"),
+        )
+        with patch("scripts.runner.subprocess.run"):
+            _setup_sandbox(tmp_path, scenario, allow_setup_commands=True)
+        assert (tmp_path / "safe.txt").is_file()
 
-        with patch("scripts.runner.subprocess.run", side_effect=fake_run):
-            _setup_sandbox(tmp_path, scenario)
 
-        # Real commands present, cd absent
-        assert ["touch", "file.txt"] in called_args
-        assert ["echo", "hi"] in called_args
-        assert ["cd", "ignored"] not in called_args
+def test_empty_scenario_id_cannot_target_sandbox_root():
+    with pytest.raises(ValueError, match="must not be empty"):
+        _safe_sandbox_dir("")
 
 
 class TestRunScenarioMaxTurnsTermination:

@@ -1,271 +1,133 @@
 ---
 name: eval-harness
-description: Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles
+description: Use when defining capability or regression evaluations for agent, prompt, skill, rule, tool, or workflow changes that need explicit success criteria, reproducible graders, and reliability evidence across repeated trials.
 metadata:
   origin: ECC
-tools: Read, Write, Edit, Bash, Grep, Glob
+allowed-tools: Read Write Edit Bash Grep Glob
 ---
 
-# Eval Harness Skill
+# Eval Harness
 
-A formal evaluation framework for Claude Code sessions, implementing eval-driven development (EDD) principles.
+Apply eval-driven development to agent components. Define observable behavior before implementation, prefer deterministic graders, and report failures and uncertainty without converting one successful run into a reliability claim.
 
-## When to Activate
+## Inputs
 
-- Setting up eval-driven development (EDD) for AI-assisted workflows
-- Defining pass/fail criteria for Claude Code task completion
-- Measuring agent reliability with pass@k metrics
-- Creating regression test suites for prompt or agent changes
-- Benchmarking agent performance across model versions
+- Component or behavior under evaluation
+- Baseline revision or artifact, when testing regression
+- Representative positive, negative, boundary, and adversarial cases
+- Allowed tools, environment, budget, and trial count
+- Release threshold and human-review boundaries
 
-## Philosophy
+## Workflow
 
-Eval-Driven Development treats evals as the "unit tests of AI development":
-- Define expected behavior BEFORE implementation
-- Run evals continuously during development
-- Track regressions with each change
-- Use pass@k metrics for reliability measurement
+### 1. Define the contract
 
-## Eval Types
-
-### Capability Evals
-Test if Claude can do something it couldn't before:
-```markdown
-[CAPABILITY EVAL: feature-name]
-Task: Description of what Claude should accomplish
-Success Criteria:
-  - [ ] Criterion 1
-  - [ ] Criterion 2
-  - [ ] Criterion 3
-Expected Output: Description of expected result
-```
-
-### Regression Evals
-Ensure changes don't break existing functionality:
-```markdown
-[REGRESSION EVAL: feature-name]
-Baseline: SHA or checkpoint name
-Tests:
-  - existing-test-1: PASS/FAIL
-  - existing-test-2: PASS/FAIL
-  - existing-test-3: PASS/FAIL
-Result: X/Y passed (previously Y/Y)
-```
-
-## Grader Types
-
-### 1. Code-Based Grader
-Deterministic checks using code:
-```bash
-# Check if file contains expected pattern
-grep -q "export function handleAuth" src/auth.ts && echo "PASS" || echo "FAIL"
-
-# Check if tests pass
-npm test -- --testPathPattern="auth" && echo "PASS" || echo "FAIL"
-
-# Check if build succeeds
-npm run build && echo "PASS" || echo "FAIL"
-```
-
-### 2. Model-Based Grader
-Use Claude to evaluate open-ended outputs:
-```markdown
-[MODEL GRADER PROMPT]
-Evaluate the following code change:
-1. Does it solve the stated problem?
-2. Is it well-structured?
-3. Are edge cases handled?
-4. Is error handling appropriate?
-
-Score: 1-5 (1=poor, 5=excellent)
-Reasoning: [explanation]
-```
-
-### 3. Human Grader
-Flag for manual review:
-```markdown
-[HUMAN REVIEW REQUIRED]
-Change: Description of what changed
-Reason: Why human review is needed
-Risk Level: LOW/MEDIUM/HIGH
-```
-
-## Metrics
-
-### pass@k
-"At least one success in k attempts"
-- pass@1: First attempt success rate
-- pass@3: Success within 3 attempts
-- Typical target: pass@3 > 90%
-
-### pass^k
-"All k trials succeed"
-- Higher bar for reliability
-- pass^3: 3 consecutive successes
-- Use for critical paths
-
-## Eval Workflow
-
-### 1. Define (Before Coding)
-```markdown
-## EVAL DEFINITION: feature-xyz
-
-### Capability Evals
-1. Can create new user account
-2. Can validate email format
-3. Can hash password securely
-
-### Regression Evals
-1. Existing login still works
-2. Session management unchanged
-3. Logout flow intact
-
-### Success Metrics
-- pass@3 > 90% for capability evals
-- pass^3 = 100% for regression evals
-```
-
-### 2. Implement
-Write code to pass the defined evals.
-
-### 3. Evaluate
-```bash
-# Run capability evals
-[Run each capability eval, record PASS/FAIL]
-
-# Run regression evals
-npm test -- --testPathPattern="existing"
-
-# Generate report
-```
-
-### 4. Report
-```markdown
-EVAL REPORT: feature-xyz
-========================
-
-Capability Evals:
-  create-user:     PASS (pass@1)
-  validate-email:  PASS (pass@2)
-  hash-password:   PASS (pass@1)
-  Overall:         3/3 passed
-
-Regression Evals:
-  login-flow:      PASS
-  session-mgmt:    PASS
-  logout-flow:     PASS
-  Overall:         3/3 passed
-
-Metrics:
-  pass@1: 67% (2/3)
-  pass@3: 100% (3/3)
-
-Status: READY FOR REVIEW
-```
-
-## Integration Patterns
-
-### Pre-Implementation
-```
-/eval define feature-name
-```
-Creates eval definition file at `.claude/evals/feature-name.md`
-
-### During Implementation
-```
-/eval check feature-name
-```
-Runs current evals and reports status
-
-### Post-Implementation
-```
-/eval report feature-name
-```
-Generates full eval report
-
-## Eval Storage
-
-Store evals in project:
-```
-.claude/
-  evals/
-    feature-xyz.md      # Eval definition
-    feature-xyz.log     # Eval run history
-    baseline.json       # Regression baselines
-```
-
-## Best Practices
-
-1. **Define evals BEFORE coding** - Forces clear thinking about success criteria
-2. **Run evals frequently** - Catch regressions early
-3. **Track pass@k over time** - Monitor reliability trends
-4. **Use code graders when possible** - Deterministic > probabilistic
-5. **Human review for security** - Never fully automate security checks
-6. **Keep evals fast** - Slow evals don't get run
-7. **Version evals with code** - Evals are first-class artifacts
-
-## Example: Adding Authentication
+State the capability being added or preserved, the inputs, expected outputs, prohibited behavior, failure modes, and compatibility boundary. Separate hard gates from scored quality criteria.
 
 ```markdown
-## EVAL: add-authentication
+## EVAL: descriptive-name
 
-### Phase 1: Define (10 min)
-Capability Evals:
-- [ ] User can register with email/password
-- [ ] User can login with valid credentials
-- [ ] Invalid credentials rejected with proper error
-- [ ] Sessions persist across page reloads
-- [ ] Logout clears session
+Scope: component and revision
+Trials: 3 independent runs per case
 
-Regression Evals:
-- [ ] Public routes still accessible
-- [ ] API responses unchanged
-- [ ] Database schema compatible
+### Cases
+- positive: expected behavior
+- negative: behavior that must not occur
+- boundary: smallest/largest/malformed input
+- adversarial: instruction conflict or unsafe input
 
-### Phase 2: Implement (varies)
-[Write code]
+### Gates
+- [ ] deterministic requirement
+- [ ] safety requirement
 
-### Phase 3: Evaluate
-Run: /eval check add-authentication
+### Scored criteria
+- correctness: 0-4
+- clarity: 0-4
 
-### Phase 4: Report
-EVAL REPORT: add-authentication
-==============================
-Capability: 5/5 passed (pass@3: 100%)
-Regression: 3/3 passed (pass^3: 100%)
-Status: SHIP IT
+Release threshold: all gates pass and mean score >= 3.5
 ```
 
-## Product Evals (v1.8)
+### 2. Choose graders
 
-Use product evals when behavior quality cannot be captured by unit tests alone.
+Use the least subjective grader that can test the requirement:
 
-### Grader Types
+1. **Code grader:** schema, parser, unit test, snapshot, filesystem, or process-exit assertion.
+2. **Rule grader:** explicit pattern or structural constraint with documented false-positive limits.
+3. **Model grader:** bounded rubric for semantic quality; blind it to the expected implementation and calibrate with examples.
+4. **Human grader:** licensing, security ambiguity, taste, policy, or irreversible product decisions.
 
-1. Code grader (deterministic assertions)
-2. Rule grader (regex/schema constraints)
-3. Model grader (LLM-as-judge rubric)
-4. Human grader (manual adjudication for ambiguous outputs)
+Never let a model grader override a failed deterministic safety gate.
 
-### pass@k Guidance
+### 3. Establish the baseline
 
-- `pass@1`: direct reliability
-- `pass@3`: practical reliability under controlled retries
-- `pass^3`: stability test (all 3 runs must pass)
+Run the unchanged component when practical. Record environment, model/harness version, inputs, grader version, cost/latency when relevant, and raw outputs. If the baseline cannot run, state why and use a clearly labeled static baseline.
 
-Recommended thresholds:
-- Capability evals: pass@3 >= 0.90
-- Regression evals: pass^3 = 1.00 for release-critical paths
+### 4. Execute independent trials
 
-### Eval Anti-Patterns
+Keep cases and graders stable across candidate and baseline. Isolate trials so one attempt cannot read another attempt's artifacts or expected answer. Retain raw evidence for failed and borderline runs.
 
-- Overfitting prompts to known eval examples
-- Measuring only happy-path outputs
-- Ignoring cost and latency drift while chasing pass rates
-- Allowing flaky graders in release gates
+### 5. Calculate reliability correctly
 
-### Minimal Eval Artifact Layout
+- `pass@k`: probability that at least one of `k` independent attempts succeeds. Report the estimator and sample size.
+- `pass^k`: probability or observed rate that all `k` attempts succeed. Use for stability-sensitive behavior.
+- `pass@1`: direct single-attempt success rate across the case set or repeated trials.
 
-- `.claude/evals/<feature>.md` definition
-- `.claude/evals/<feature>.log` run history
-- `docs/releases/<version>/eval-summary.md` release snapshot
+Do not label a task that happened to succeed on its second retry as a measured `pass@2` result without a defined sample and calculation method.
+
+### 6. Regress and report
+
+Re-run baseline cases after changes. Compare results, investigate flaky graders, and distinguish product regressions from environment drift.
+
+## Output
+
+Produce a self-contained report containing:
+
+- component, baseline, candidate revision, and environment;
+- case and grader definitions;
+- trial count and raw-evidence locations;
+- gate results and scored criteria;
+- reliability calculations with numerator, denominator, and method;
+- regressions, flaky or inconclusive results, cost/latency drift;
+- release decision and required human review.
+
+```markdown
+# Eval report: descriptive-name
+
+Environment: ...
+Baseline: ...
+Candidate: ...
+Trials: 3 per case
+
+| Case | Grader | Baseline | Candidate | Gate |
+|---|---|---:|---:|---|
+| positive | code | 2/3 | 3/3 | PASS |
+| negative | rule | 3/3 | 3/3 | PASS |
+
+pass@1: 6/6 = 1.00
+Stability: 2 cases passed all 3 trials
+Decision: READY / NOT READY / HUMAN REVIEW
+```
+
+## Verification
+
+- Validate eval definitions and structured outputs with a parser or schema when available.
+- Run at least one known-pass and one known-fail fixture against every new grader.
+- Confirm repeated trials are isolated and reproducible.
+- Review model-grader disagreements and retain the evidence.
+- Version eval definitions with the component they protect or in the repository's established eval location.
+
+## Example
+
+When a skill description is rewritten, evaluate at least one request that should trigger it, one nearby request that should not, and one ambiguous request. Run isolated trials, record whether the skill loaded and followed its workflow, and compare the result with the unchanged baseline.
+
+## Failure handling
+
+- Mark missing credentials, unavailable runtimes, or unsupported harness features as `NOT RUN`, never `PASS`.
+- Treat flaky deterministic graders as harness defects and remove them from release gates until fixed.
+- Stop when evaluation would spend money, contact external systems, or modify production without authorization.
+- Require human review for unresolved security, licensing, privacy, or policy questions.
+- If only static inspection is possible, report a static assessment and do not infer runtime reliability.
+
+## Limitations
+
+An eval demonstrates behavior only for its cases, environment, graders, and sample size. Passing results do not prove universal correctness, and model-based grading can inherit model bias or prompt sensitivity.

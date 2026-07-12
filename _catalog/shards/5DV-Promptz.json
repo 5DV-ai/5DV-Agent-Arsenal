@@ -12,7 +12,12 @@
    "occupation": "prompt-engineering",
    "description": "agent: agent",
    "path": "5DV-Promptz/ai-engineering/prompt-engineering/build-fix.prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/build-fix.prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/build-fix.prompt.md",
+   "grade": {
+    "letter": "C",
+    "score": 65,
+    "band": "average"
+   }
   },
   {
    "type": "prompt",
@@ -23,7 +28,12 @@
    "occupation": "prompt-engineering",
    "description": "MagicPath_skill.md",
    "path": "5DV-Promptz/ai-engineering/prompt-engineering/magicpath-landing-pages-task-prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/magicpath-landing-pages-task-prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/magicpath-landing-pages-task-prompt.md",
+   "grade": {
+    "letter": "D",
+    "score": 35,
+    "band": "weak"
+   }
   },
   {
    "type": "prompt",
@@ -34,7 +44,12 @@
    "occupation": "prompt-engineering",
    "description": "agent: agent",
    "path": "5DV-Promptz/ai-engineering/prompt-engineering/plan.prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/plan.prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/plan.prompt.md",
+   "grade": {
+    "letter": "C",
+    "score": 70,
+    "band": "average"
+   }
   },
   {
    "type": "prompt",
@@ -45,7 +60,12 @@
    "occupation": "prompt-engineering",
    "description": "agent: agent",
    "path": "5DV-Promptz/ai-engineering/prompt-engineering/refactor.prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/refactor.prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/refactor.prompt.md",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "prompt",
@@ -56,7 +76,12 @@
    "occupation": "prompt-engineering",
    "description": "agent: agent",
    "path": "5DV-Promptz/ai-engineering/prompt-engineering/security-review.prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/security-review.prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/ai-engineering/prompt-engineering/security-review.prompt.md",
+   "grade": {
+    "letter": "C",
+    "score": 65,
+    "band": "average"
+   }
   },
   {
    "type": "prompt",
@@ -67,7 +92,12 @@
    "occupation": "testing-qa",
    "description": "agent: agent",
    "path": "5DV-Promptz/software-engineering/testing-qa/tdd.prompt.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/software-engineering/testing-qa/tdd.prompt.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Promptz/software-engineering/testing-qa/tdd.prompt.md",
+   "grade": {
+    "letter": "D",
+    "score": 50,
+    "band": "weak"
+   }
   }
  ]
 }

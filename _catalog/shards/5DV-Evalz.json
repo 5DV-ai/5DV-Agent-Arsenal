@@ -12,7 +12,12 @@
    "occupation": "behavior-evals",
    "description": "name: agent-evaluator",
    "path": "5DV-Evalz/behavior-evals/agent-evaluator.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/behavior-evals/agent-evaluator.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/behavior-evals/agent-evaluator.md",
+   "grade": {
+    "letter": "A",
+    "score": 90,
+    "band": "ready"
+   }
   },
   {
    "type": "eval",
@@ -23,7 +28,12 @@
    "occupation": "benchmark-adapters",
    "description": "agent-eval (eval)",
    "path": "5DV-Evalz/benchmark-adapters/agent-eval",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/benchmark-adapters/agent-eval"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/benchmark-adapters/agent-eval",
+   "grade": {
+    "letter": "B",
+    "score": 82,
+    "band": "solid"
+   }
   },
   {
    "type": "eval",
@@ -34,7 +44,12 @@
    "occupation": "regression-suites",
    "description": "eval-harness (eval)",
    "path": "5DV-Evalz/regression-suites/eval-harness",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/regression-suites/eval-harness"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Evalz/regression-suites/eval-harness",
+   "grade": {
+    "letter": "A",
+    "score": 100,
+    "band": "ready"
+   }
   }
  ]
 }

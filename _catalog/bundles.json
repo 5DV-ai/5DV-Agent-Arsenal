@@ -2864,7 +2864,7 @@
    "bucket": "5DV-Skillz",
    "vocation": "ai-engineering",
    "occupation": "agent-development",
-   "count": 588,
+   "count": 589,
    "ids": [
     "skill:ai-engineering/agent-development/00-andruia-consultant",
     "skill:ai-engineering/agent-development/20-andruia-niche-intelligence",
@@ -2968,6 +2968,7 @@
     "skill:ai-engineering/agent-development/churn-prevention",
     "skill:ai-engineering/agent-development/cirq",
     "skill:ai-engineering/agent-development/clarity-gate",
+    "skill:ai-engineering/agent-development/claude_bridge",
     "skill:ai-engineering/agent-development/clerk-auth",
     "skill:ai-engineering/agent-development/closed-loop-delivery",
     "skill:ai-engineering/agent-development/cloudflare-workers-expert",
@@ -3867,7 +3868,7 @@
    "bucket": "5DV-Skillz",
    "vocation": "ai-engineering",
    "occupation": "skill-authoring",
-   "count": 9,
+   "count": 10,
    "ids": [
     "skill:ai-engineering/skill-authoring/10-andruia-skill-smith",
     "skill:ai-engineering/skill-authoring/hermes-imports",
@@ -3876,6 +3877,7 @@
     "skill:ai-engineering/skill-authoring/skill-comply",
     "skill:ai-engineering/skill-authoring/skill-scout",
     "skill:ai-engineering/skill-authoring/skill-stocktake",
+    "skill:ai-engineering/skill-authoring/upgrade-arsenal-components",
     "skill:ai-engineering/skill-authoring/writing-skills",
     "skill:ai-engineering/skill-authoring/writing-skills--openclaw-medical-skills"
    ]

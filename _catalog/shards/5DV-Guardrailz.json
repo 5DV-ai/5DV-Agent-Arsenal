@@ -12,7 +12,12 @@
    "occupation": "pii-redaction",
    "description": "Implement data anonymization and pseudonymization for PII protection.",
    "path": "5DV-Guardrailz/pii-redaction/anonymize.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/anonymize.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/anonymize.md",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "guardrail",
@@ -23,7 +28,12 @@
    "occupation": "pii-redaction",
    "description": "Scan the codebase and data stores for personally identifiable information (PII) exposure risks.",
    "path": "5DV-Guardrailz/pii-redaction/audit-pii.md",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/audit-pii.md"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/pii-redaction/audit-pii.md",
+   "grade": {
+    "letter": "C",
+    "score": 60,
+    "band": "average"
+   }
   },
   {
    "type": "guardrail",
@@ -34,7 +44,12 @@
    "occupation": "prompt-injection-defense",
    "description": "prompt-defense (guardrail)",
    "path": "5DV-Guardrailz/prompt-injection-defense/prompt-defense",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-defense"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-defense",
+   "grade": {
+    "letter": "C",
+    "score": 59,
+    "band": "average"
+   }
   },
   {
    "type": "guardrail",
@@ -45,7 +60,12 @@
    "occupation": "prompt-injection-defense",
    "description": "<p align=\"center\">",
    "path": "5DV-Guardrailz/prompt-injection-defense/prompt-guard",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-guard"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/prompt-injection-defense/prompt-guard",
+   "grade": {
+    "letter": "C",
+    "score": 73,
+    "band": "average"
+   }
   },
   {
    "type": "guardrail",
@@ -56,7 +76,12 @@
    "occupation": "rate-limiting",
    "description": "rate-limiter-config (guardrail)",
    "path": "5DV-Guardrailz/rate-limiting/rate-limiter-config",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/rate-limiting/rate-limiter-config"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/rate-limiting/rate-limiter-config",
+   "grade": {
+    "letter": "A",
+    "score": 100,
+    "band": "ready"
+   }
   },
   {
    "type": "guardrail",
@@ -67,7 +92,12 @@
    "occupation": "secret-scanning",
    "description": "",
    "path": "5DV-Guardrailz/secret-scanning/secret-scanner--hook-v1.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v1.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v1.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "guardrail",
@@ -78,7 +108,12 @@
    "occupation": "secret-scanning",
    "description": "",
    "path": "5DV-Guardrailz/secret-scanning/secret-scanner--hook-v2.js",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v2.js"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--hook-v2.js",
+   "grade": {
+    "letter": "U",
+    "score": null,
+    "band": "ungraded"
+   }
   },
   {
    "type": "guardrail",
@@ -89,7 +124,12 @@
    "occupation": "secret-scanning",
    "description": "ai-secret-scan",
    "path": "5DV-Guardrailz/secret-scanning/secret-scanner--npm-tool",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--npm-tool"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--npm-tool",
+   "grade": {
+    "letter": "C",
+    "score": 73,
+    "band": "average"
+   }
   },
   {
    "type": "guardrail",
@@ -100,7 +140,12 @@
    "occupation": "secret-scanning",
    "description": "secret-scanner--security-compliance-skill (guardrail)",
    "path": "5DV-Guardrailz/secret-scanning/secret-scanner--security-compliance-skill",
-   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--security-compliance-skill"
+   "raw": "https://raw.githubusercontent.com/5DVai/5DV_Agent_Arsenal/main/5DV-Guardrailz/secret-scanning/secret-scanner--security-compliance-skill",
+   "grade": {
+    "letter": "A",
+    "score": 100,
+    "band": "ready"
+   }
   }
  ]
 }
